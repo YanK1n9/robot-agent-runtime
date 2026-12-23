@@ -1,0 +1,102 @@
+{
+ "arm": "rule_verify",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 7,
+  "state": 22,
+  "seed": 0,
+  "fault": "dropped"
+ },
+ "instruction": "pick up the milk and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 247,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3
+   },
+   "sim_step": 57
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 90
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 90
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3
+   },
+   "sim_step": 146
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 247
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 247
+  }
+ ],
+ "faults": [
+  {
+   "step": 62,
+   "fault": "dropped"
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 714,
+  "completion_tokens": 69,
+  "seconds": 29.71
+ },
+ "wall_seconds": 33.88,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

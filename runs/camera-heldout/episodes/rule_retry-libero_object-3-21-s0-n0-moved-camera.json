@@ -1,0 +1,118 @@
+{
+ "arm": "rule_retry",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 3,
+  "state": 21,
+  "seed": 0,
+  "fault": "moved",
+  "sensor": "camera"
+ },
+ "instruction": "pick up the bbq sauce and place it in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 1235,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 88
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 122
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 293
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 493
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 664
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 864
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 1035
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1235
+  }
+ ],
+ "faults": [
+  {
+   "step": 49,
+   "fault": "moved",
+   "object": "bbq_sauce_1",
+   "offset_mm": [
+    65.6,
+    15.6
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 717,
+  "completion_tokens": 73,
+  "seconds": 21.44
+ },
+ "wall_seconds": 43.62,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

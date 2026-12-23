@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 6,
+  "state": 21,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "pick up the butter and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 173,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9
+   },
+   "sim_step": 93
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 173
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 717,
+  "completion_tokens": 69,
+  "seconds": 39.39
+ },
+ "wall_seconds": 44.89,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

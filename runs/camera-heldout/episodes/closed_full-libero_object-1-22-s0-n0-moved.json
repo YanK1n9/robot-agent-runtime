@@ -1,0 +1,106 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 1,
+  "state": 22,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the cream cheese and place it in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 192,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 69
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 69
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2
+   },
+   "sim_step": 126
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 192
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 192
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 192
+  }
+ ],
+ "faults": [
+  {
+   "step": 25,
+   "fault": "moved",
+   "object": "cream_cheese_1",
+   "offset_mm": [
+    -58.6,
+    50.7
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6498,
+  "completion_tokens": 120,
+  "seconds": 165.22
+ },
+ "wall_seconds": 169.3,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

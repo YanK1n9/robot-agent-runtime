@@ -1,0 +1,96 @@
+{
+ "arm": "rule_verify",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 9,
+  "state": 21,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the orange juice and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 193,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 58
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 58
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 193
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 193
+  }
+ ],
+ "faults": [
+  {
+   "step": 25,
+   "fault": "moved",
+   "object": "orange_juice_1",
+   "offset_mm": [
+    -77.2,
+    0.2
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 719,
+  "completion_tokens": 72,
+  "seconds": 55.09
+ },
+ "wall_seconds": 58.85,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

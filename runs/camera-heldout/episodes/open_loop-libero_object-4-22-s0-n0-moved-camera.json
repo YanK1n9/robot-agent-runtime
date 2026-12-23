@@ -1,0 +1,66 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 4,
+  "state": 22,
+  "seed": 0,
+  "fault": "moved",
+  "sensor": "camera"
+ },
+ "instruction": "pick up the ketchup and place it in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 79,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 79
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 79
+  }
+ ],
+ "faults": [
+  {
+   "step": 50,
+   "fault": "moved",
+   "object": "ketchup_1",
+   "offset_mm": [
+    85.8,
+    28.9
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 714,
+  "completion_tokens": 85,
+  "seconds": 37.6
+ },
+ "wall_seconds": 41.8,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

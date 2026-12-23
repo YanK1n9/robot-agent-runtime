@@ -1,0 +1,106 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 5,
+  "state": 21,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the tomato sauce and place it in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 211,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 68
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 68
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.4
+   },
+   "sim_step": 133
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 211
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 211
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The tomato sauce has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 211
+  }
+ ],
+ "faults": [
+  {
+   "step": 26,
+   "fault": "moved",
+   "object": "tomato_sauce_1",
+   "offset_mm": [
+    79.7,
+    3.7
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6572,
+  "completion_tokens": 122,
+  "seconds": 210.96
+ },
+ "wall_seconds": 215.12,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

@@ -1,0 +1,96 @@
+{
+ "arm": "rule_retry",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 2,
+  "state": 20,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the salad dressing and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 204,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "salad_dressing_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 64
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 64
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "salad_dressing_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "salad_dressing_1",
+    "finger_gap_cm": 3.6
+   },
+   "sim_step": 103
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 204
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 204
+  }
+ ],
+ "faults": [
+  {
+   "step": 37,
+   "fault": "moved",
+   "object": "salad_dressing_1",
+   "offset_mm": [
+    -86.2,
+    -35.6
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 714,
+  "completion_tokens": 87,
+  "seconds": 28.49
+ },
+ "wall_seconds": 32.57,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

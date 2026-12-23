@@ -1,0 +1,105 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 3,
+  "state": 22,
+  "seed": 0,
+  "fault": "dropped",
+  "sensor": "camera"
+ },
+ "instruction": "pick up the bbq sauce and place it in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 314,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "bbq_sauce_1",
+    "finger_gap_cm": 2.8
+   },
+   "sim_step": 91
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 123
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 148
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "bbq_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "bbq_sauce_1",
+    "finger_gap_cm": 2.8
+   },
+   "sim_step": 226
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 314
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The bbq sauce has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 314
+  }
+ ],
+ "faults": [
+  {
+   "step": 96,
+   "fault": "dropped"
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6047,
+  "completion_tokens": 129,
+  "seconds": 202.67
+ },
+ "wall_seconds": 211.07,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

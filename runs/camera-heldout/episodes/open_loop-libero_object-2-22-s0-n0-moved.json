@@ -1,0 +1,65 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 2,
+  "state": 22,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the salad dressing and place it in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 50,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "salad_dressing_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 3.2
+   },
+   "sim_step": 50
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 50
+  }
+ ],
+ "faults": [
+  {
+   "step": 36,
+   "fault": "moved",
+   "object": "salad_dressing_1",
+   "offset_mm": [
+    -71.2,
+    15.3
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 713,
+  "completion_tokens": 87,
+  "seconds": 27.2
+ },
+ "wall_seconds": 29.1,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}

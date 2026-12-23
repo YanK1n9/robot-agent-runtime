@@ -1,0 +1,117 @@
+{
+ "arm": "rule_verify",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 8,
+  "state": 20,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the chocolate pudding and place it in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 72,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "chocolate_pudding_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 72
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "chocolate_pudding_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "chocolate_pudding_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "chocolate_pudding_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 72
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 72
+  }
+ ],
+ "faults": [
+  {
+   "step": 25,
+   "fault": "moved",
+   "object": "chocolate_pudding_1",
+   "offset_mm": [
+    -73.0,
+    24.2
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 719,
+  "completion_tokens": 73,
+  "seconds": 29.79
+ },
+ "wall_seconds": 31.77,
+ "protocol_sha256": "8b78099706227f208d6c1ebc0e329d93667db6dbbfbb91a3f4b70a673e951d26"
+}
