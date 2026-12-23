@@ -1,5 +1,8 @@
 """LIBERO world: noisy perception, robot sensors and fault injection.
 
+Objects are located either from simulator state plus noise ("state") or from two
+rendered RGB-D cameras ("camera", see perception.py).
+
 Only `perceive`, `proprio` and `step` are meant for the skills. Everything that
 reads simulator truth starts with an underscore and is reserved for the sensor
 model, the fault injector and the final evaluator.
@@ -63,9 +66,11 @@ class Scenario:
     seed: int = 0
     noise_mm: float = 0.0
     fault: str = "none"   # none | moved | dropped
+    sensor: str = "state"   # state | camera
 
     def key(self):
-        return f"{self.suite}-{self.task}-{self.state}-s{self.seed}-n{self.noise_mm:g}-{self.fault}"
+        name = f"{self.suite}-{self.task}-{self.state}-s{self.seed}-n{self.noise_mm:g}-{self.fault}"
+        return name if self.sensor == "state" else f"{name}-{self.sensor}"
 
 
 class World:
@@ -92,6 +97,8 @@ class World:
         self._env = self._wrapper.env
         self._rng = np.random.default_rng(
             [scenario.seed, scenario.task, scenario.state, int(scenario.noise_mm * 10)])
+        self.sensor = scenario.sensor
+        self._rig = None
         self._fault_used = False
         self._drop_in = None
         self._drop_left = 0
@@ -102,6 +109,8 @@ class World:
         self.steps = 0
 
     def close(self):
+        if self._rig:
+            self._rig.close()
         self._wrapper.close()
 
     # ---- interface available to the skills -------------------------------
@@ -128,7 +137,9 @@ class World:
             force=np.array(self._env.robots[0].ee_force))
 
     def perceive(self):
-        """One noisy detection per movable object or container."""
+        """One detection per movable object or container that the sensor can see."""
+        if self.sensor == "camera":
+            return self._perceive_with_cameras()
         sigma = self.scenario.noise_mm / 1000
         found = {}
         for name in self._env.objects_dict:
@@ -137,6 +148,18 @@ class World:
             found[name] = Percept(name, (center[0] + dx, center[1] + dy), low + dz, high + dz,
                                   narrow, long, axis)
         return found
+
+    def _perceive_with_cameras(self):
+        from . import perception
+        if self._rig is None:
+            # The cameras aim at the table; mounting them is the only use of its true height.
+            height = 0.43 if self.scenario.suite == "libero_10" else 0.0
+            self._rig = perception.CameraRig(self._env.sim, self._rng, height)
+            self._segmenter = perception.Segmenter(os.environ.get("SEGMENTER", "models/segmenter.pt"))
+        frames = self._rig.capture()
+        masks = self._segmenter([frame.color for frame in frames])
+        self.last_view = frames, masks       # kept for the demo video
+        return perception.locate(frames, masks)
 
     def notify(self, phase, name):
         """Tell the fault injector which phase started. Returns nothing to the caller."""

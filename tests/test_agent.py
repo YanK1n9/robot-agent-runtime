@@ -70,6 +70,25 @@ def test_rule_retry_recovers_with_the_same_plan():
     assert skills.placed
 
 
+def test_verifying_rule_repeats_a_placement_that_missed():
+    class Misses(FakeSkills):
+        """The first release looks fine to the arm but the object lands beside the basket."""
+        drops = 0
+
+        def place(self, target):
+            self.drops += 1
+            return super().place(target)
+
+        def look(self):
+            soup = dict(inside="basket") if self.drops > 1 else {}
+            return Result(True, "look", data=dict(objects=dict(soup=soup, basket={})))
+
+    for verify, drops in ((False, 1), (True, 2)):
+        skills = Misses(moved=False)
+        run_rule_retry(skills, scripted(PLAN), verify=verify)
+        assert skills.drops == drops
+
+
 def test_closed_loop_recovers_and_sees_the_reason():
     skills = FakeSkills()
     chat = scripted([call("pick", object="soup")], [call("look")], [call("pick", object="soup")],

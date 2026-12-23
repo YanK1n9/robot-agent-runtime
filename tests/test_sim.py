@@ -66,3 +66,24 @@ def test_same_scenario_gives_the_same_noise_and_motion():
         runs.append((skills.map[SOUP].center, world.steps, world.proprio().position))
     assert runs[0][0] == runs[1][0] and runs[0][1] == runs[1][1]
     np.testing.assert_allclose(runs[0][2], runs[1][2], atol=1e-6)
+
+
+needs_cameras = pytest.mark.skipif(not os.path.exists("models/segmenter.pt"), reason="no segmenter weights")
+
+
+@needs_cameras
+def test_camera_pick_and_place_without_object_truth(monkeypatch):
+    world = World(Scenario("libero_object", 0, 3, sensor="camera"))
+
+    def forbidden(*args):
+        raise AssertionError("camera sensing read simulator truth")
+    with monkeypatch.context() as patch:
+        for name in ("_shape", "_points", "_success"):
+            patch.setattr(world, name, forbidden)
+        skills = Skills(world)
+        skills.look()
+        assert skills.pick(SOUP).ok and skills.place("basket_1").ok
+    for _ in range(10):
+        world.step([0, 0, 0, 0, 0, 0, -1])
+    assert world._success()
+    world.close()

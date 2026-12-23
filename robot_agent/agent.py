@@ -126,8 +126,11 @@ def run_open_loop(skills, chat):
     return trace
 
 
-def run_rule_retry(skills, chat, attempts=4):
-    """Same plan as open loop, plus a hand-written recovery rule for each pick-place pair."""
+def run_rule_retry(skills, chat, attempts=4, verify=False):
+    """Same plan as open loop, plus a hand-written recovery rule for each pick-place pair.
+
+    With `verify`, a placement only counts once the refreshed map shows the object inside.
+    """
     trace = Trace()
     plan = make_plan(skills, trace, chat)
     pairs = [(a[1], b[1]) for a, b in zip(plan, plan[1:]) if a[0] == "pick" and b[0] == "place"]
@@ -138,8 +141,8 @@ def run_rule_retry(skills, chat, attempts=4):
             result = execute(skills, trace, "pick", pick)
             if result.ok:
                 result = execute(skills, trace, "place", place)
-            execute(skills, trace, "look", {})
-            if result.ok:
+            seen = execute(skills, trace, "look", {}).data["objects"].get(pick["object"], {})
+            if result.ok and (not verify or seen.get("inside") == place["target"]):
                 break
     trace.finished = "plan_end"
     return trace
@@ -181,6 +184,7 @@ def run_closed_loop(skills, chat, feedback="full"):
 ARMS = {
     "open_loop": run_open_loop,
     "rule_retry": run_rule_retry,
+    "rule_verify": lambda skills, chat: run_rule_retry(skills, chat, verify=True),
     "closed_binary": lambda skills, chat: run_closed_loop(skills, chat, "binary"),
     "closed_full": lambda skills, chat: run_closed_loop(skills, chat, "full"),
 }

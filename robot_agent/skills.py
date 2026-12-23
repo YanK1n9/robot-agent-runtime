@@ -61,6 +61,8 @@ class Skills:
     # ---- tools ------------------------------------------------------------
 
     def look(self):
+        if self.world.sensor == "camera":
+            self._clear_view()
         self.map = self.world.perceive()
         rows = {}
         for name, item in self.map.items():
@@ -226,6 +228,16 @@ class Skills:
             abs(offset @ d) - (abs(d @ axis) * box[0] + abs(d @ side) * box[1]
                                + abs(d @ narrow) * other.narrow + abs(d @ long) * other.long) / 2
             for d in (axis, side, narrow, long))
+
+    def _clear_view(self):
+        """Move the arm out of the cameras' way before taking pictures."""
+        grip = CLOSE if self.held else OPEN
+        x, y, z = self.world.proprio().position
+        high = self.home[2] + 0.08
+        for goal in ((x, y, max(z, high)), (self.home[0] - 0.10, self.home[1], max(z, high))):
+            if self.arm.move(goal, self.yaw, grip, tolerance=0.02, holding=bool(self.held)) == "lost":
+                self.held = None
+                grip = OPEN
 
     def _retreat(self, height, grip):
         x, y, z = self.world.proprio().position

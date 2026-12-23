@@ -73,10 +73,25 @@ def main():
             claimed_done_but_failed=sum(r["finished"] == "done" and not r["success"] for r in group),
             endings=dict(Counter(r["finished"] for r in group)))
     rng = np.random.default_rng(0)
+    kinds = sorted({scene[3].partition("/")[2] for scene in rows})    # "" unless conditions name a sensor
+    scopes = []
+    for kind in kinds:
+        tail = f"/{kind}" if kind else ""
+        scopes += [("disturbed" + tail, lambda s, t=tail: s[3].endswith(t) and not s[3].startswith("nominal")),
+                   ("nominal" + tail, lambda s, t=tail: s[3] == "nominal" + t)]
     comparisons = [dict(scope=scope, **paired(rows, "closed_full", other, keep, rng))
-                   for other in ("open_loop", "closed_binary", "rule_retry")
-                   for scope, keep in (("disturbed", lambda s: s[3] != "nominal"),
-                                       ("nominal", lambda s: s[3] == "nominal"))]
+                   for other in ("open_loop", "closed_binary", "rule_retry") if other in protocol["arms"]
+                   for scope, keep in scopes]
+    sensors = {}
+    for sensor in ("state", "camera"):      # protocols that run both sensors on the same scenes
+        for scene, arms in rows.items():
+            condition, _, kind = scene[3].partition("/")
+            if kind == sensor:
+                for arm, row in arms.items():
+                    sensors.setdefault((*scene[:3], (condition, arm)), {})[sensor] = row
+    if sensors:
+        comparisons += [dict(scope=f"{arm}, all conditions", **paired(
+            sensors, "camera", "state", lambda s, arm=arm: s[3][1] == arm, rng)) for arm in protocol["arms"]]
     by_length = {arm: {suite: "{}/{}".format(
         sum(a[arm]["success"] for s, a in rows.items() if s[0] == suite),
         sum(s[0] == suite for s in rows)) for suite in protocol["tasks"]} for arm in protocol["arms"]}

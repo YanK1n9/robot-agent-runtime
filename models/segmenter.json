@@ -1,0 +1,19 @@
+{
+  "train_images": 3008,
+  "test_images": 320,
+  "epochs": 14,
+  "iou": {
+    "background": 0.998,
+    "alphabet_soup": 0.949,
+    "cream_cheese": 0.885,
+    "salad_dressing": 0.951,
+    "bbq_sauce": 0.949,
+    "ketchup": 0.949,
+    "tomato_sauce": 0.954,
+    "butter": 0.93,
+    "milk": 0.958,
+    "chocolate_pudding": 0.955,
+    "orange_juice": 0.956,
+    "basket": 0.98
+  }
+}
