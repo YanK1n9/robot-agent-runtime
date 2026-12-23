@@ -51,16 +51,68 @@ class PrefixCache:
         self.entries = self.entries[-self.size + 1:] + [(ids, layers)]
 
 
-class Batcher(threading.Thread):
+def grouped_attention(module, query, key, value, attention_mask, scaling=None, **kwargs):
+    """Decode without repeating the cached keys and values for every query head.
+
+    Heads that share keys become extra query positions. The result is the same, but the
+    whole cache is no longer copied at every step.
+    """
+    from torch.nn.functional import scaled_dot_product_attention
+    from transformers.integrations.sdpa_attention import sdpa_attention_forward
+    batch, heads, length, size = query.shape
+    if length > 1:
+        return sdpa_attention_forward(module, query, key, value, attention_mask, scaling=scaling, **kwargs)
+    out = scaled_dot_product_attention(
+        query.reshape(batch, key.shape[1], heads // key.shape[1], size), key, value,
+        attn_mask=None if attention_mask is None else attention_mask[..., :key.shape[-2]], scale=scaling)
+    return out.reshape(batch, 1, heads, size), None
+
+
+def roomy_cache(lanes, width, capacity):
+    """One batched cache with space for every new token, so decoding never copies old ones."""
+    from transformers import DynamicCache
+    from transformers.cache_utils import DynamicLayer
+
+    class RoomyLayer(DynamicLayer):
+        def update(self, key, value, *args, **kwargs):
+            start = self.keys.shape[-2]
+            stop = start + key.shape[-2]
+            self.room[0][:, :, start:stop], self.room[1][:, :, start:stop] = key, value
+            self.keys, self.values = (part[:, :, :stop] for part in self.room)
+            return self.keys, self.values
+
+    cache = DynamicCache()
+    for index in range(len(lanes[0]["layers"])):
+        layer, room = RoomyLayer(), []
+        for part in (0, 1):
+            _, heads, _, size = lanes[0]["layers"][index][part].shape
+            block = lanes[0]["layers"][index][part].new_zeros(len(lanes), heads, capacity, size)
+            for row, lane in enumerate(lanes):
+                block[row, :, width - len(lane["ids"]):width] = lane["layers"][index][part][0]
+            room.append(block)
+        layer.lazy_initialization(room[0])
+        layer.room = room
+        layer.keys, layer.values = (part[:, :, :width] for part in room)
+        cache.layers.append(layer)
+    return cache
+
+
+class Batcher:
     """Prefills each request from the best cached prefix, then decodes the batch greedily."""
 
     def __init__(self, model_path, batch_size, max_wait, cache_size):
-        super().__init__(daemon=True)
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
         self.torch = torch
         self.tokenizer = AutoTokenizer.from_pretrained(model_path)
+        from transformers.masking_utils import ALL_MASK_ATTENTION_FUNCTIONS, sdpa_mask
+        from transformers.modeling_utils import ALL_ATTENTION_FUNCTIONS
+        ALL_ATTENTION_FUNCTIONS.register("grouped", grouped_attention)
+        ALL_MASK_ATTENTION_FUNCTIONS.register("grouped", sdpa_mask)
         self.model = AutoModelForCausalLM.from_pretrained(model_path, dtype=torch.bfloat16).eval()
+        self.model.set_attn_implementation("grouped")
+        for weight in self.model.parameters():      # from the shared file cache into local memory
+            weight.data = weight.data.clone()
         self.stop = {self.tokenizer.eos_token_id, self.tokenizer.pad_token_id}
         self.batch_size, self.max_wait = batch_size, max_wait
         self.prefixes, self.answers = PrefixCache(cache_size), {}
@@ -122,14 +174,7 @@ class Batcher(threading.Thread):
         prefilled = time.time()
         # Left-pad the caches to one length and hide the padding with the attention mask.
         width = max(len(lane["ids"]) for lane in lanes)
-        cache = DynamicCache()
-        for index in range(len(lanes[0]["layers"])):
-            keys_values = []
-            for part in (0, 1):
-                keys_values.append(torch.cat([torch.nn.functional.pad(
-                    lane["layers"][index][part], (0, 0, width - len(lane["ids"]), 0))
-                    for lane in lanes]))
-            cache.update(*keys_values, index)
+        cache = roomy_cache(lanes, width, width + max(limit for _, limit in keys))
         mask = torch.tensor([[0] * (width - len(l["ids"])) + [1] * len(l["ids"]) for l in lanes])
         position = torch.tensor([[len(lane["ids"])] for lane in lanes])
         limits = [limit for _, limit in keys]
@@ -192,10 +237,13 @@ def main():
     parser.add_argument("--cache-size", type=int, default=48, help="conversations kept in memory")
     args = parser.parse_args()
     batcher = Batcher(args.model, args.batch_size, args.max_wait, args.cache_size)
-    batcher.start()
     name = args.model.rstrip("/").split("/")[-1]
+    server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(batcher, name))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
     print("ready", name, flush=True)
-    ThreadingHTTPServer(("127.0.0.1", args.port), handler(batcher, name)).serve_forever()
+    # All torch work stays on the main thread. A second thread would get its own OpenMP team,
+    # and the runtime stops spin-waiting once there are more team threads than cores.
+    batcher.run()
 
 
 if __name__ == "__main__":

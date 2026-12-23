@@ -1,0 +1,130 @@
+{
+ "arm": "rule_verify",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera",
+  "fault": "moved"
+ },
+ "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 419,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 3.1
+   },
+   "sim_step": 61
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 84
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3
+   },
+   "sim_step": 147
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 232
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 260
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2
+   },
+   "sim_step": 328
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 393
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 419
+  }
+ ],
+ "faults": [
+  {
+   "step": 38,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    16.7,
+    64.2
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 747,
+  "completion_tokens": 134,
+  "seconds": 26.69
+ },
+ "wall_seconds": 40.05,
+ "protocol_sha256": "b2cb3db73bd47be6dbd775608e6a5980a2c1d0c9888b45b0f28e1aa1730ef58a"
+}

@@ -1,0 +1,36 @@
+{
+  "cpus": 128,
+  "control_hz": 20,
+  "load_before": [
+    36.3681640625,
+    33.78173828125,
+    25.93896484375
+  ],
+  "rows": [
+    {
+      "workers": 1,
+      "steps_per_second": 86.8,
+      "scaling": 1.0
+    },
+    {
+      "workers": 4,
+      "steps_per_second": 347.2,
+      "scaling": 1.0
+    },
+    {
+      "workers": 16,
+      "steps_per_second": 1400.0,
+      "scaling": 1.008
+    },
+    {
+      "workers": 32,
+      "steps_per_second": 2838.3,
+      "scaling": 1.022
+    },
+    {
+      "workers": 64,
+      "steps_per_second": 5282.5,
+      "scaling": 0.951
+    }
+  ]
+}

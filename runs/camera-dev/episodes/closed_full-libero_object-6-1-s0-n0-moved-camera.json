@@ -1,0 +1,107 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 6,
+  "state": 1,
+  "seed": 0,
+  "sensor": "camera",
+  "fault": "moved"
+ },
+ "instruction": "pick up the butter and place it in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 306,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.5
+   },
+   "sim_step": 93
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 125
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.2
+   },
+   "sim_step": 203
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 272
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 306
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 306
+  }
+ ],
+ "faults": [
+  {
+   "step": 46,
+   "fault": "moved",
+   "object": "butter_1",
+   "offset_mm": [
+    -66.8,
+    42.5
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6539,
+  "completion_tokens": 117,
+  "seconds": 203.28
+ },
+ "wall_seconds": 212.97,
+ "protocol_sha256": "b2cb3db73bd47be6dbd775608e6a5980a2c1d0c9888b45b0f28e1aa1730ef58a"
+}

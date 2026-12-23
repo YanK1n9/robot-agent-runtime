@@ -41,20 +41,24 @@ TOOLS = [
     _tool("done", "End the task.", summary="one sentence on the final state"),
 ]
 ARGUMENTS = {t["function"]["name"]: set(t["function"]["parameters"]["required"]) for t in TOOLS}
+ARGUMENTS["put_down"] = set()      # offered only by the arms in hybrid.py
 
 
 class ChatClient:
     """Any OpenAI-compatible endpoint works, for example a local server or the DeepSeek API."""
 
     def __init__(self, base_url=None, model=None):
-        self.base_url = (base_url or os.environ["LLM_BASE_URL"]).rstrip("/")
+        # Several comma-separated servers may share the load; each worker process sticks to one.
+        servers = (base_url or os.environ["LLM_BASE_URL"]).split(",")
+        self.base_url = servers[os.getpid() % len(servers)].rstrip("/")
         self.model = model or os.environ["LLM_MODEL"]
         self.key = os.environ.get("LLM_API_KEY", "none")
         self.calls = self.prompt_tokens = self.completion_tokens = 0
         self.seconds = 0.0
+        self.tools = TOOLS
 
     def __call__(self, messages, max_tokens=256):
-        body = json.dumps(dict(model=self.model, messages=messages, tools=TOOLS, temperature=0,
+        body = json.dumps(dict(model=self.model, messages=messages, tools=self.tools, temperature=0,
                                max_tokens=max_tokens)).encode()
         request = urllib.request.Request(self.base_url + "/chat/completions", body, {
             "Content-Type": "application/json", "Authorization": f"Bearer {self.key}"})

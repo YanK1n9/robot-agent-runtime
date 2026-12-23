@@ -1,0 +1,117 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 0,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera",
+  "fault": "moved"
+ },
+ "instruction": "pick up the alphabet soup and place it in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 282,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 2.9
+   },
+   "sim_step": 66
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3
+   },
+   "sim_step": 163
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 251
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 282
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 282
+  }
+ ],
+ "faults": [
+  {
+   "step": 43,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    16.7,
+    64.2
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 7814,
+  "completion_tokens": 138,
+  "seconds": 146.3
+ },
+ "wall_seconds": 160.98,
+ "protocol_sha256": "b2cb3db73bd47be6dbd775608e6a5980a2c1d0c9888b45b0f28e1aa1730ef58a"
+}

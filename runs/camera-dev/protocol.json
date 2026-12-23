@@ -1,0 +1,3 @@
+{"model": "Qwen3-8B", "seed": 0, "states": [0, 1], "tasks": {"libero_object": [0, 3, 6, 9], "libero_10": [0, 1, 7]},
+ "arms": ["rule_retry", "rule_verify", "closed_full"],
+ "conditions": {"nominal": {"sensor": "camera"}, "moved": {"sensor": "camera", "fault": "moved"}, "dropped": {"sensor": "camera", "fault": "dropped"}}}

@@ -1,0 +1,109 @@
+{
+ "arm": "closed_binary",
+ "scenario": {
+  "suite": "libero_object",
+  "task": 0,
+  "state": 0,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "pick up the alphabet soup and place it in the basket",
+ "success": false,
+ "finished": "invalid",
+ "sim_steps": 65,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.4
+   },
+   "sim_step": 65
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 65
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 65
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 65
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 65
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 65
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 65
+  }
+ ],
+ "faults": [
+  {
+   "step": 25,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    46.2,
+    45.8
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 13314,
+  "completion_tokens": 235,
+  "seconds": 148.43
+ },
+ "wall_seconds": 155.75,
+ "protocol_sha256": "39d2c17770b93981cf8cf0c94822b9f743dfbb26633756570de7998412aa4914"
+}

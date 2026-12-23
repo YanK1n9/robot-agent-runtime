@@ -24,6 +24,7 @@ MESSAGES = {
     "blocked": "The hand touched something above the grasp height and backed off.",
     "nothing_grasped": "The fingers closed completely, so the object was not at its mapped position.",
     "lost_object": "The object slipped out of the gripper while moving. Its position is now unknown.",
+    "no_free_spot": "There is no free spot on the table for the held object.",
     "motion_timeout": "The arm did not reach the requested pose in time.",
 }
 
@@ -48,9 +49,13 @@ class Result:
 
 
 class Skills:
-    """The map only changes on `look`, so a stale map is the agent's problem to notice."""
+    """The map only changes on `look`, so a stale map is the agent's problem to notice.
 
-    def __init__(self, world):
+    `extended` adds weighing, the names of blocking neighbours and `put_down`.
+    """
+
+    def __init__(self, world, extended=False):
+        self.extended = extended
         self.world = world
         self.arm = Arm(world)
         self.map = {}
@@ -93,7 +98,8 @@ class Skills:
         grasp_z = max(item.bottom + 0.008, item.top - min(0.030, 0.55 * height))
         grasp = self._plan_grasp(item, grasp_z)
         if grasp is None:
-            return fail("no_clear_grasp")
+            return fail("no_clear_grasp", **(dict(blocked_by=self._blockers(item, grasp_z))
+                                             if self.extended else {}))
         point, yaw = grasp
 
         travel = self._travel_height(exclude=())
@@ -102,6 +108,7 @@ class Skills:
         self.yaw = yaw
         if outcome != "reached":
             return fail("motion_timeout")
+        tare = self._still_force(OPEN) if self.extended else None
         self.world.notify("approach", object)
         outcome = self.arm.move((*point, grasp_z), yaw, OPEN, speed=0.20,
                                 force_limit=FORCE_LIMIT)
@@ -120,7 +127,42 @@ class Skills:
             return fail("lost_object")
         self.held = object
         self._hang = z - item.bottom  # how far the object reaches below the fingertips
-        return Result(True, "pick", data=dict(holding=object, finger_gap_cm=round(100 * opening, 1)))
+        data = dict(holding=object, finger_gap_cm=round(100 * opening, 1))
+        if self.extended:
+            pull = np.linalg.norm(self._still_force(CLOSE) - tare)
+            data["weight_g"] = int(round(1000 * float(pull) / 9.81, -1))
+        self.world.notify("lifted", object)
+        return Result(True, "pick", data=data)
+
+    def put_down(self):
+        """Set the held object on a free spot of the table."""
+        def fail(code, **data):
+            return Result(False, "put_down", code, data)
+
+        if not self.held:
+            return fail("hand_empty")
+        name = self.held
+        travel = self._travel_height(exclude=(name,)) + self._hang
+        here = self.world.proprio().position
+        spot = self._free_table_spot(name)
+        if spot is None:
+            return fail("no_free_spot", holding=name)
+        table = min(item.bottom for item in self.map.values())
+        for goal, limit in (((*here[:2], travel), None), ((*spot, travel), None),
+                            ((*spot, table + self._hang + 0.004), FORCE_LIMIT)):
+            outcome = self.arm.move(goal, self.yaw, CLOSE, holding=True, force_limit=limit,
+                                    speed=0.30 if limit is None else 0.15)
+            if outcome == "lost":
+                self.held = None
+                self._retreat(travel, OPEN)
+                return fail("lost_object")
+            if outcome == "timeout" and limit is None:
+                return fail("motion_timeout", holding=name)
+        self.held = None
+        self.arm.grip(OPEN)
+        self._retreat(travel, OPEN)
+        return Result(True, "put_down", data=dict(x_cm=round(100 * float(spot[0]), 1),
+                                                  y_cm=round(100 * float(spot[1]), 1)))
 
     def place(self, target):
         def fail(code, **data):
@@ -175,6 +217,46 @@ class Skills:
     def _travel_height(self, exclude):
         tops = [item.top for name, item in self.map.items() if name not in exclude]
         return max(tops) + CLEARANCE
+
+    def _blockers(self, item, grasp_z):
+        """Neighbours whose removal alone would open a grasp, else all close neighbours."""
+        everything, single = self.map, []
+        for name in everything:
+            if name != item.name:
+                self.map = {k: v for k, v in everything.items() if k != name}
+                if self._plan_grasp(item, grasp_z):
+                    single.append(name)
+        self.map = everything
+        near = [n for n, o in everything.items() if n != item.name
+                and np.linalg.norm(np.subtract(o.center, item.center)) < 0.13]
+        return single or near
+
+    def _free_table_spot(self, held):
+        """Nearest table spot that leaves room for the hand around the object."""
+        here = self.world.proprio().position[:2]
+        others = [o for n, o in self.map.items() if n != held]
+        item, best = self.map.get(held), None
+        radius = (item.long if item else 0.08) / 2
+        for x in np.arange(-.24, .19, .03):
+            for y in np.arange(-.32, .33, .03):
+                spot = np.array([x, y])
+                room = min((self._box_gap(spot, np.array([1.0, 0.0]), (2 * radius, 2 * radius), o)
+                            for o in others), default=1.0)
+                if room > 0.05:      # prefer spots the hand can also reach around later
+                    cost = np.linalg.norm(spot - here) + 6 * max(0, 0.10 - room)
+                    if best is None or cost < best[0]:
+                        best = cost, spot
+        return best and best[1]
+
+    def _still_force(self, grip, steps=14, settle=8):
+        """Mean wrist force while the arm holds its position."""
+        state = self.world.proprio()
+        goal, rotation, samples = state.position, state.rotation, []
+        for tick in range(steps):
+            state = self.arm._command(goal, rotation, grip)
+            if tick >= settle:
+                samples.append(state.force)
+        return np.mean(samples, axis=0)
 
     def _free_spot(self, box, held):
         """Spread objects inside a container by keeping away from its contents."""

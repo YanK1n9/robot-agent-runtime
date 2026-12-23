@@ -1,0 +1,3 @@
+{"model": "Qwen3-8B", "seed": 0, "states": [0], "tasks": {"libero_object": [0, 7], "libero_10": [0, 7]},
+ "arms": ["open_loop", "rule_retry", "closed_binary", "closed_full"],
+ "conditions": {"nominal": {}, "noise": {"noise_mm": 10}, "moved": {"fault": "moved"}, "dropped": {"fault": "dropped"}}}

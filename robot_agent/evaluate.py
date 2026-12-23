@@ -9,9 +9,12 @@ import traceback
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-from .agent import ARMS, ChatClient
+from . import agent, hybrid
+from .agent import ChatClient
 from .sim import Scenario, World, configure_libero
 from .skills import Skills
+
+ARMS = {**agent.ARMS, **hybrid.ARMS}
 
 
 def episode(job):
@@ -27,7 +30,7 @@ def episode(job):
         for _ in range(10):  # let released objects settle before scoring
             world.step([0, 0, 0, 0, 0, 0, -1.0])
         return dict(arm=arm, scenario=spec, instruction=world.instruction, success=world._success(),
-                    finished=trace.finished, sim_steps=policy_steps, calls=trace.calls,
+                    finished=trace.finished, expected=sorted(world._challenge.expected) if world._challenge else None, sim_steps=policy_steps, calls=trace.calls,
                     faults=world.events, llm=dict(
                         calls=chat.calls, prompt_tokens=chat.prompt_tokens,
                         completion_tokens=chat.completion_tokens, seconds=round(chat.seconds, 2)),

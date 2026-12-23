@@ -67,10 +67,14 @@ class Scenario:
     noise_mm: float = 0.0
     fault: str = "none"   # none | moved | dropped
     sensor: str = "state"   # state | camera
+    challenge: str = ""     # see challenges.py; empty for the original LIBERO goal
+    wording: str = "dev"    # dev | test
 
     def key(self):
         name = f"{self.suite}-{self.task}-{self.state}-s{self.seed}-n{self.noise_mm:g}-{self.fault}"
-        return name if self.sensor == "state" else f"{name}-{self.sensor}"
+        if self.sensor != "state":
+            name += f"-{self.sensor}"
+        return f"{name}-{self.challenge}-{self.wording}" if self.challenge else name
 
 
 class World:
@@ -104,6 +108,12 @@ class World:
         self._drop_left = 0
         self.steps = 0
         self.events = []
+        self._message = None
+        self._challenge = None
+        if scenario.challenge:
+            from .challenges import Challenge
+            self._challenge = Challenge(self, scenario.challenge, scenario.wording)
+            self.instruction = self._challenge.instruction
         for _ in range(SETTLE_STEPS):
             self.step(np.array([0, 0, 0, 0, 0, 0, -1.0]))
         self.steps = 0
@@ -163,6 +173,8 @@ class World:
 
     def notify(self, phase, name):
         """Tell the fault injector which phase started. Returns nothing to the caller."""
+        if phase == "lifted" and self._challenge:
+            self._message = self._challenge.on_lift() or self._message
         if self._fault_used:
             return
         if self.scenario.fault == "moved" and phase == "approach":
@@ -171,6 +183,11 @@ class World:
         elif self.scenario.fault == "dropped" and phase == "transport":
             self._fault_used = True
             self._drop_in = 6
+
+    def message(self):
+        """A new message from the user, delivered once, or None."""
+        text, self._message = self._message, None
+        return text
 
     # ---- simulator truth --------------------------------------------------
 
@@ -226,6 +243,8 @@ class World:
         self.events.append(dict(step=self.steps, fault="moved_skipped", object=name))
 
     def _success(self):
+        if self._challenge:
+            return self._challenge.success()
         return bool(self._env._check_success())
 
     def describe(self):
