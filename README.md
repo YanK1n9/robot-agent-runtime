@@ -81,8 +81,12 @@ CPU 物理仿真，不渲染，双路 Xeon 6530（128 个逻辑核），测量�
 
 依赖：LIBERO、robosuite 1.4.0、MuJoCo 3.3.7、PyTorch、transformers 4.57.6。以下命令在 Linux 上、项目根目录中运行，`LIBERO_ASSETS` 指向 LIBERO 资源目录。
 
+相机渲染需要 OSMesa（Ubuntu 上为 `libosmesa6`）。若库不在系统路径中，把所在目录加入 `LD_LIBRARY_PATH`；缺少它时相机相关的测试和实验会报错。
+
+两组实验所用的代码与当前主分支不同，复现时先切换到对应标签：相机实验用 `camera-results`，反馈实验用 `heldout-results`。
+
 ```bash
-export LIBERO_ASSETS=/path/to/libero-assets PYTHONPATH=. MUJOCO_GL=osmesa OMP_NUM_THREADS=1
+export LIBERO_ASSETS=/path/to/libero-assets PYTHONPATH=. MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa OMP_NUM_THREADS=1
 python -m pytest tests
 
 OMP_NUM_THREADS=32 python -m robot_agent.llm_server /path/to/Qwen3-8B &
@@ -117,3 +121,7 @@ python -m robot_agent.score runs/camera-heldout
 - **已知缺陷** 牛奶盒的顶部可能挂在手指上被带出篮子，放置动作仍报告成功。
 
 运行记录：实验二在 400/624 回合时因进程池卡死而中断。之后只改了进程调度并续跑，协议、技能、提示词和评分代码未变，修改已附在代码摘要文件末尾。
+
+## 许可证
+
+[MIT](LICENSE)
