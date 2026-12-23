@@ -68,8 +68,8 @@ def main():
             pending.append((path, (arm, spec)))
     print(f"{len(pending)} episodes to run", flush=True)
     failed = 0
-    # One process per episode batch keeps MuJoCo state isolated and memory bounded.
-    with ProcessPoolExecutor(args.workers, max_tasks_per_child=20) as pool:
+    # Workers are not recycled: max_tasks_per_child hung the pool once every worker hit its limit.
+    with ProcessPoolExecutor(args.workers) as pool:
         futures = {pool.submit(episode, job): path for path, job in pending}
         for count, future in enumerate(as_completed(futures), 1):
             row = future.result()
