@@ -1,0 +1,91 @@
+"""Score a finished run: success rates, paired comparisons and false completion claims."""
+
+import argparse
+import hashlib
+import json
+from collections import Counter, defaultdict
+from math import comb
+from pathlib import Path
+
+import numpy as np
+
+from .evaluate import expand
+from .sim import Scenario
+
+
+def wilson(hits, total, z=1.96):
+    rate, scale = hits / total, 1 + z * z / total
+    center = rate + z * z / (2 * total)
+    margin = z * np.sqrt(rate * (1 - rate) / total + z * z / (4 * total * total))
+    return [round(float((center - margin) / scale), 3), round(float((center + margin) / scale), 3)]
+
+
+def exact_mcnemar(wins, losses):
+    n = wins + losses
+    return min(1.0, 2 * sum(comb(n, k) for k in range(min(wins, losses) + 1)) / 2 ** n) if n else 1.0
+
+
+def paired(rows, first, second, keep, rng):
+    """Compare two arms on identical scenes; resample task-state clusters for the interval."""
+    clusters = defaultdict(list)
+    for scene, arms in rows.items():
+        if keep(scene):
+            clusters[scene[:3]].append((arms[first]["success"], arms[second]["success"]))
+    pairs = [p for group in clusters.values() for p in group]
+    wins = sum(a and not b for a, b in pairs)
+    losses = sum(b and not a for a, b in pairs)
+    groups = [np.array(g, dtype=float) for g in clusters.values()]
+    draws = []
+    for _ in range(4000):
+        sample = np.vstack([groups[i] for i in rng.integers(len(groups), size=len(groups))])
+        draws.append(sample[:, 0].mean() - sample[:, 1].mean())
+    return dict(first=first, second=second, pairs=len(pairs), first_only=wins, second_only=losses,
+                difference=round((wins - losses) / len(pairs), 3),
+                ci95=[round(float(v), 3) for v in np.percentile(draws, [2.5, 97.5])],
+                mcnemar_p=exact_mcnemar(wins, losses))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("run", type=Path)
+    args = parser.parse_args()
+    raw = (args.run / "protocol.json").read_bytes()
+    protocol, digest = json.loads(raw), hashlib.sha256(raw).hexdigest()
+    names = {json.dumps(v, sort_keys=True): k for k, v in protocol["conditions"].items()}
+    rows, cells = defaultdict(dict), defaultdict(list)
+    for arm, spec in expand(protocol):
+        row = json.loads((args.run / "episodes" / f"{arm}-{Scenario(**spec).key()}.json").read_text())
+        if row["protocol_sha256"] != digest or row["scenario"] != spec:
+            raise ValueError(f"Evidence does not match the protocol: {arm} {spec}")
+        extra = {k: v for k, v in spec.items() if k not in ("suite", "task", "state", "seed")}
+        condition = names[json.dumps(extra, sort_keys=True)]
+        rows[spec["suite"], spec["task"], spec["state"], condition][arm] = row
+        cells[arm, condition].append(row)
+        cells[arm, "all"].append(row)
+
+    table = {}
+    for (arm, condition), group in cells.items():
+        hits = sum(r["success"] for r in group)
+        table.setdefault(arm, {})[condition] = dict(
+            success=hits, episodes=len(group), rate=round(hits / len(group), 3), ci95=wilson(hits, len(group)),
+            sim_steps=round(float(np.mean([r["sim_steps"] for r in group])), 1),
+            llm_calls=round(float(np.mean([r["llm"]["calls"] for r in group])), 2),
+            claimed_done_but_failed=sum(r["finished"] == "done" and not r["success"] for r in group),
+            endings=dict(Counter(r["finished"] for r in group)))
+    rng = np.random.default_rng(0)
+    comparisons = [dict(scope=scope, **paired(rows, "closed_full", other, keep, rng))
+                   for other in ("open_loop", "closed_binary", "rule_retry")
+                   for scope, keep in (("disturbed", lambda s: s[3] != "nominal"),
+                                       ("nominal", lambda s: s[3] == "nominal"))]
+    by_length = {arm: {suite: "{}/{}".format(
+        sum(a[arm]["success"] for s, a in rows.items() if s[0] == suite),
+        sum(s[0] == suite for s in rows)) for suite in protocol["tasks"]} for arm in protocol["arms"]}
+    injected = Counter(e["fault"] for a in rows.values() for r in a.values() for e in r["faults"])
+    report = dict(protocol_sha256=digest, table=table, comparisons=comparisons, by_suite=by_length,
+                  faults_injected=injected)
+    (args.run / "report.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()

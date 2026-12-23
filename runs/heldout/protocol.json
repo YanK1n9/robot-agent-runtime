@@ -1,0 +1,18 @@
+{
+  "frozen_on": "2026-12-22",
+  "question": "Does structured execution feedback let a language model recover from disturbances that break a one-shot plan?",
+  "primary": "closed_full versus open_loop on disturbed scenes",
+  "secondary": ["closed_full versus closed_binary on disturbed scenes", "closed_full versus rule_retry on disturbed scenes"],
+  "notes": "Initial states 10-12 were not used while developing skills or prompts (development used 0-7). All failures count. Analysis is fixed in robot_agent/score.py.",
+  "model": "Qwen3-8B",
+  "seed": 0,
+  "states": [10, 11, 12],
+  "tasks": {"libero_object": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "libero_10": [0, 1, 7]},
+  "arms": ["open_loop", "rule_retry", "closed_binary", "closed_full"],
+  "conditions": {
+    "nominal": {},
+    "noise": {"noise_mm": 10},
+    "moved": {"fault": "moved"},
+    "dropped": {"fault": "dropped"}
+  }
+}

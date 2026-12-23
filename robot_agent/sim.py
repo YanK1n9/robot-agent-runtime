@@ -1,0 +1,209 @@
+"""LIBERO world: noisy perception, robot sensors and fault injection.
+
+Only `perceive`, `proprio` and `step` are meant for the skills. Everything that
+reads simulator truth starts with an underscore and is reserved for the sensor
+model, the fault injector and the final evaluator.
+"""
+
+import contextlib
+import json
+import os
+import tempfile
+from dataclasses import asdict, dataclass
+from importlib import metadata
+from pathlib import Path
+
+import numpy as np
+
+SETTLE_STEPS = 10
+
+
+def configure_libero():
+    """Point LIBERO at local assets without its interactive first-run prompt."""
+    assets = os.environ.get("LIBERO_ASSETS")
+    if not assets:
+        raise RuntimeError("Set LIBERO_ASSETS to the LIBERO assets directory.")
+    root = Path(metadata.distribution("hf-libero").locate_file("libero/libero"))
+    folder = Path(tempfile.gettempdir()) / f"robot-agent-libero-{os.getpid()}"
+    folder.mkdir(exist_ok=True)
+    (folder / "config.yaml").write_text(json.dumps({
+        "benchmark_root": str(root), "bddl_files": str(root / "bddl_files"),
+        "init_states": str(root / "init_files"), "datasets": str(folder), "assets": assets,
+    }))
+    os.environ["LIBERO_CONFIG_PATH"] = str(folder)
+    from libero import libero
+    libero._assets_path_cache = assets
+
+
+@dataclass(frozen=True)
+class Percept:
+    """What a pose estimator would report for one object (metres, radians)."""
+    name: str
+    center: tuple      # x, y of the footprint centre
+    bottom: float
+    top: float
+    narrow: float      # smallest horizontal width
+    long: float        # width perpendicular to it
+    axis: float        # direction of the narrow width, in the horizontal plane
+
+
+@dataclass(frozen=True)
+class Proprio:
+    position: np.ndarray
+    rotation: np.ndarray
+    opening: float     # distance between the two finger pads' joints
+    force: np.ndarray  # wrist force sensor
+
+
+@dataclass(frozen=True)
+class Scenario:
+    suite: str
+    task: int
+    state: int
+    seed: int = 0
+    noise_mm: float = 0.0
+    fault: str = "none"   # none | moved | dropped
+
+    def key(self):
+        return f"{self.suite}-{self.task}-{self.state}-s{self.seed}-n{self.noise_mm:g}-{self.fault}"
+
+
+class World:
+    def __init__(self, scenario):
+        from libero.libero import benchmark, get_libero_path
+        from libero.libero.envs.env_wrapper import ControlEnv
+        import torch
+
+        self.scenario = scenario
+        with contextlib.redirect_stdout(None):
+            suite = benchmark.get_benchmark_dict()[scenario.suite]()
+        spec = suite.get_task(scenario.task)
+        self.instruction = spec.language
+        folder = Path(get_libero_path("bddl_files")) / spec.problem_folder
+        self._wrapper = ControlEnv(
+            bddl_file_name=str(folder / spec.bddl_file), horizon=100_000,
+            has_renderer=False, has_offscreen_renderer=False, use_camera_obs=False)
+        self._wrapper.seed(scenario.seed)
+        self._wrapper.reset()
+        states = torch.load(
+            Path(get_libero_path("init_states")) / spec.problem_folder / spec.init_states_file,
+            weights_only=False)
+        self._wrapper.set_init_state(states[scenario.state])
+        self._env = self._wrapper.env
+        self._rng = np.random.default_rng(
+            [scenario.seed, scenario.task, scenario.state, int(scenario.noise_mm * 10)])
+        self._fault_used = False
+        self._drop_in = None
+        self._drop_left = 0
+        self.steps = 0
+        self.events = []
+        for _ in range(SETTLE_STEPS):
+            self.step(np.array([0, 0, 0, 0, 0, 0, -1.0]))
+        self.steps = 0
+
+    def close(self):
+        self._wrapper.close()
+
+    # ---- interface available to the skills -------------------------------
+
+    def step(self, action):
+        action = np.array(action, dtype=float)
+        if self._drop_in is not None:
+            self._drop_in -= 1
+            if self._drop_in == 0:
+                self._drop_in, self._drop_left = None, 12
+                self.events.append(dict(step=self.steps, fault="dropped"))
+        if self._drop_left:
+            self._drop_left -= 1
+            action[-1] = -1.0
+        self._obs, *_ = self._wrapper.step(action)
+        self.steps += 1
+
+    def proprio(self):
+        from scipy.spatial.transform import Rotation
+        return Proprio(
+            position=np.array(self._obs["robot0_eef_pos"]),
+            rotation=Rotation.from_quat(self._obs["robot0_eef_quat"]).as_matrix(),
+            opening=float(np.abs(self._obs["robot0_gripper_qpos"]).sum()),
+            force=np.array(self._env.robots[0].ee_force))
+
+    def perceive(self):
+        """One noisy detection per movable object or container."""
+        sigma = self.scenario.noise_mm / 1000
+        found = {}
+        for name in self._env.objects_dict:
+            low, high, center, narrow, long, axis = self._shape(name)
+            dx, dy, dz = self._rng.normal(0, 1, 3) * (sigma, sigma, sigma / 3)
+            found[name] = Percept(name, (center[0] + dx, center[1] + dy), low + dz, high + dz,
+                                  narrow, long, axis)
+        return found
+
+    def notify(self, phase, name):
+        """Tell the fault injector which phase started. Returns nothing to the caller."""
+        if self._fault_used:
+            return
+        if self.scenario.fault == "moved" and phase == "approach":
+            self._fault_used = True
+            self._displace(name)
+        elif self.scenario.fault == "dropped" and phase == "transport":
+            self._fault_used = True
+            self._drop_in = 6
+
+    # ---- simulator truth --------------------------------------------------
+
+    def _points(self, name):
+        model, data = self._env.sim.model._model, self._env.sim.data._data
+        clouds = []
+        for geom_name in self._env.objects_dict[name].contact_geoms:
+            geom = self._env.sim.model.geom_name2id(geom_name)
+            size, kind = model.geom_size[geom], model.geom_type[geom]
+            if kind == 7:  # mesh
+                mesh = model.geom_dataid[geom]
+                start = model.mesh_vertadr[mesh]
+                points = model.mesh_vert[start:start + model.mesh_vertnum[mesh]]
+            else:
+                corners = np.array(np.meshgrid(*[(-1, 1)] * 3)).reshape(3, -1).T
+                half = {6: size, 2: size[[0, 0, 0]], 5: size[[0, 0, 1]],
+                        3: size[[0, 0, 1]] + (0, 0, size[0])}[int(kind)]
+                points = corners * half
+            clouds.append(points @ data.geom_xmat[geom].reshape(3, 3).T + data.geom_xpos[geom])
+        return np.vstack(clouds)
+
+    def _shape(self, name):
+        points = self._points(name)
+        angles = np.linspace(0, np.pi, 36, endpoint=False)
+        spans = points[:, :2] @ np.array([np.cos(angles), np.sin(angles)])
+        widths = np.ptp(spans, axis=0)
+        best = int(np.argmin(widths))
+        across = (best + 18) % 36
+        mid = (spans.min(0) + spans.max(0)) / 2
+        u = np.array([np.cos(angles[best]), np.sin(angles[best])])
+        v = np.array([np.cos(angles[across]), np.sin(angles[across])])
+        return (points[:, 2].min(), points[:, 2].max(), mid[best] * u + mid[across] * v,
+                widths[best], widths[across], angles[best])
+
+    def _displace(self, name):
+        """Slide the object 6-10 cm to a free spot, as if someone nudged it."""
+        shapes = {n: self._shape(n) for n in self._env.objects_dict}
+        _, _, center, _, long, _ = shapes[name]
+        for angle, radius in zip(self._rng.uniform(0, 2 * np.pi, 200), self._rng.uniform(.06, .10, 200)):
+            offset = radius * np.array([np.cos(angle), np.sin(angle)])
+            goal = center + offset
+            clear = all(np.linalg.norm(goal - s[2]) > (long + s[4]) / 2 + .035
+                        for n, s in shapes.items() if n != name)
+            if clear and -.30 < goal[0] < .22 and abs(goal[1]) < .33:
+                joint = self._env.objects_dict[name].joints[-1]
+                qpos = self._env.sim.data.get_joint_qpos(joint).copy()
+                qpos[:2] += offset
+                self._env.sim.data.set_joint_qpos(joint, qpos)
+                self._env.sim.forward()
+                self.events.append(dict(step=self.steps, fault="moved", object=name,
+                                        offset_mm=(1000 * offset).round(1).tolist()))
+                return
+        self.events.append(dict(step=self.steps, fault="moved_skipped", object=name))
+
+    def _success(self):
+        return bool(self._env._check_success())
+
+    def describe(self):
+        return asdict(self.scenario)
