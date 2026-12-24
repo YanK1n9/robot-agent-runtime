@@ -1,0 +1,98 @@
+{
+ "arm": "rule_retry",
+ "scenario": {
+  "suite": "isaac",
+  "task": 4,
+  "state": 43,
+  "seed": 0
+ },
+ "instruction": "put both the ketchup and the butter in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 304,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7
+   },
+   "sim_step": 56
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 161
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 161
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.0
+   },
+   "sim_step": 244
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 304
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 304
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 748,
+  "completion_tokens": 132,
+  "seconds": 150.1
+ },
+ "wall_seconds": 193.34,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

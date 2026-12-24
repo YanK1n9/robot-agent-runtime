@@ -1,0 +1,269 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 33,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "test"
+ },
+ "instruction": "I'm thirsty. Pack everything one can drink into the basket.",
+ "success": true,
+ "finished": "call_limit",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 482,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.9,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 102
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 209
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 235
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.9,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 333
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 419
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 442
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 444
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 446
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 448
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 450
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 452
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 454
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 456
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 458
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 460
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 462
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 464
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 466
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 468
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 470
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 472
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 474
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 476
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 478
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 480
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 482
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 20,
+  "prompt_tokens": 31850,
+  "completion_tokens": 720,
+  "seconds": 2726.9
+ },
+ "wall_seconds": 2761.19,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

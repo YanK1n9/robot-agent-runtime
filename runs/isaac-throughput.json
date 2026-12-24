@@ -1,0 +1,41 @@
+{
+  "gpu": "NVIDIA RTX 6000 Ada Generation, otherwise idle; the other three GPUs of the machine were busy",
+  "backend": "Isaac Lab 3.1, Newton 1.9 MuJoCo Warp",
+  "control_hz": 20,
+  "torque_hz": 100,
+  "physics_hz": 200,
+  "scene": "Franka, table, basket, 7 objects at rest; random arm targets; no rendering",
+  "measured": "2026-12-23 with robot_agent/isaac_throughput.py, 60 ticks after 15 warm-up ticks, one run per size, before rolling friction was added to the objects",
+  "rows": [
+    {
+      "envs": 64,
+      "steps_per_second": 2479.5,
+      "ms_per_tick": 25.8,
+      "gpu_memory_mib": 1323
+    },
+    {
+      "envs": 256,
+      "steps_per_second": 9365.1,
+      "ms_per_tick": 27.3,
+      "gpu_memory_mib": 1387
+    },
+    {
+      "envs": 1024,
+      "steps_per_second": 34198.8,
+      "ms_per_tick": 29.9,
+      "gpu_memory_mib": 1615
+    },
+    {
+      "envs": 4096,
+      "steps_per_second": 80070.2,
+      "ms_per_tick": 51.2,
+      "gpu_memory_mib": 2585
+    },
+    {
+      "envs": 8192,
+      "steps_per_second": 89168.9,
+      "ms_per_tick": 91.9,
+      "gpu_memory_mib": 3901
+    }
+  ]
+}

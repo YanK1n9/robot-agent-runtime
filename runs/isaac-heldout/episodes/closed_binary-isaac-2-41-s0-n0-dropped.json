@@ -1,0 +1,213 @@
+{
+ "arm": "closed_binary",
+ "scenario": {
+  "suite": "isaac",
+  "task": 2,
+  "state": 41,
+  "seed": 0,
+  "fault": "dropped"
+ },
+ "instruction": "put both the alphabet soup and the cream cheese in the basket",
+ "success": false,
+ "finished": "call_limit",
+ "sim_steps": 95,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.2
+   },
+   "sim_step": 66
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 95
+  }
+ ],
+ "faults": [
+  {
+   "step": 71,
+   "fault": "dropped"
+  }
+ ],
+ "llm": {
+  "calls": 19,
+  "prompt_tokens": 43997,
+  "completion_tokens": 343,
+  "seconds": 2138.94
+ },
+ "wall_seconds": 2158.74,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

@@ -1,0 +1,186 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 75,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the tomato sauce and the butter.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "orange_juice_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 504,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 106
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -3.0,
+    "y_cm": 4.0
+   },
+   "sim_step": 173
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 7.3,
+    "weight_g": 320,
+    "likely_empty": false
+   },
+   "sim_step": 253
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted yes | inside no",
+    "problem": "wanted but not inside the basket: tomato sauce",
+    "said": [
+     "Two things for the basket: the tomato sauce and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 330
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 424
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 477
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted yes | inside yes",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the tomato sauce and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 504
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The basket contains the tomato sauce and the orange juice."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 504
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 330,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 504,
+   "inside": [
+    "orange_juice_1",
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 11610,
+  "completion_tokens": 427,
+  "seconds": 2636.73
+ },
+ "wall_seconds": 2760.83,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

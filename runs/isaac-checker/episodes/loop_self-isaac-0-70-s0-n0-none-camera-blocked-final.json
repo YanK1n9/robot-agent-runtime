@@ -1,0 +1,152 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 70,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the cream cheese for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 313,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.4,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 97
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 107
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 117
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 5.1,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 219
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 285
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | no  \ncream cheese | soft cheese made from milk and cream | yes  \nketchup | tomato-based sauce with vinegar and sugar | no  \nmilk | liquid from cows, rich in calcium | no  \norange juice | citrus fruit juice, naturally sweet | no  \ntomato sauce | cooked tomatoes with seasonings | no",
+    "problem": null,
+    "said": [
+     "Would you fetch the cream cheese for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 313
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 313
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 313,
+   "inside": [
+    "cream_cheese_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 9289,
+  "completion_tokens": 238,
+  "seconds": 1985.15
+ },
+ "wall_seconds": 2046.31,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

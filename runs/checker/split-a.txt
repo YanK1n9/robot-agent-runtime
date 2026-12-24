@@ -1,0 +1,4 @@
+spreads {'cases': 100, 'unreadable': 0, 'verdict_accuracy': 0.99, 'finished_scenes': 1, 'unfinished_scenes': 99, 'false_alarms': 1.0, 'missed_errors': 0.0, 'wanted_exact': 0.0, 'inside_exact': 0.97, 'inside_per_object': 0.996}
+tomato {'cases': 100, 'unreadable': 0, 'verdict_accuracy': 1.0, 'finished_scenes': 3, 'unfinished_scenes': 97, 'false_alarms': 0.0, 'missed_errors': 0.0, 'wanted_exact': 1.0, 'inside_exact': 0.99, 'inside_per_object': 0.999}
+drinks {'cases': 100, 'unreadable': 0, 'verdict_accuracy': 1.0, 'finished_scenes': 0, 'unfinished_scenes': 100, 'false_alarms': None, 'missed_errors': 0.0, 'wanted_exact': 1.0, 'inside_exact': 1.0, 'inside_per_object': 1.0}
+dairy {'cases': 100, 'unreadable': 0, 'verdict_accuracy': 1.0, 'finished_scenes': 2, 'unfinished_scenes': 98, 'false_alarms': 0.0, 'missed_errors': 0.0, 'wanted_exact': 1.0, 'inside_exact': 1.0, 'inside_per_object': 1.0}

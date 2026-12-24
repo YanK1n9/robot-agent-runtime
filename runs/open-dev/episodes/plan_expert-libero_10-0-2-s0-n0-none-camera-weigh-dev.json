@@ -1,0 +1,105 @@
+{
+ "arm": "plan_expert",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh"
+ },
+ "instruction": "Either the alphabet soup or the tomato sauce is empty. Put only the full one in the basket.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 409,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290
+   },
+   "sim_step": 106
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 194
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 220
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 40
+   },
+   "sim_step": 310
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 380
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 409
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1398,
+  "completion_tokens": 90,
+  "seconds": 310.3
+ },
+ "wall_seconds": 331.2,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

@@ -1,0 +1,248 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 57,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "test"
+ },
+ "instruction": "I only need the cream cheese. Get it into the basket.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 873,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.4,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 97
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 119
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 6.0,
+    "y_cm": -17.0
+   },
+   "sim_step": 194
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 216
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.5,
+    "weight_g": 320,
+    "likely_empty": false
+   },
+   "sim_step": 296
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 316
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "orange_juice_1"
+   },
+   "sim_step": 491
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 527
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 529
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 15.0,
+    "y_cm": -32.0
+   },
+   "sim_step": 627
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 661
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 663
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 764
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 781
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 842
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 871
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 873
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Only the cream cheese is in the basket, as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 873
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 15021,
+  "completion_tokens": 182,
+  "seconds": 1668.58
+ },
+ "wall_seconds": 1791.21,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

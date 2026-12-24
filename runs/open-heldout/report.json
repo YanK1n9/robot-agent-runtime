@@ -1,0 +1,730 @@
+{
+  "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800",
+  "table": {
+    "plan_rules": {
+      "semantic": {
+        "success": 11,
+        "episodes": 20,
+        "rate": 0.55,
+        "ci95": [
+          0.342,
+          0.742
+        ],
+        "sim_steps": 362.7,
+        "llm_calls": 1.4,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "all": {
+        "success": 26,
+        "episodes": 100,
+        "rate": 0.26,
+        "ci95": [
+          0.184,
+          0.354
+        ],
+        "sim_steps": 250.8,
+        "llm_calls": 1.6,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 100
+        }
+      },
+      "blocked": {
+        "success": 2,
+        "episodes": 20,
+        "rate": 0.1,
+        "ci95": [
+          0.028,
+          0.301
+        ],
+        "sim_steps": 63.0,
+        "llm_calls": 2.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "weigh": {
+        "success": 3,
+        "episodes": 20,
+        "rate": 0.15,
+        "ci95": [
+          0.052,
+          0.36
+        ],
+        "sim_steps": 287.6,
+        "llm_calls": 1.35,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "fallback": {
+        "success": 10,
+        "episodes": 20,
+        "rate": 0.5,
+        "ci95": [
+          0.299,
+          0.701
+        ],
+        "sim_steps": 117.7,
+        "llm_calls": 2.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "change": {
+        "success": 0,
+        "episodes": 20,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.161
+        ],
+        "sim_steps": 423.3,
+        "llm_calls": 1.25,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      }
+    },
+    "plan_expert": {
+      "semantic": {
+        "success": 11,
+        "episodes": 20,
+        "rate": 0.55,
+        "ci95": [
+          0.342,
+          0.742
+        ],
+        "sim_steps": 362.7,
+        "llm_calls": 1.4,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "all": {
+        "success": 38,
+        "episodes": 100,
+        "rate": 0.38,
+        "ci95": [
+          0.291,
+          0.478
+        ],
+        "sim_steps": 372.1,
+        "llm_calls": 1.61,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 100
+        }
+      },
+      "blocked": {
+        "success": 13,
+        "episodes": 20,
+        "rate": 0.65,
+        "ci95": [
+          0.433,
+          0.819
+        ],
+        "sim_steps": 659.0,
+        "llm_calls": 2.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "weigh": {
+        "success": 4,
+        "episodes": 20,
+        "rate": 0.2,
+        "ci95": [
+          0.081,
+          0.416
+        ],
+        "sim_steps": 297.6,
+        "llm_calls": 1.4,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "fallback": {
+        "success": 10,
+        "episodes": 20,
+        "rate": 0.5,
+        "ci95": [
+          0.299,
+          0.701
+        ],
+        "sim_steps": 117.7,
+        "llm_calls": 2.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      },
+      "change": {
+        "success": 0,
+        "episodes": 20,
+        "rate": 0.0,
+        "ci95": [
+          -0.0,
+          0.161
+        ],
+        "sim_steps": 423.3,
+        "llm_calls": 1.25,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 20
+        }
+      }
+    },
+    "loop": {
+      "semantic": {
+        "success": 13,
+        "episodes": 20,
+        "rate": 0.65,
+        "ci95": [
+          0.433,
+          0.819
+        ],
+        "sim_steps": 502.6,
+        "llm_calls": 8.55,
+        "claimed_done_but_failed": 6,
+        "endings": {
+          "done": 19,
+          "call_limit": 1
+        }
+      },
+      "all": {
+        "success": 83,
+        "episodes": 100,
+        "rate": 0.83,
+        "ci95": [
+          0.745,
+          0.891
+        ],
+        "sim_steps": 449.6,
+        "llm_calls": 7.62,
+        "claimed_done_but_failed": 16,
+        "endings": {
+          "done": 99,
+          "call_limit": 1
+        }
+      },
+      "blocked": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 682.2,
+        "llm_calls": 10.95,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "weigh": {
+        "success": 14,
+        "episodes": 20,
+        "rate": 0.7,
+        "ci95": [
+          0.481,
+          0.855
+        ],
+        "sim_steps": 365.2,
+        "llm_calls": 6.45,
+        "claimed_done_but_failed": 6,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 240.4,
+        "llm_calls": 5.25,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      },
+      "change": {
+        "success": 17,
+        "episodes": 20,
+        "rate": 0.85,
+        "ci95": [
+          0.64,
+          0.948
+        ],
+        "sim_steps": 457.2,
+        "llm_calls": 6.9,
+        "claimed_done_but_failed": 3,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "hybrid": {
+      "semantic": {
+        "success": 5,
+        "episodes": 20,
+        "rate": 0.25,
+        "ci95": [
+          0.112,
+          0.469
+        ],
+        "sim_steps": 572.9,
+        "llm_calls": 8.4,
+        "claimed_done_but_failed": 13,
+        "endings": {
+          "call_limit": 4,
+          "done": 16
+        }
+      },
+      "all": {
+        "success": 73,
+        "episodes": 100,
+        "rate": 0.73,
+        "ci95": [
+          0.636,
+          0.807
+        ],
+        "sim_steps": 506.5,
+        "llm_calls": 6.24,
+        "claimed_done_but_failed": 25,
+        "endings": {
+          "call_limit": 4,
+          "done": 96
+        }
+      },
+      "blocked": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 677.4,
+        "llm_calls": 7.05,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "weigh": {
+        "success": 8,
+        "episodes": 20,
+        "rate": 0.4,
+        "ci95": [
+          0.219,
+          0.613
+        ],
+        "sim_steps": 431.1,
+        "llm_calls": 5.4,
+        "claimed_done_but_failed": 12,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 284.7,
+        "llm_calls": 4.15,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "change": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 566.5,
+        "llm_calls": 6.2,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "all",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 100,
+      "first_only": 43,
+      "second_only": 8,
+      "difference": 0.35,
+      "ci95": [
+        0.26,
+        0.44
+      ],
+      "mcnemar_p": 6.867117736675254e-07
+    },
+    {
+      "scope": "semantic",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 6,
+      "difference": -0.3,
+      "ci95": [
+        -0.5,
+        -0.1
+      ],
+      "mcnemar_p": 0.03125
+    },
+    {
+      "scope": "blocked",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 7,
+      "second_only": 0,
+      "difference": 0.35,
+      "ci95": [
+        0.15,
+        0.55
+      ],
+      "mcnemar_p": 0.015625
+    },
+    {
+      "scope": "weigh",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 6,
+      "second_only": 2,
+      "difference": 0.2,
+      "ci95": [
+        -0.05,
+        0.45
+      ],
+      "mcnemar_p": 0.2890625
+    },
+    {
+      "scope": "fallback",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 10,
+      "second_only": 0,
+      "difference": 0.5,
+      "ci95": [
+        0.3,
+        0.7
+      ],
+      "mcnemar_p": 0.001953125
+    },
+    {
+      "scope": "change",
+      "first": "hybrid",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 20,
+      "second_only": 0,
+      "difference": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "mcnemar_p": 1.9073486328125e-06
+    },
+    {
+      "scope": "all",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 100,
+      "first_only": 46,
+      "second_only": 1,
+      "difference": 0.45,
+      "ci95": [
+        0.37,
+        0.53
+      ],
+      "mcnemar_p": 6.821210263296962e-13
+    },
+    {
+      "scope": "semantic",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 3,
+      "second_only": 1,
+      "difference": 0.1,
+      "ci95": [
+        -0.1,
+        0.3
+      ],
+      "mcnemar_p": 0.625
+    },
+    {
+      "scope": "blocked",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 7,
+      "second_only": 0,
+      "difference": 0.35,
+      "ci95": [
+        0.15,
+        0.55
+      ],
+      "mcnemar_p": 0.015625
+    },
+    {
+      "scope": "weigh",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 10,
+      "second_only": 0,
+      "difference": 0.5,
+      "ci95": [
+        0.3,
+        0.7
+      ],
+      "mcnemar_p": 0.001953125
+    },
+    {
+      "scope": "fallback",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 9,
+      "second_only": 0,
+      "difference": 0.45,
+      "ci95": [
+        0.25,
+        0.65
+      ],
+      "mcnemar_p": 0.00390625
+    },
+    {
+      "scope": "change",
+      "first": "loop",
+      "second": "plan_expert",
+      "pairs": 20,
+      "first_only": 17,
+      "second_only": 0,
+      "difference": 0.85,
+      "ci95": [
+        0.7,
+        1.0
+      ],
+      "mcnemar_p": 1.52587890625e-05
+    },
+    {
+      "scope": "all",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 5,
+      "second_only": 15,
+      "difference": -0.1,
+      "ci95": [
+        -0.18,
+        -0.02
+      ],
+      "mcnemar_p": 0.04138946533203125
+    },
+    {
+      "scope": "semantic",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 9,
+      "difference": -0.4,
+      "ci95": [
+        -0.65,
+        -0.15
+      ],
+      "mcnemar_p": 0.021484375
+    },
+    {
+      "scope": "blocked",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 6,
+      "difference": -0.3,
+      "ci95": [
+        -0.5,
+        -0.1
+      ],
+      "mcnemar_p": 0.03125
+    },
+    {
+      "scope": "fallback",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "change",
+      "first": "hybrid",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 3,
+      "second_only": 0,
+      "difference": 0.15,
+      "ci95": [
+        0.0,
+        0.3
+      ],
+      "mcnemar_p": 0.25
+    },
+    {
+      "scope": "all",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 100,
+      "first_only": 12,
+      "second_only": 0,
+      "difference": 0.12,
+      "ci95": [
+        0.07,
+        0.17
+      ],
+      "mcnemar_p": 0.00048828125
+    },
+    {
+      "scope": "semantic",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 20,
+      "first_only": 11,
+      "second_only": 0,
+      "difference": 0.55,
+      "ci95": [
+        0.35,
+        0.75
+      ],
+      "mcnemar_p": 0.0009765625
+    },
+    {
+      "scope": "weigh",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "fallback",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "change",
+      "first": "plan_expert",
+      "second": "plan_rules",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    }
+  ],
+  "by_suite": {
+    "plan_rules": {
+      "libero_10": "26/100"
+    },
+    "plan_expert": {
+      "libero_10": "38/100"
+    },
+    "loop": {
+      "libero_10": "83/100"
+    },
+    "hybrid": {
+      "libero_10": "73/100"
+    }
+  },
+  "faults_injected": {}
+}

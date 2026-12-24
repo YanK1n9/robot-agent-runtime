@@ -1,0 +1,97 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 1,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback"
+ },
+ "instruction": "Put the cream cheese in the basket. Only if that is impossible, put the ketchup in the basket instead.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 253,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 10
+   },
+   "sim_step": 124
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 157
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 224
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 251
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 253
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese is in the basket, as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 253
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 3,
+  "prompt_tokens": 3067,
+  "completion_tokens": 70,
+  "seconds": 383.9
+ },
+ "wall_seconds": 395.45,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

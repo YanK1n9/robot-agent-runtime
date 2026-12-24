@@ -1,0 +1,377 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback"
+ },
+ "instruction": "Put the tomato sauce in the basket. Only if that is impossible, put the alphabet soup in the basket instead.",
+ "success": false,
+ "finished": "call_limit",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 1025,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 30
+   },
+   "sim_step": 111
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 133
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -21.0,
+    "y_cm": 1.0
+   },
+   "sim_step": 203
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 209
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 211
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 211
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 213
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 215
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 10
+   },
+   "sim_step": 335
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 364
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -6.0,
+    "y_cm": 4.0
+   },
+   "sim_step": 440
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 456
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 458
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 458
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 460
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 462
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 30
+   },
+   "sim_step": 551
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 578
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -24.0,
+    "y_cm": 19.0
+   },
+   "sim_step": 662
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 678
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 680
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 680
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 682
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 684
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 30
+   },
+   "sim_step": 774
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 803
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -24.0,
+    "y_cm": 19.0
+   },
+   "sim_step": 886
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 902
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 904
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 904
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 906
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.4,
+    "weight_g": 20
+   },
+   "sim_step": 1003
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1025
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 18,
+  "prompt_tokens": 45023,
+  "completion_tokens": 374,
+  "seconds": 2214.08
+ },
+ "wall_seconds": 2255.81,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

@@ -1,0 +1,147 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 70,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the butter for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 395,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 185
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 299
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 364
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted yes | inside yes\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Would you fetch the butter for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 395
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter has been fetched and placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 395
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 395,
+   "inside": [
+    "butter_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 7484,
+  "completion_tokens": 140,
+  "seconds": 801.64
+ },
+ "wall_seconds": 908.69,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

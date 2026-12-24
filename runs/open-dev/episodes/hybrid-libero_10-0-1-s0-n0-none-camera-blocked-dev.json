@@ -1,0 +1,97 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 1,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked"
+ },
+ "instruction": "Put the butter in the basket. Nothing else should end up in the basket.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 258,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 7.5,
+    "weight_g": 10
+   },
+   "sim_step": 126
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 161
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 229
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 256
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 258
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter is in the basket, and no other objects are in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 258
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 3,
+  "prompt_tokens": 2951,
+  "completion_tokens": 74,
+  "seconds": 288.1
+ },
+ "wall_seconds": 304.4,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

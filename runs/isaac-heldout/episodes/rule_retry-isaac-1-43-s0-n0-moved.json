@@ -1,0 +1,129 @@
+{
+ "arm": "rule_retry",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 43,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the cream cheese and the butter in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "sim_steps": 335,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 68
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 68
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.3
+   },
+   "sim_step": 125
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 207
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 207
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.0
+   },
+   "sim_step": 278
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 335
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 335
+  }
+ ],
+ "faults": [
+  {
+   "step": 23,
+   "fault": "moved",
+   "object": "cream_cheese_1",
+   "offset_mm": [
+    9.8,
+    -69.3
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 746,
+  "completion_tokens": 131,
+  "seconds": 82.02
+ },
+ "wall_seconds": 136.77,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

@@ -1,0 +1,216 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 22,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "test"
+ },
+ "instruction": "Collect the products made from milk, including milk itself, in the basket.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1",
+  "cream_cheese_1",
+  "milk_1"
+ ],
+ "sim_steps": 591,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.6,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "milk_1"
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 193
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 301
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 348
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 379
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside yes\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no\n---\nalphabet soup | processed pasta and broth | no  \nbutter | dairy fat from milk | yes  \ncream cheese | cultured milk product | yes  \nketchup | tomato-based sauce | no  \nmilk | animal milk | yes  \norange juice | citrus fruit juice | no  \ntomato sauce | cooked tomato and seasonings | no",
+    "problem": "wanted but not inside the basket: butter",
+    "said": [
+     "Collect the products made from milk, including milk itself, in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 382
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 497
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 556
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 589
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside yes\ncream cheese | wanted no | inside yes\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no\n---\nalphabet soup | processed pasta and broth | no  \nbutter | dairy fat from milk | yes  \ncream cheese | cultured milk product | yes  \nketchup | tomato-based sauce | no  \nmilk | animal milk | yes  \norange juice | citrus fruit juice | no  \ntomato sauce | cooked tomato and seasonings | no",
+    "problem": null,
+    "said": [
+     "Collect the products made from milk, including milk itself, in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 591
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Milk, cream cheese, and butter, all made from milk, are successfully collected in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 591
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 382,
+   "inside": [
+    "cream_cheese_1",
+    "milk_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 591,
+   "inside": [
+    "butter_1",
+    "cream_cheese_1",
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 14,
+  "prompt_tokens": 17874,
+  "completion_tokens": 708,
+  "seconds": 817.78
+ },
+ "wall_seconds": 917.22,
+ "protocol_sha256": "61b97a17aebf1bd3f0c8f881735d3ce3fe5838d8504aa10c55333eb81fa33111"
+}

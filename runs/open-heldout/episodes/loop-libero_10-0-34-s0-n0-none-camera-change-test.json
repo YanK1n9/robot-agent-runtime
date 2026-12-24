@@ -1,0 +1,187 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 34,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "test"
+ },
+ "instruction": "The alphabet soup goes in the basket, and so does the butter.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1",
+  "butter_1",
+  "cream_cheese_1"
+ ],
+ "sim_steps": 720,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 178
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 178
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 271
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 6.0,
+    "y_cm": -8.0
+   },
+   "sim_step": 345
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 455
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 533
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 635
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 692
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 720
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup, cream cheese, and butter are all in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 720
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 12,
+  "prompt_tokens": 14879,
+  "completion_tokens": 242,
+  "seconds": 1951.26
+ },
+ "wall_seconds": 1971.27,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

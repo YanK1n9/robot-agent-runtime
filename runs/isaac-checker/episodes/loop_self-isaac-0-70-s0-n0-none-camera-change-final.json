@@ -1,0 +1,260 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 70,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the ketchup and the cream cheese.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1",
+  "ketchup_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 729,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 106
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 215
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 332
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 387
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 493
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 563
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | no  \ncream cheese | cultured milk and cream | yes  \nketchup | tomato paste and vinegar | yes  \nmilk | animal milk | no  \norange juice | citrus fruit juice | no  \ntomato sauce | cooked tomatoes and seasonings | yes",
+    "problem": "wanted but not inside the basket: cream cheese",
+    "said": [
+     "Two things for the basket: the ketchup and the cream cheese.",
+     "While you're at it, throw in the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 590
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "unknown_object",
+   "data": {},
+   "sim_step": 590
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 593
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "salad_dressing_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "salad_dressing_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 440,
+    "likely_empty": false
+   },
+   "sim_step": 682
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 694
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 723
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "unknown_object",
+   "data": {},
+   "sim_step": 723
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 726
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | no  \ncream cheese | cultured milk and cream | yes  \nketchup | tomato paste and vinegar | yes  \nmilk | animal milk | no  \norange juice | citrus fruit juice | no  \ntomato sauce | cooked tomatoes and seasonings | yes",
+    "problem": "wanted but not inside the basket: cream cheese",
+    "said": [
+     "Two things for the basket: the ketchup and the cream cheese.",
+     "While you're at it, throw in the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 729
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup and tomato sauce are in the basket, but the cream cheese could not be found or retrieved."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 729
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 590,
+   "inside": [
+    "cream_cheese_1",
+    "ketchup_1",
+    "tomato_sauce_1"
+   ],
+   "success": true
+  },
+  {
+   "step": 729,
+   "inside": [
+    "cream_cheese_1",
+    "ketchup_1",
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 19,
+  "prompt_tokens": 26876,
+  "completion_tokens": 553,
+  "seconds": 5473.44
+ },
+ "wall_seconds": 5588.99,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

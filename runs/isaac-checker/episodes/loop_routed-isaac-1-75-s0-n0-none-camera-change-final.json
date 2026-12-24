@@ -1,0 +1,203 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 75,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the ketchup and the butter.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "ketchup_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 564,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 107
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -12.0,
+    "y_cm": -32.0
+   },
+   "sim_step": 177
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 260
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 339
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted yes | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": "wanted but not inside the basket: ketchup",
+    "said": [
+     "Two things for the basket: the ketchup and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 360
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.5,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 452
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 538
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted yes | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": "wanted but not inside the basket: ketchup",
+    "said": [
+     "Two things for the basket: the ketchup and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 562
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "unknown_object",
+   "data": {},
+   "sim_step": 562
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 564
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The basket contains the orange juice, but the ketchup could not be found or placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 564
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 360,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 562,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": false
+  }
+ ],
+ "llm": {
+  "calls": 12,
+  "prompt_tokens": 17978,
+  "completion_tokens": 602,
+  "seconds": 1048.56
+ },
+ "wall_seconds": 1113.28,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

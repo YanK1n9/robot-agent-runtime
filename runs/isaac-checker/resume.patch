@@ -1,0 +1,81 @@
+--- frozen/robot_agent/isaac_world.py
++++ resumed/robot_agent/isaac_world.py
+@@ -292,6 +292,7 @@
+         self._target = np.zeros((count, 8))      # position, quaternion (xyzw), finger position
+         self._edits = []
+         self._lock = threading.Condition()
++        self.broken = set()                      # environments whose physics diverged; never used again
+         self._state = {}                         # slot -> "running" | "submitted" | "looking" | "away"
+         self.ticks = 0
+         self.after_tick = lambda: None
+@@ -314,6 +315,11 @@
+         poses = self.items.data.body_link_pose_w.torch.clone()
+         poses[..., :3] -= self.origins[:, None]
+         flat = self.torch.cat([hand, fingers, wrench, poses.flatten(1)], 1).cpu().numpy().astype(float)
++        sick = ~np.isfinite(flat).all(1) | (np.linalg.norm(flat[:, 3:7], axis=1) < .5)
++        if sick.any():
++            self.broken |= set(np.flatnonzero(sick).tolist())
++            flat[sick] = self._flat[sick]
++        self._flat = flat
+         self.quaternion = flat[:, 3:7]
+         self.rotation = Rotation.from_quat(self.quaternion).as_matrix()
+         self.position = flat[:, :3] + self.rotation[:, :, 2] * TIP_OFFSET
+@@ -402,7 +408,7 @@
+ 
+     def run(self, jobs, work):
+         """Run `work(world_factory, job)` for every job, one job per environment at a time."""
+-        jobs, results = list(enumerate(jobs)), {}
++        jobs, results, lost = list(enumerate(jobs)), {}, {}
+ 
+         def worker(slot):
+             while True:
+@@ -414,9 +420,20 @@
+                     index, job = jobs.pop(0)
+                 try:
+                     results[index] = work(slot, job)
++                except Diverged:       # start over in another environment, at most twice
++                    with self._lock:
++                        lost[index] = lost.get(index, 0) + 1
++                        if lost[index] < 3:
++                            jobs.insert(0, (index, job))
++                        else:
++                            results[index] = dict(error=f"physics diverged three times: {job}")
++                        print(f"environment {slot} diverged, attempt {lost[index]}: {job}", flush=True)
++                        del self._state[slot]
++                        self._lock.notify_all()
++                    return
+                 except Exception:      # an unfinished thread would stall every environment
+                     results[index] = dict(error=traceback.format_exc())
+-        slots = range(min(self.count, len(jobs)))
++        slots = [slot for slot in range(self.count) if slot not in self.broken][:len(jobs)]
+         self._state = {slot: "running" for slot in slots}
+         threads = [threading.Thread(target=worker, args=(slot,), daemon=True) for slot in slots]
+         for thread in threads:
+@@ -438,6 +455,7 @@
+                 self._lock.notify_all()
+         for thread in threads:
+             thread.join()
++        results |= {i: dict(error=f"no healthy environment left: {job}") for i, job in jobs}
+         return [results[i] for i in sorted(results)]
+ 
+     def submit(self, slot, target):
+@@ -446,6 +464,8 @@
+             self._state[slot] = "submitted"
+             self._lock.notify_all()
+             self._lock.wait_for(lambda: self._state[slot] == "running")
++            if slot in self.broken:
++                raise Diverged
+ 
+     def pictures(self, slot):
+         """Colour, depth and predicted classes from every camera; no simulated time passes."""
+@@ -487,6 +507,10 @@
+         if len(spots) == len(OBJECTS) + 1:
+             return spots
+     raise RuntimeError("no free layout found")
++
++
++class Diverged(Exception):
++    """The physics of one environment produced invalid numbers."""
+ 
+ 
+ class IsaacWorld(World):

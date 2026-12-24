@@ -1,0 +1,137 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "isaac",
+  "task": 2,
+  "state": 43,
+  "seed": 0,
+  "fault": "dropped"
+ },
+ "instruction": "put both the alphabet soup and the cream cheese in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 386,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.1
+   },
+   "sim_step": 54
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 81
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 81
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.3
+   },
+   "sim_step": 178
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 256
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3
+   },
+   "sim_step": 322
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 386
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Both the alphabet soup and the cream cheese have been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 386
+  }
+ ],
+ "faults": [
+  {
+   "step": 59,
+   "fault": "dropped"
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 12337,
+  "completion_tokens": 185,
+  "seconds": 1189.83
+ },
+ "wall_seconds": 1256.22,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

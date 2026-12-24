@@ -1,0 +1,242 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 76,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "final"
+ },
+ "instruction": "Guests are coming. Everything we could pour them to drink belongs in the basket.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 916,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 97
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 150
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.8,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 240
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 312
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.6,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 402
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 461
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 571
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 698
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | canned food, made of pasta and broth | no  \nbutter | dairy product, made from cream | no  \ncream cheese | dairy spread, made from cream and cheese | no  \nketchup | condiment, made from tomatoes and vinegar | yes  \nmilk | dairy beverage, made from cow's milk | yes  \norange juice | fruit beverage, made from oranges | yes  \ntomato sauce | condiment, made from tomatoes and spices | yes",
+    "problem": "wanted but not inside the basket: ketchup",
+    "said": [
+     "Guests are coming. Everything we could pour them to drink belongs in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 724
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.7,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 841
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 892
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | canned food, made of pasta and broth | no  \nbutter | dairy product, made from cream | no  \ncream cheese | dairy spread, made from cream | no  \nketchup | condiment, made from tomatoes and vinegar | yes  \nmilk | dairy beverage, made from cow's milk | yes  \norange juice | fruit beverage, made from oranges | yes  \ntomato sauce | condiment, made from tomatoes and spices | yes",
+    "problem": null,
+    "said": [
+     "Guests are coming. Everything we could pour them to drink belongs in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 916
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "All drinkable items (milk, orange juice, ketchup, and tomato sauce) have been placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 916
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 724,
+   "inside": [
+    "milk_1",
+    "orange_juice_1",
+    "tomato_sauce_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 916,
+   "inside": [
+    "milk_1",
+    "orange_juice_1",
+    "tomato_sauce_1"
+   ],
+   "success": false
+  }
+ ],
+ "llm": {
+  "calls": 15,
+  "prompt_tokens": 20069,
+  "completion_tokens": 950,
+  "seconds": 1253.02
+ },
+ "wall_seconds": 1342.8,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

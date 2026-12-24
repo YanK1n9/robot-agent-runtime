@@ -1,0 +1,83 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 39,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the alphabet soup in the basket. If you cannot get it, the cream cheese will do.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 184,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 111
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 184
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup is in the basket as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 184
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3838,
+  "completion_tokens": 82,
+  "seconds": 433.79
+ },
+ "wall_seconds": 442.43,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

@@ -1,0 +1,100 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "isaac",
+  "task": 3,
+  "state": 44,
+  "seed": 0
+ },
+ "instruction": "put both the orange juice and the butter in the basket",
+ "success": false,
+ "finished": "done",
+ "sim_steps": 291,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.9
+   },
+   "sim_step": 54
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 155
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.0
+   },
+   "sim_step": 239
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 291
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Both the orange juice and the butter have been placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 291
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6729,
+  "completion_tokens": 129,
+  "seconds": 1138.5
+ },
+ "wall_seconds": 1190.8,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

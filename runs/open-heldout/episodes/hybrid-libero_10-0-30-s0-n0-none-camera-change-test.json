@@ -1,0 +1,151 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 30,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "test"
+ },
+ "instruction": "The ketchup goes in the basket, and so does the milk.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "ketchup_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 457,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 130
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 222
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 244
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 246
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 354
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 370
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 434
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 455
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 457
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup and tomato sauce are in the basket, and the milk was not moved."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 457
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 6200,
+  "completion_tokens": 119,
+  "seconds": 493.01
+ },
+ "wall_seconds": 517.14,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

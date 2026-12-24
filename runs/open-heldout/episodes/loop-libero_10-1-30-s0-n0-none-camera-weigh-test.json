@@ -1,0 +1,83 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 30,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the tomato sauce or the alphabet soup. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 182,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.4,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 112
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 182
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The tomato sauce, which still has contents, has been placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 182
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 4098,
+  "completion_tokens": 275,
+  "seconds": 611.92
+ },
+ "wall_seconds": 620.7,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

@@ -1,0 +1,188 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 58,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "test"
+ },
+ "instruction": "I'm thirsty. Pack everything one can drink into the basket.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 1263,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 110
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 186
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.7,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 273
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 327
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 349
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 611
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "orange_juice_1"
+   },
+   "sim_step": 775
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "orange_juice_1"
+   },
+   "sim_step": 935
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "orange_juice_1"
+   },
+   "sim_step": 935
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "orange_juice_1"
+   },
+   "sim_step": 1096
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1263
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Milk is in the basket; orange juice could not be placed due to a motion error."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1263
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 13,
+  "prompt_tokens": 21249,
+  "completion_tokens": 1008,
+  "seconds": 4377.94
+ },
+ "wall_seconds": 4559.86,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

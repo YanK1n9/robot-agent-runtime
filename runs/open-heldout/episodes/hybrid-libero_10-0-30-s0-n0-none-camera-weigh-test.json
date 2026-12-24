@@ -1,0 +1,157 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 30,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 399,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 107
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 128
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 190
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 216
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 30,
+    "likely_empty": true
+   },
+   "sim_step": 305
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 321
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -12.0,
+    "y_cm": 1.0
+   },
+   "sim_step": 391
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 397
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 399
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup, which still has something in it, is in the basket; the empty tomato sauce remains on the table."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 399
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 7898,
+  "completion_tokens": 164,
+  "seconds": 683.74
+ },
+ "wall_seconds": 709.64,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

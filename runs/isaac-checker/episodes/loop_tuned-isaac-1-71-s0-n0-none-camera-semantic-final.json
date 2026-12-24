@@ -1,0 +1,556 @@
+{
+ "arm": "loop_tuned",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 71,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "final"
+ },
+ "instruction": "Guests are coming. Everything we could pour them to drink belongs in the basket.",
+ "success": false,
+ "finished": "call_limit",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 1857,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 21
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.4,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 199
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.9,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 292
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 358
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.0,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 454
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 518
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 10.6
+   },
+   "sim_step": 739
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 754
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 754
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "alphabet_soup_1",
+     "tomato_sauce_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 754
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 860
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 15.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 945
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 945
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1"
+    ]
+   },
+   "sim_step": 945
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 971
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1"
+    ]
+   },
+   "sim_step": 971
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 1095
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 1188
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside yes",
+    "problem": "inside the basket but not wanted: milk, tomato sauce",
+    "said": [
+     "Guests are coming. Everything we could pour them to drink belongs in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 1207
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1207
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1209
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 1328
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -29.0
+   },
+   "sim_step": 1433
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1433
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 1433
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1433
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1465
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1465
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 1465
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1465
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1468
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.7,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 1602
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -29.0
+   },
+   "sim_step": 1691
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1691
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "tomato_sauce_1",
+     "milk_1"
+    ]
+   },
+   "sim_step": 1691
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 1691
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1724
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 1857
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 1207,
+   "inside": [
+    "milk_1",
+    "orange_juice_1",
+    "tomato_sauce_1"
+   ],
+   "success": false
+  }
+ ],
+ "llm": {
+  "calls": 39,
+  "prompt_tokens": 98285,
+  "completion_tokens": 791,
+  "seconds": 5889.68
+ },
+ "wall_seconds": 6096.7,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

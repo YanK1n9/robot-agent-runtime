@@ -1,0 +1,134 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 77,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the ketchup and the tomato sauce.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 371,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.5,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 102
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 0.0,
+    "y_cm": -32.0
+   },
+   "sim_step": 183
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 281
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 346
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | canned soup with letters | no  \nbutter | dairy fat from cream | no  \ncream cheese | soft cheese from milk and cream | no  \nketchup | tomato-based condiment | no  \nmilk | liquid from cows | no  \norange juice | juice from oranges | no  \ntomato sauce | cooked tomato-based sauce | yes",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the ketchup and the tomato sauce.",
+     "Scratch the ketchup. I'll only take the other."
+    ],
+    "readable": true
+   },
+   "sim_step": 371
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Only the tomato sauce is in the basket, as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 371
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 371,
+   "inside": [
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 6390,
+  "completion_tokens": 192,
+  "seconds": 1368.33
+ },
+ "wall_seconds": 1424.22,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

@@ -1,0 +1,90 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 5,
+  "state": 42,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the tomato sauce and the milk in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 229,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 70
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 70
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.5
+   },
+   "sim_step": 131
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 229
+  }
+ ],
+ "faults": [
+  {
+   "step": 29,
+   "fault": "moved",
+   "object": "tomato_sauce_1",
+   "offset_mm": [
+    -74.2,
+    7.8
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 745,
+  "completion_tokens": 132,
+  "seconds": 180.54
+ },
+ "wall_seconds": 213.91,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

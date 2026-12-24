@@ -1,0 +1,82 @@
+{
+  "frozen_on": "2026-12-23",
+  "question": "On tasks that need meaning, information gained by acting, or a change of plan, does a model in the loop beat one plan plus scripted recovery?",
+  "primary": "hybrid versus plan_expert over all five kinds",
+  "secondary": [
+    "loop versus plan_expert",
+    "hybrid versus loop",
+    "plan_expert versus plan_rules"
+  ],
+  "notes": "States 30-39 and the 'test' wording were not used in development (states 0-5, 'dev' wording). Changes of mind and weighing cannot be solved by one plan except by luck; this is the point of the comparison and is reported per kind. All failures count. Analysis is fixed in robot_agent/score.py.",
+  "model": "Qwen3-30B-A3B",
+  "seed": 0,
+  "states": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "tasks": {
+    "libero_10": [
+      0,
+      1
+    ]
+  },
+  "arms": [
+    "plan_rules",
+    "plan_expert",
+    "loop",
+    "hybrid"
+  ],
+  "compare": [
+    [
+      "hybrid",
+      "plan_expert"
+    ],
+    [
+      "loop",
+      "plan_expert"
+    ],
+    [
+      "hybrid",
+      "loop"
+    ],
+    [
+      "plan_expert",
+      "plan_rules"
+    ]
+  ],
+  "conditions": {
+    "semantic": {
+      "sensor": "camera",
+      "challenge": "semantic",
+      "wording": "test"
+    },
+    "blocked": {
+      "sensor": "camera",
+      "challenge": "blocked",
+      "wording": "test"
+    },
+    "weigh": {
+      "sensor": "camera",
+      "challenge": "weigh",
+      "wording": "test"
+    },
+    "fallback": {
+      "sensor": "camera",
+      "challenge": "fallback",
+      "wording": "test"
+    },
+    "change": {
+      "sensor": "camera",
+      "challenge": "change",
+      "wording": "test"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 70,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "final"
+ },
+ "instruction": "My daughter wants to see which of these are dairy. Gather all of them in the basket.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1",
+  "cream_cheese_1",
+  "milk_1"
+ ],
+ "sim_steps": 557,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.4,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 127
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 183
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 286
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 343
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.7,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 442
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 534
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 555
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | processed pasta in broth | no  \nbutter | churned dairy fat | yes  \ncream cheese | cultured dairy spread | yes  \nketchup | tomato-based sauce with vinegar | no  \nmilk | animal-derived liquid | yes  \norange juice | citrus fruit extract | no  \ntomato sauce | cooked tomato mixture | no",
+    "problem": null,
+    "said": [
+     "My daughter wants to see which of these are dairy. Gather all of them in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 557
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "All dairy items (cream_cheese_1, butter_1, milk_1) have been gathered in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 557
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 557,
+   "inside": [
+    "butter_1",
+    "cream_cheese_1",
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 11438,
+  "completion_tokens": 543,
+  "seconds": 3437.9
+ },
+ "wall_seconds": 3508.25,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

@@ -1,0 +1,189 @@
+{
+ "arm": "rule_retry",
+ "scenario": {
+  "suite": "isaac",
+  "task": 4,
+  "state": 42,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the ketchup and the butter in the basket",
+ "success": false,
+ "finished": "plan_end",
+ "sim_steps": 594,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 57
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 57
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7
+   },
+   "sim_step": 95
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 205
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.0
+   },
+   "sim_step": 434
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "butter_1"
+   },
+   "sim_step": 594
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 594
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "butter_1"
+   },
+   "sim_step": 594
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 594
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "butter_1"
+   },
+   "sim_step": 594
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 594
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "butter_1"
+   },
+   "sim_step": 594
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 594
+  }
+ ],
+ "faults": [
+  {
+   "step": 30,
+   "fault": "moved",
+   "object": "ketchup_1",
+   "offset_mm": [
+    -98.5,
+    0.1
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 746,
+  "completion_tokens": 132,
+  "seconds": 148.91
+ },
+ "wall_seconds": 237.43,
+ "protocol_sha256": "73be8f7ec0498a052d54af24a3312437be156651e584c5451b1830f05f7d8789"
+}

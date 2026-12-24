@@ -66,12 +66,16 @@ def main():
         if count[0] % args.every == 0:
             frame()
     world.step = step
-    skills = Skills(world)
+    skills = Skills(world, extended=bool(world.scenario.challenge))
+    if world.scenario.challenge:
+        lines[:] = [f"user: {world.instruction}", ""]
+        for _ in range(50):
+            frame()
     for call in saved["calls"]:
         name = call["tool"]
         lines[0] = f"agent: {name}({', '.join(call['arguments'].values()) if name != 'done' else ''})"
         if name == "done":
-            lines[1] = f"official goal reached: {world._success()}"
+            lines[1] = f"goal reached: {world._success()}"
             for _ in range(30):
                 frame()
             break
@@ -83,6 +87,11 @@ def main():
         lines[1] = "ok" if result.ok else f"failed: {result.code}"
         for _ in range(12):
             frame()
+        news = world.message() if world.scenario.challenge else None
+        if news:
+            lines[:] = [f"user: {news}", ""]
+            for _ in range(50):
+                frame()
     video.release()
     print(args.output, "replayed", len(saved["calls"]), "calls")
 

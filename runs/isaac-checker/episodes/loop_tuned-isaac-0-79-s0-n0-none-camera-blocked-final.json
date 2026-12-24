@@ -1,0 +1,174 @@
+{
+ "arm": "loop_tuned",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 79,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the cream cheese for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 558,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 110
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 12.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 194
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.5,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 275
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 3.0,
+    "y_cm": -32.0
+   },
+   "sim_step": 355
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 320,
+    "likely_empty": false
+   },
+   "sim_step": 454
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 525
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted yes | inside yes\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Would you fetch the cream cheese for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 558
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Cream cheese has been successfully fetched and placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 558
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 558,
+   "inside": [
+    "cream_cheese_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 10282,
+  "completion_tokens": 181,
+  "seconds": 3596.38
+ },
+ "wall_seconds": 3678.06,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

@@ -1,0 +1,155 @@
+{
+ "arm": "closed_binary",
+ "scenario": {
+  "suite": "isaac",
+  "task": 2,
+  "state": 20,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the alphabet soup and the cream cheese in the basket",
+ "success": true,
+ "finished": "done",
+ "sim_steps": 425,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 57
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.3
+   },
+   "sim_step": 128
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 204
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 267
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.2
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 309
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.1
+   },
+   "sim_step": 362
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 425
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Both the alphabet soup and the cream cheese are placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 425
+  }
+ ],
+ "faults": [
+  {
+   "step": 18,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    -47.3,
+    40.5
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 12837,
+  "completion_tokens": 205,
+  "seconds": 131.68
+ },
+ "wall_seconds": 182.8,
+ "protocol_sha256": "53a3de19498d30a9aef504ac37064589f2bed33737fc2a0af887d780017c71af"
+}

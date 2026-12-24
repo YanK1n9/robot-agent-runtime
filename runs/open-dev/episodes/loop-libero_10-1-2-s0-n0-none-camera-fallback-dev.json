@@ -1,0 +1,91 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback"
+ },
+ "instruction": "Put the cream cheese in the basket. Only if that is impossible, put the milk in the basket instead.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 202,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 30
+   },
+   "sim_step": 101
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 202
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk was placed in the basket as the cream cheese could not be reached."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 202
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 4897,
+  "completion_tokens": 110,
+  "seconds": 409.38
+ },
+ "wall_seconds": 418.16,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

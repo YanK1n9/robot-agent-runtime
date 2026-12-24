@@ -1,0 +1,85 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 59,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "test"
+ },
+ "instruction": "Collect the products made from milk, including milk itself, in the basket.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "butter_1",
+  "cream_cheese_1",
+  "milk_1"
+ ],
+ "sim_steps": 158,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.1,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 101
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 158
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Milk_1 has been placed in the basket, and no other milk-based products were found."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 158
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3977,
+  "completion_tokens": 234,
+  "seconds": 1195.51
+ },
+ "wall_seconds": 1220.65,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

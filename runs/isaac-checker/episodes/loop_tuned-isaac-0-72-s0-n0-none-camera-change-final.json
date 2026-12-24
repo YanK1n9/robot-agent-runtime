@@ -1,0 +1,199 @@
+{
+ "arm": "loop_tuned",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 72,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the milk and the butter.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 541,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 20
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.8,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 104
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "milk_1"
+   },
+   "sim_step": 104
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 170
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.7,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 259
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 318
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted yes | inside no\ntomato sauce | wanted no | inside no",
+    "problem": "wanted but not inside the basket: orange juice",
+    "said": [
+     "Two things for the basket: the milk and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 341
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 464
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 511
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the milk and the butter.",
+     "Hmm, on second thought, make it the orange juice and not the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 541
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk and orange juice are in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 541
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 341,
+   "inside": [
+    "milk_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 541,
+   "inside": [
+    "milk_1",
+    "orange_juice_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 13226,
+  "completion_tokens": 438,
+  "seconds": 1924.5
+ },
+ "wall_seconds": 2051.58,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

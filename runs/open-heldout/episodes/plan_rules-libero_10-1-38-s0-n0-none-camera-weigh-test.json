@@ -1,0 +1,108 @@
+{
+ "arm": "plan_rules",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 38,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the orange juice or the milk. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 433,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 200
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 224
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 313
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 408
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 433
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1427,
+  "completion_tokens": 132,
+  "seconds": 217.36
+ },
+ "wall_seconds": 231.1,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

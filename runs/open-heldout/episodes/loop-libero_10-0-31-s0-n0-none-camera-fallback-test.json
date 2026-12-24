@@ -1,0 +1,83 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 31,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the milk in the basket. If you cannot get it, the cream cheese will do.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 205,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 102
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk is in the basket as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 205
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3834,
+  "completion_tokens": 81,
+  "seconds": 644.39
+ },
+ "wall_seconds": 652.71,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

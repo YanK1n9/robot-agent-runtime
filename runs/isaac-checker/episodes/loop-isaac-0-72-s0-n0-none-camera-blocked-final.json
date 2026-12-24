@@ -1,0 +1,209 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 72,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the butter for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 794,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1",
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.3,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 94
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -8.0
+   },
+   "sim_step": 189
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.7,
+    "weight_g": 320,
+    "likely_empty": false
+   },
+   "sim_step": 284
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -3.0,
+    "y_cm": 4.0
+   },
+   "sim_step": 356
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 5.4
+   },
+   "sim_step": 424
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 500
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 0.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 565
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 5.8
+   },
+   "sim_step": 628
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 640
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 736
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 794
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter has been successfully fetched and placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 794
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 14,
+  "prompt_tokens": 18613,
+  "completion_tokens": 271,
+  "seconds": 2888.6
+ },
+ "wall_seconds": 3012.4,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

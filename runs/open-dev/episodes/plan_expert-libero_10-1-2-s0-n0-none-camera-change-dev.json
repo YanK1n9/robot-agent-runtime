@@ -1,0 +1,151 @@
+{
+ "arm": "plan_expert",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change"
+ },
+ "instruction": "Put the orange juice and the butter in the basket.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 654,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 30
+   },
+   "sim_step": 101
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 214
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 236
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 2.1
+   },
+   "sim_step": 322
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 348
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 1.5
+   },
+   "sim_step": 424
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 449
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 1.6
+   },
+   "sim_step": 525
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 551
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 1.6
+   },
+   "sim_step": 628
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 654
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 669,
+  "completion_tokens": 87,
+  "seconds": 186.89
+ },
+ "wall_seconds": 205.48,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

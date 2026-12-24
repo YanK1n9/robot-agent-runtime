@@ -1,0 +1,54 @@
+{
+  "frozen_on": "2026-12-23",
+  "model": "Qwen3-8B",
+  "seed": 0,
+  "question": "Does the closed loop still recover on Isaac Lab when objects are located by two RGB-D cameras, with a segmentation network trained on LIBERO renderings only?",
+  "primary": "closed_full versus open_loop on disturbed camera scenes",
+  "secondary": [
+    "closed_full with cameras versus closed_full with simulator state",
+    "closed_full versus rule_retry on disturbed camera scenes"
+  ],
+  "notes": "LIBERO's own meshes, textures and collision shapes in Isaac Lab 3.1 with the Newton backend and renderer. The network was not retrained. Scene lighting was chosen on layouts 20-22; layouts 60-67 were not used in development. GPU physics is not bitwise deterministic. All failures count. Analysis is fixed in robot_agent/score.py. Only the three object pairs that LIBERO-10 also uses: in development the added pairs with a tall carton often failed even undisturbed, because the second object came to rest on top of the first.",
+  "states": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "tasks": {
+    "isaac": [
+      0,
+      1,
+      2
+    ]
+  },
+  "arms": [
+    "open_loop",
+    "rule_retry",
+    "closed_full"
+  ],
+  "conditions": {
+    "nominal/camera": {
+      "sensor": "camera"
+    },
+    "moved/camera": {
+      "fault": "moved",
+      "sensor": "camera"
+    },
+    "dropped/camera": {
+      "fault": "dropped",
+      "sensor": "camera"
+    },
+    "nominal/state": {},
+    "moved/state": {
+      "fault": "moved"
+    },
+    "dropped/state": {
+      "fault": "dropped"
+    }
+  }
+}

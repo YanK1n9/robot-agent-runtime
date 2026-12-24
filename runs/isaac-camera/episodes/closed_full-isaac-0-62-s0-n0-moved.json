@@ -1,0 +1,152 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 62,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 423,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.0
+   },
+   "sim_step": 68
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.1
+   },
+   "sim_step": 140
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 206
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.0
+   },
+   "sim_step": 295
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 295
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.2
+   },
+   "sim_step": 348
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 423
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 423
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Both the alphabet soup and the tomato sauce are now in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 423
+  }
+ ],
+ "faults": [
+  {
+   "step": 29,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    7.3,
+    92.4
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 14165,
+  "completion_tokens": 199,
+  "seconds": 828.74
+ },
+ "wall_seconds": 890.92,
+ "protocol_sha256": "88dbd2dcb49c7ff93cd07f3a3d03ca4e04832bff648ff8420be38085ee68d884"
+}

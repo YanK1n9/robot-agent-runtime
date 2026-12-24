@@ -1,0 +1,123 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback"
+ },
+ "instruction": "Put the ketchup in the basket. Only if that is impossible, put the cream cheese in the basket instead.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 256,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 10
+   },
+   "sim_step": 131
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 164
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 224
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 254
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 256
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese is in the basket, as the ketchup could not be reached."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 256
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 6016,
+  "completion_tokens": 111,
+  "seconds": 861.75
+ },
+ "wall_seconds": 875.06,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

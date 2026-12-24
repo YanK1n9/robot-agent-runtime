@@ -1,0 +1,110 @@
+{
+ "arm": "plan_rules",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 31,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "test"
+ },
+ "instruction": "The ketchup goes in the basket, and so does the alphabet soup.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "alphabet_soup_1",
+  "ketchup_1",
+  "milk_1"
+ ],
+ "sim_steps": 443,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 109
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 217
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 239
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 348
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 421
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 443
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1369,
+  "completion_tokens": 106,
+  "seconds": 238.59
+ },
+ "wall_seconds": 252.99,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

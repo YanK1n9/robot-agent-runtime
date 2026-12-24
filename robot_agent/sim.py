@@ -77,6 +77,20 @@ class Scenario:
         return f"{name}-{self.challenge}-{self.wording}" if self.challenge else name
 
 
+def bounding_footprint(points):
+    """Bottom, top, centre, narrow width, long width and narrow axis of a point set."""
+    angles = np.linspace(0, np.pi, 36, endpoint=False)
+    spans = points[:, :2] @ np.array([np.cos(angles), np.sin(angles)])
+    widths = np.ptp(spans, axis=0)
+    best = int(np.argmin(widths))
+    across = (best + 18) % 36
+    mid = (spans.min(0) + spans.max(0)) / 2
+    u = np.array([np.cos(angles[best]), np.sin(angles[best])])
+    v = np.array([np.cos(angles[across]), np.sin(angles[across])])
+    return (points[:, 2].min(), points[:, 2].max(), mid[best] * u + mid[across] * v,
+            widths[best], widths[across], angles[best])
+
+
 class World:
     def __init__(self, scenario):
         from libero.libero import benchmark, get_libero_path
@@ -107,7 +121,7 @@ class World:
         self._drop_in = None
         self._drop_left = 0
         self.steps = 0
-        self.events = []
+        self.events, self.audits = [], []
         self._message = None
         self._challenge = None
         if scenario.challenge:
@@ -135,8 +149,11 @@ class World:
         if self._drop_left:
             self._drop_left -= 1
             action[-1] = -1.0
-        self._obs, *_ = self._wrapper.step(action)
+        self._apply(action)
         self.steps += 1
+
+    def _apply(self, action):
+        self._obs, *_ = self._wrapper.step(action)
 
     def proprio(self):
         from scipy.spatial.transform import Rotation
@@ -152,7 +169,7 @@ class World:
             return self._perceive_with_cameras()
         sigma = self.scenario.noise_mm / 1000
         found = {}
-        for name in self._env.objects_dict:
+        for name in self._names():
             low, high, center, narrow, long, axis = self._shape(name)
             dx, dy, dz = self._rng.normal(0, 1, 3) * (sigma, sigma, sigma / 3)
             found[name] = Percept(name, (center[0] + dx, center[1] + dy), low + dz, high + dz,
@@ -191,6 +208,14 @@ class World:
 
     # ---- simulator truth --------------------------------------------------
 
+    def audit(self):
+        """Note for the final report what is in the basket right now. Returns nothing to the caller."""
+        from .challenges import contents
+        self.audits.append(dict(step=self.steps, inside=sorted(contents(self)), success=self._success()))
+
+    def _names(self):
+        return list(self._env.objects_dict)
+
     def _points(self, name):
         model, data = self._env.sim.model._model, self._env.sim.data._data
         clouds = []
@@ -210,21 +235,27 @@ class World:
         return np.vstack(clouds)
 
     def _shape(self, name):
-        points = self._points(name)
-        angles = np.linspace(0, np.pi, 36, endpoint=False)
-        spans = points[:, :2] @ np.array([np.cos(angles), np.sin(angles)])
-        widths = np.ptp(spans, axis=0)
-        best = int(np.argmin(widths))
-        across = (best + 18) % 36
-        mid = (spans.min(0) + spans.max(0)) / 2
-        u = np.array([np.cos(angles[best]), np.sin(angles[best])])
-        v = np.array([np.cos(angles[across]), np.sin(angles[across])])
-        return (points[:, 2].min(), points[:, 2].max(), mid[best] * u + mid[across] * v,
-                widths[best], widths[across], angles[best])
+        return bounding_footprint(self._points(name))
+
+    def _shift(self, name, offset):
+        """Move an object horizontally without changing its height or orientation."""
+        joint = self._env.objects_dict[name].joints[-1]
+        qpos = np.array(self._env.sim.data.get_joint_qpos(joint))
+        qpos[:2] += offset
+        self._env.sim.data.set_joint_qpos(joint, qpos)
+        self._env.sim.forward()
+
+    def _set_mass(self, name, mass):
+        sim = self._env.sim
+        body = sim.model.body_name2id(self._env.objects_dict[name].root_body)
+        scale = mass / sim.model.body_mass[body]
+        sim.model.body_mass[body] = mass
+        sim.model.body_inertia[body] *= scale
+        sim.forward()
 
     def _displace(self, name):
         """Slide the object 6-10 cm to a free spot, as if someone nudged it."""
-        shapes = {n: self._shape(n) for n in self._env.objects_dict}
+        shapes = {n: self._shape(n) for n in self._names()}
         _, _, center, _, long, _ = shapes[name]
         for angle, radius in zip(self._rng.uniform(0, 2 * np.pi, 200), self._rng.uniform(.06, .10, 200)):
             offset = radius * np.array([np.cos(angle), np.sin(angle)])
@@ -232,11 +263,7 @@ class World:
             clear = all(np.linalg.norm(goal - s[2]) > (long + s[4]) / 2 + .035
                         for n, s in shapes.items() if n != name)
             if clear and -.30 < goal[0] < .22 and abs(goal[1]) < .33:
-                joint = self._env.objects_dict[name].joints[-1]
-                qpos = self._env.sim.data.get_joint_qpos(joint).copy()
-                qpos[:2] += offset
-                self._env.sim.data.set_joint_qpos(joint, qpos)
-                self._env.sim.forward()
+                self._shift(name, offset)
                 self.events.append(dict(step=self.steps, fault="moved", object=name,
                                         offset_mm=(1000 * offset).round(1).tolist()))
                 return

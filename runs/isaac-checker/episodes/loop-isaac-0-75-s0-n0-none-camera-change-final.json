@@ -1,0 +1,119 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 75,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the tomato sauce and the butter.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "orange_juice_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 331,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 106
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -3.0,
+    "y_cm": 4.0
+   },
+   "sim_step": 173
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 7.3,
+    "weight_g": 320,
+    "likely_empty": false
+   },
+   "sim_step": 253
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 331
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The orange juice is in the basket, and no other items are in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 331
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 8024,
+  "completion_tokens": 289,
+  "seconds": 2371.41
+ },
+ "wall_seconds": 2420.41,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

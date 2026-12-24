@@ -1,0 +1,50 @@
+{
+ "valid": {
+  "cases": 400,
+  "unreadable": 0,
+  "verdict_accuracy": 0.69,
+  "finished_scenes": 193,
+  "unfinished_scenes": 207,
+  "false_alarms": 0.446,
+  "missed_errors": 0.184,
+  "wanted_exact": 0.525,
+  "inside_exact": 0.785,
+  "inside_per_object": 0.966
+ },
+ "spreads": {
+  "cases": 100,
+  "unreadable": 0,
+  "verdict_accuracy": 0.4,
+  "finished_scenes": 1,
+  "unfinished_scenes": 99,
+  "false_alarms": 1.0,
+  "missed_errors": 0.596,
+  "wanted_exact": 0.0,
+  "inside_exact": 0.85,
+  "inside_per_object": 0.976
+ },
+ "drinks": {
+  "cases": 100,
+  "unreadable": 0,
+  "verdict_accuracy": 0.95,
+  "finished_scenes": 0,
+  "unfinished_scenes": 100,
+  "false_alarms": null,
+  "missed_errors": 0.05,
+  "wanted_exact": 0.47,
+  "inside_exact": 0.84,
+  "inside_per_object": 0.976
+ },
+ "dairy": {
+  "cases": 100,
+  "unreadable": 0,
+  "verdict_accuracy": 0.99,
+  "finished_scenes": 2,
+  "unfinished_scenes": 98,
+  "false_alarms": 0.0,
+  "missed_errors": 0.01,
+  "wanted_exact": 0.45,
+  "inside_exact": 0.84,
+  "inside_per_object": 0.976
+ }
+}

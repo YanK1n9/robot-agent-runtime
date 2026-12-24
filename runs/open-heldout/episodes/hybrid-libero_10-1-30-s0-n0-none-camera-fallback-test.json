@@ -1,0 +1,143 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 1,
+  "state": 30,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the butter in the basket. If you cannot get it, the alphabet soup will do.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 222,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 20
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.4,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 115
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 139
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 196
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 220
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 222
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup is in the basket, fulfilling the request as the butter was unreachable."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 222
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 7832,
+  "completion_tokens": 204,
+  "seconds": 897.72
+ },
+ "wall_seconds": 911.8,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

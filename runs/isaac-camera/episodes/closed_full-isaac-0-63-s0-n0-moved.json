@@ -1,0 +1,144 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 63,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 396,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.0
+   },
+   "sim_step": 55
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.1
+   },
+   "sim_step": 125
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 216
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {
+    "finger_gap_cm": 0.0
+   },
+   "sim_step": 281
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 281
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.0
+   },
+   "sim_step": 334
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 396
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Both the alphabet soup and the tomato sauce are placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 396
+  }
+ ],
+ "faults": [
+  {
+   "step": 16,
+   "fault": "moved",
+   "object": "alphabet_soup_1",
+   "offset_mm": [
+    -64.6,
+    -15.3
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 12049,
+  "completion_tokens": 185,
+  "seconds": 648.06
+ },
+ "wall_seconds": 704.57,
+ "protocol_sha256": "88dbd2dcb49c7ff93cd07f3a3d03ca4e04832bff648ff8420be38085ee68d884"
+}

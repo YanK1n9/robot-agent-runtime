@@ -1,0 +1,82 @@
+{
+  "frozen_on": "2026-12-23",
+  "model": "Qwen3-30B-A3B",
+  "seed": 0,
+  "question": "Does the advantage of a model in the loop on open-ended tasks, found in LIBERO, carry over to Isaac Lab with prompts and arms unchanged?",
+  "primary": "loop versus plan_expert over all five kinds",
+  "secondary": [
+    "hybrid versus plan_expert",
+    "hybrid versus loop",
+    "plan_expert versus plan_rules"
+  ],
+  "notes": "Camera perception with the LIBERO-trained network. Layouts 50-59 were not used in development (20-26). The 'test' wording and its LIBERO results were known, but no prompt, arm or rule changed since that run. The primary pair is the one that won there. One plan without branches cannot follow a change of mind; results are reported per kind. All failures count. Analysis is fixed in robot_agent/score.py.",
+  "states": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "tasks": {
+    "isaac": [
+      0,
+      1
+    ]
+  },
+  "arms": [
+    "plan_rules",
+    "plan_expert",
+    "loop",
+    "hybrid"
+  ],
+  "compare": [
+    [
+      "loop",
+      "plan_expert"
+    ],
+    [
+      "hybrid",
+      "plan_expert"
+    ],
+    [
+      "hybrid",
+      "loop"
+    ],
+    [
+      "plan_expert",
+      "plan_rules"
+    ]
+  ],
+  "conditions": {
+    "semantic": {
+      "sensor": "camera",
+      "challenge": "semantic",
+      "wording": "test"
+    },
+    "blocked": {
+      "sensor": "camera",
+      "challenge": "blocked",
+      "wording": "test"
+    },
+    "weigh": {
+      "sensor": "camera",
+      "challenge": "weigh",
+      "wording": "test"
+    },
+    "fallback": {
+      "sensor": "camera",
+      "challenge": "fallback",
+      "wording": "test"
+    },
+    "change": {
+      "sensor": "camera",
+      "challenge": "change",
+      "wording": "test"
+    }
+  }
+}

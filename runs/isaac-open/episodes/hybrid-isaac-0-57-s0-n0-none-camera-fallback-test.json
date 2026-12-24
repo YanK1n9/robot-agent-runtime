@@ -1,0 +1,99 @@
+{
+ "arm": "hybrid",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 57,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the ketchup in the basket. If you cannot get it, the milk will do.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "ketchup_1"
+ ],
+ "sim_steps": 302,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 100
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 127
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 274
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 300
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 302
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup is in the basket as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 302
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 3,
+  "prompt_tokens": 3082,
+  "completion_tokens": 68,
+  "seconds": 710.21
+ },
+ "wall_seconds": 758.29,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

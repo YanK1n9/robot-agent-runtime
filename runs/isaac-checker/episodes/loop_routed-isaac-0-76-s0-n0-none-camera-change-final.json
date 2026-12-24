@@ -1,0 +1,182 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 76,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the milk and the cream cheese.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1",
+  "cream_cheese_1",
+  "milk_1"
+ ],
+ "sim_steps": 634,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.9,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 104
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 204
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 325
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 385
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 415
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.4,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 524
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 599
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 632
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted yes | inside yes\ncream cheese | wanted yes | inside yes\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the milk and the cream cheese.",
+     "While you're at it, throw in the butter."
+    ],
+    "readable": true
+   },
+   "sim_step": 634
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Milk, cream cheese, and butter are all in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 634
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 634,
+   "inside": [
+    "butter_1",
+    "cream_cheese_1",
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 12124,
+  "completion_tokens": 222,
+  "seconds": 4191.69
+ },
+ "wall_seconds": 4294.8,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

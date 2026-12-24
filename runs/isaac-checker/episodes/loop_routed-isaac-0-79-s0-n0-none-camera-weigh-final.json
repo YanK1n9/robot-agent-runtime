@@ -1,0 +1,133 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 79,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "final"
+ },
+ "instruction": "I can't remember whether it was the orange juice or the milk that we finished. Find out, and basket the one we can still use. Leave the empty package where it is.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 370,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.0,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 102
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 169
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 271
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 3.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 354
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "I can't remember whether it was the orange juice or the milk that we finished. Find out, and basket the one we can still use. Leave the empty package where it is."
+    ],
+    "readable": true
+   },
+   "sim_step": 370
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk was not empty and is in the basket; the orange juice was likely empty and was put down on the table."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 370
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 370,
+   "inside": [
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6261,
+  "completion_tokens": 135,
+  "seconds": 2469.44
+ },
+ "wall_seconds": 2531.3,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

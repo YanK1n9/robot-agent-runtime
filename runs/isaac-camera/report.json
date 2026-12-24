@@ -1,0 +1,497 @@
+{
+  "protocol_sha256": "88dbd2dcb49c7ff93cd07f3a3d03ca4e04832bff648ff8420be38085ee68d884",
+  "table": {
+    "open_loop": {
+      "nominal/camera": {
+        "success": 24,
+        "episodes": 24,
+        "rate": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ],
+        "sim_steps": 323.0,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "all": {
+        "success": 48,
+        "episodes": 144,
+        "rate": 0.333,
+        "ci95": [
+          0.262,
+          0.414
+        ],
+        "sim_steps": 255.2,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 144
+        }
+      },
+      "moved/camera": {
+        "success": 0,
+        "episodes": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.138
+        ],
+        "sim_steps": 225.8,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "dropped/camera": {
+        "success": 0,
+        "episodes": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.138
+        ],
+        "sim_steps": 264.8,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "nominal/state": {
+        "success": 24,
+        "episodes": 24,
+        "rate": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ],
+        "sim_steps": 289.8,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "moved/state": {
+        "success": 0,
+        "episodes": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.138
+        ],
+        "sim_steps": 193.7,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "dropped/state": {
+        "success": 0,
+        "episodes": 24,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.138
+        ],
+        "sim_steps": 234.4,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      }
+    },
+    "rule_retry": {
+      "nominal/camera": {
+        "success": 23,
+        "episodes": 24,
+        "rate": 0.958,
+        "ci95": [
+          0.798,
+          0.993
+        ],
+        "sim_steps": 375.3,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "all": {
+        "success": 122,
+        "episodes": 144,
+        "rate": 0.847,
+        "ci95": [
+          0.78,
+          0.897
+        ],
+        "sim_steps": 394.9,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 144
+        }
+      },
+      "moved/camera": {
+        "success": 21,
+        "episodes": 24,
+        "rate": 0.875,
+        "ci95": [
+          0.69,
+          0.957
+        ],
+        "sim_steps": 545.4,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "dropped/camera": {
+        "success": 16,
+        "episodes": 24,
+        "rate": 0.667,
+        "ci95": [
+          0.467,
+          0.82
+        ],
+        "sim_steps": 465.9,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "nominal/state": {
+        "success": 22,
+        "episodes": 24,
+        "rate": 0.917,
+        "ci95": [
+          0.742,
+          0.977
+        ],
+        "sim_steps": 284.0,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "moved/state": {
+        "success": 21,
+        "episodes": 24,
+        "rate": 0.875,
+        "ci95": [
+          0.69,
+          0.957
+        ],
+        "sim_steps": 355.6,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      },
+      "dropped/state": {
+        "success": 19,
+        "episodes": 24,
+        "rate": 0.792,
+        "ci95": [
+          0.595,
+          0.908
+        ],
+        "sim_steps": 343.1,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 24
+        }
+      }
+    },
+    "closed_full": {
+      "nominal/camera": {
+        "success": 24,
+        "episodes": 24,
+        "rate": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ],
+        "sim_steps": 323.8,
+        "llm_calls": 6.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 24
+        }
+      },
+      "all": {
+        "success": 135,
+        "episodes": 144,
+        "rate": 0.938,
+        "ci95": [
+          0.885,
+          0.967
+        ],
+        "sim_steps": 389.3,
+        "llm_calls": 8.78,
+        "claimed_done_but_failed": 9,
+        "endings": {
+          "done": 144
+        }
+      },
+      "moved/camera": {
+        "success": 22,
+        "episodes": 24,
+        "rate": 0.917,
+        "ci95": [
+          0.742,
+          0.977
+        ],
+        "sim_steps": 504.2,
+        "llm_calls": 9.83,
+        "claimed_done_but_failed": 2,
+        "endings": {
+          "done": 24
+        }
+      },
+      "dropped/camera": {
+        "success": 20,
+        "episodes": 24,
+        "rate": 0.833,
+        "ci95": [
+          0.641,
+          0.933
+        ],
+        "sim_steps": 458.2,
+        "llm_calls": 10.33,
+        "claimed_done_but_failed": 4,
+        "endings": {
+          "done": 24
+        }
+      },
+      "nominal/state": {
+        "success": 24,
+        "episodes": 24,
+        "rate": 1.0,
+        "ci95": [
+          0.862,
+          1.0
+        ],
+        "sim_steps": 288.3,
+        "llm_calls": 6.12,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 24
+        }
+      },
+      "moved/state": {
+        "success": 23,
+        "episodes": 24,
+        "rate": 0.958,
+        "ci95": [
+          0.798,
+          0.993
+        ],
+        "sim_steps": 401.7,
+        "llm_calls": 9.79,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 24
+        }
+      },
+      "dropped/state": {
+        "success": 22,
+        "episodes": 24,
+        "rate": 0.917,
+        "ci95": [
+          0.742,
+          0.977
+        ],
+        "sim_steps": 359.7,
+        "llm_calls": 10.62,
+        "claimed_done_but_failed": 2,
+        "endings": {
+          "done": 24
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "disturbed/camera",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 48,
+      "first_only": 42,
+      "second_only": 0,
+      "difference": 0.875,
+      "ci95": [
+        0.792,
+        0.958
+      ],
+      "mcnemar_p": 4.547473508864641e-13
+    },
+    {
+      "scope": "nominal/camera",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 24,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "disturbed/state",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 48,
+      "first_only": 45,
+      "second_only": 0,
+      "difference": 0.938,
+      "ci95": [
+        0.875,
+        1.0
+      ],
+      "mcnemar_p": 5.684341886080802e-14
+    },
+    {
+      "scope": "nominal/state",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 24,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "disturbed/camera",
+      "first": "closed_full",
+      "second": "rule_retry",
+      "pairs": 48,
+      "first_only": 10,
+      "second_only": 5,
+      "difference": 0.104,
+      "ci95": [
+        -0.021,
+        0.229
+      ],
+      "mcnemar_p": 0.3017578125
+    },
+    {
+      "scope": "nominal/camera",
+      "first": "closed_full",
+      "second": "rule_retry",
+      "pairs": 24,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.042,
+      "ci95": [
+        0.0,
+        0.125
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "disturbed/state",
+      "first": "closed_full",
+      "second": "rule_retry",
+      "pairs": 48,
+      "first_only": 7,
+      "second_only": 2,
+      "difference": 0.104,
+      "ci95": [
+        0.0,
+        0.208
+      ],
+      "mcnemar_p": 0.1796875
+    },
+    {
+      "scope": "nominal/state",
+      "first": "closed_full",
+      "second": "rule_retry",
+      "pairs": 24,
+      "first_only": 2,
+      "second_only": 0,
+      "difference": 0.083,
+      "ci95": [
+        0.0,
+        0.208
+      ],
+      "mcnemar_p": 0.5
+    },
+    {
+      "scope": "open_loop, all conditions",
+      "first": "camera",
+      "second": "state",
+      "pairs": 72,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "rule_retry, all conditions",
+      "first": "camera",
+      "second": "state",
+      "pairs": 72,
+      "first_only": 6,
+      "second_only": 8,
+      "difference": -0.028,
+      "ci95": [
+        -0.125,
+        0.069
+      ],
+      "mcnemar_p": 0.79052734375
+    },
+    {
+      "scope": "closed_full, all conditions",
+      "first": "camera",
+      "second": "state",
+      "pairs": 72,
+      "first_only": 2,
+      "second_only": 5,
+      "difference": -0.042,
+      "ci95": [
+        -0.097,
+        0.014
+      ],
+      "mcnemar_p": 0.453125
+    }
+  ],
+  "by_suite": {
+    "open_loop": {
+      "isaac": "48/144"
+    },
+    "rule_retry": {
+      "isaac": "122/144"
+    },
+    "closed_full": {
+      "isaac": "135/144"
+    }
+  },
+  "faults_injected": {
+    "moved": 144,
+    "dropped": 144
+  }
+}

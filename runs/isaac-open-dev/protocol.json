@@ -1,0 +1,63 @@
+{
+ "model": "Qwen3-30B-A3B",
+ "seed": 0,
+ "states": [
+  20
+ ],
+ "tasks": {
+  "isaac": [
+   0
+  ]
+ },
+ "arms": [
+  "plan_rules",
+  "plan_expert",
+  "loop",
+  "hybrid"
+ ],
+ "compare": [
+  [
+   "loop",
+   "plan_expert"
+  ],
+  [
+   "hybrid",
+   "plan_expert"
+  ],
+  [
+   "hybrid",
+   "loop"
+  ],
+  [
+   "plan_expert",
+   "plan_rules"
+  ]
+ ],
+ "conditions": {
+  "semantic": {
+   "sensor": "camera",
+   "challenge": "semantic",
+   "wording": "dev"
+  },
+  "blocked": {
+   "sensor": "camera",
+   "challenge": "blocked",
+   "wording": "dev"
+  },
+  "weigh": {
+   "sensor": "camera",
+   "challenge": "weigh",
+   "wording": "dev"
+  },
+  "fallback": {
+   "sensor": "camera",
+   "challenge": "fallback",
+   "wording": "dev"
+  },
+  "change": {
+   "sensor": "camera",
+   "challenge": "change",
+   "wording": "dev"
+  }
+ }
+}

@@ -1,6 +1,6 @@
 """Typed robot skills with structured feedback for a language-model agent."""
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 
 import numpy as np
 
@@ -12,6 +12,7 @@ HAND_BOX = (0.204, 0.063)
 HAND_ABOVE_TIPS = 0.040   # the hand body starts this far above the fingertips
 CLEARANCE = 0.05          # gap kept between carried object and obstacles
 FORCE_LIMIT = 12.0        # newtons of extra wrist force that stop a descent
+EMPTY_GRAMS = 100         # lighter than this counts as an empty package
 REACH = ((-0.36, 0.26), (-0.40, 0.40))
 
 MESSAGES = {
@@ -131,6 +132,7 @@ class Skills:
         if self.extended:
             pull = np.linalg.norm(self._still_force(CLOSE) - tare)
             data["weight_g"] = int(round(1000 * float(pull) / 9.81, -1))
+            data["likely_empty"] = data["weight_g"] < EMPTY_GRAMS
         self.world.notify("lifted", object)
         return Result(True, "pick", data=data)
 
@@ -161,6 +163,7 @@ class Skills:
         self.held = None
         self.arm.grip(OPEN)
         self._retreat(travel, OPEN)
+        self._believe(name, spot, table)
         return Result(True, "put_down", data=dict(x_cm=round(100 * float(spot[0]), 1),
                                                   y_cm=round(100 * float(spot[1]), 1)))
 
@@ -198,6 +201,8 @@ class Skills:
             return fail("lost_object")
         self.arm.grip(OPEN)
         self._retreat(travel, OPEN)
+        if self.extended:
+            self._believe(name, spot, box.bottom + 0.01)
         return Result(True, "place", data=dict(released_over=target))
 
     # ---- planning helpers, all based on the perceived map -------------------
@@ -218,16 +223,23 @@ class Skills:
         tops = [item.top for name, item in self.map.items() if name not in exclude]
         return max(tops) + CLEARANCE
 
+    def _believe(self, name, spot, bottom):
+        """Record where an object was released, so the next release does not stack on top of it."""
+        item = self.map.get(name)
+        if item:
+            self.map[name] = replace(item, center=(float(spot[0]), float(spot[1])), bottom=bottom,
+                                     top=bottom + item.top - item.bottom)
+
     def _blockers(self, item, grasp_z):
         """Neighbours whose removal alone would open a grasp, else all close neighbours."""
         everything, single = self.map, []
         for name in everything:
-            if name != item.name:
+            if name != item.name and everything[name].narrow <= MAX_OPENING:
                 self.map = {k: v for k, v in everything.items() if k != name}
                 if self._plan_grasp(item, grasp_z):
                     single.append(name)
         self.map = everything
-        near = [n for n, o in everything.items() if n != item.name
+        near = [n for n, o in everything.items() if n != item.name and o.narrow <= MAX_OPENING
                 and np.linalg.norm(np.subtract(o.center, item.center)) < 0.13]
         return single or near
 
@@ -237,7 +249,7 @@ class Skills:
         others = [o for n, o in self.map.items() if n != held]
         item, best = self.map.get(held), None
         radius = (item.long if item else 0.08) / 2
-        for x in np.arange(-.24, .19, .03):
+        for x in np.arange(-.12, .19, .03):       # nearer the base the wrist runs into its limits
             for y in np.arange(-.32, .33, .03):
                 spot = np.array([x, y])
                 room = min((self._box_gap(spot, np.array([1.0, 0.0]), (2 * radius, 2 * radius), o)
@@ -263,6 +275,16 @@ class Skills:
         inside = [i.center for n, i in self.map.items()
                   if n != held and self._container_of(n) == box.name]
         center = np.array(box.center)
+        if self.extended:
+            # Fill one side first. Shift mainly across the closing direction, where the open
+            # fingers do not reach the rim.
+            across = np.array([np.cos(self.yaw), np.sin(self.yaw)])
+            closing = np.array([-across[1], across[0]])
+            spots = [(a, b) for a in (-.038, .038, 0) for b in (0, -.02, .02)]
+            room = [min((np.linalg.norm(center + a * across + b * closing - np.array(c)) for c in inside),
+                        default=0) - 0.3 * abs(b) for a, b in spots]
+            a, b = spots[int(np.argmax(room))]
+            return center + a * across + b * closing
         if not inside:
             return center
         shifts = [center + (dx, dy) for dx in (-.03, 0, .03) for dy in (-.03, 0, .03)]

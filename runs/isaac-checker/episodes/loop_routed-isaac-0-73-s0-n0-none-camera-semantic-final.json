@@ -1,0 +1,136 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 73,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "semantic",
+  "wording": "final"
+ },
+ "instruction": "Guests are coming. Everything we could pour them to drink belongs in the basket.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 356,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 19
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.4,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 95
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 151
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.0,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 243
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 333
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside yes\norange juice | wanted no | inside yes\ntomato sauce | wanted no | inside no\n---\nalphabet soup | processed food, made of pasta and broth | no  \nbutter | dairy fat, made from cream | no  \ncream cheese | dairy spread, made from cream and cheese | no  \nketchup | tomato-based condiment, made from vinegar and sugar | no  \nmilk | liquid from cows, made of water and nutrients | yes  \norange juice | citrus drink, made from oranges | yes  \ntomato sauce | cooked tomato mixture, made from tomatoes and spices | no",
+    "problem": null,
+    "said": [
+     "Guests are coming. Everything we could pour them to drink belongs in the basket."
+    ],
+    "readable": true
+   },
+   "sim_step": 356
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Milk and orange juice have been placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 356
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 356,
+   "inside": [
+    "milk_1",
+    "orange_juice_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 6270,
+  "completion_tokens": 225,
+  "seconds": 1274.61
+ },
+ "wall_seconds": 1352.35,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

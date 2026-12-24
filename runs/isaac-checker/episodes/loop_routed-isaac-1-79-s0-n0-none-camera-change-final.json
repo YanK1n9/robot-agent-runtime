@@ -1,0 +1,178 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 79,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the butter and the milk.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1",
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 556,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 129
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "butter_1"
+   },
+   "sim_step": 129
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 196
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 296
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 384
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.1,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 476
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 536
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted yes | inside yes\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the butter and the milk.",
+     "While you're at it, throw in the orange juice."
+    ],
+    "readable": true
+   },
+   "sim_step": 556
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The basket contains butter, milk, and orange juice as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 556
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 556,
+   "inside": [
+    "butter_1",
+    "milk_1",
+    "orange_juice_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 10946,
+  "completion_tokens": 386,
+  "seconds": 4054.94
+ },
+ "wall_seconds": 4126.51,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

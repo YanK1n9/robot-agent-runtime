@@ -25,12 +25,16 @@ def exact_mcnemar(wins, losses):
     return min(1.0, 2 * sum(comb(n, k) for k in range(min(wins, losses) + 1)) / 2 ** n) if n else 1.0
 
 
-def paired(rows, first, second, keep, rng):
+def false_claim(row):
+    return row["finished"] == "done" and not row["success"]
+
+
+def paired(rows, first, second, keep, rng, value=lambda row: row["success"]):
     """Compare two arms on identical scenes; resample task-state clusters for the interval."""
     clusters = defaultdict(list)
     for scene, arms in rows.items():
         if keep(scene):
-            clusters[scene[:3]].append((arms[first]["success"], arms[second]["success"]))
+            clusters[scene[:3]].append((value(arms[first]), value(arms[second])))
     pairs = [p for group in clusters.values() for p in group]
     wins = sum(a and not b for a, b in pairs)
     losses = sum(b and not a for a, b in pairs)
@@ -48,17 +52,24 @@ def paired(rows, first, second, keep, rng):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("run", type=Path)
+    parser.add_argument("--unbuildable", nargs="*", default=[], metavar="SUITE-TASK-STATE-CONDITION",
+                        help="scenes the generator could not arrange, so that no arm ever started")
     args = parser.parse_args()
     raw = (args.run / "protocol.json").read_bytes()
     protocol, digest = json.loads(raw), hashlib.sha256(raw).hexdigest()
     names = {json.dumps(v, sort_keys=True): k for k, v in protocol["conditions"].items()}
     rows, cells = defaultdict(dict), defaultdict(list)
     for arm, spec in expand(protocol):
-        row = json.loads((args.run / "episodes" / f"{arm}-{Scenario(**spec).key()}.json").read_text())
-        if row["protocol_sha256"] != digest or row["scenario"] != spec:
-            raise ValueError(f"Evidence does not match the protocol: {arm} {spec}")
         extra = {k: v for k, v in spec.items() if k not in ("suite", "task", "state", "seed")}
         condition = names[json.dumps(extra, sort_keys=True)]
+        path = args.run / "episodes" / f"{arm}-{Scenario(**spec).key()}.json"
+        if f"{spec['suite']}-{spec['task']}-{spec['state']}-{condition}" in args.unbuildable:
+            if path.exists():
+                raise ValueError(f"An arm did run in this scene: {path.name}")
+            continue
+        row = json.loads(path.read_text())
+        if row["protocol_sha256"] != digest or row["scenario"] != spec:
+            raise ValueError(f"Evidence does not match the protocol: {arm} {spec}")
         rows[spec["suite"], spec["task"], spec["state"], condition][arm] = row
         cells[arm, condition].append(row)
         cells[arm, "all"].append(row)
@@ -70,7 +81,7 @@ def main():
             success=hits, episodes=len(group), rate=round(hits / len(group), 3), ci95=wilson(hits, len(group)),
             sim_steps=round(float(np.mean([r["sim_steps"] for r in group])), 1),
             llm_calls=round(float(np.mean([r["llm"]["calls"] for r in group])), 2),
-            claimed_done_but_failed=sum(r["finished"] == "done" and not r["success"] for r in group),
+            claimed_done_but_failed=sum(map(false_claim, group)),
             endings=dict(Counter(r["finished"] for r in group)))
     rng = np.random.default_rng(0)
     kinds = sorted({scene[3].partition("/")[2] for scene in rows})    # "" unless conditions name a sensor
@@ -79,9 +90,17 @@ def main():
         tail = f"/{kind}" if kind else ""
         scopes += [("disturbed" + tail, lambda s, t=tail: s[3].endswith(t) and not s[3].startswith("nominal")),
                    ("nominal" + tail, lambda s, t=tail: s[3] == "nominal" + t)]
-    comparisons = [dict(scope=scope, **paired(rows, "closed_full", other, keep, rng))
-                   for other in ("open_loop", "closed_binary", "rule_retry") if other in protocol["arms"]
-                   for scope, keep in scopes]
+    comparisons = [] if "compare" in protocol else [
+        dict(scope=scope, **paired(rows, "closed_full", other, keep, rng))
+        for other in ("open_loop", "closed_binary", "rule_retry") if other in protocol["arms"]
+        for scope, keep in scopes]
+    if "compare" in protocol:      # protocols with their own arms name the pairs to compare
+        scopes = [("all", lambda s: True)] + [(k, lambda s, k=k: s[3] == k) for k in protocol["conditions"]]
+        comparisons = [dict(scope=scope, **paired(rows, first, second, keep, rng))
+                       for first, second in protocol["compare"] for scope, keep in scopes]
+    if protocol.get("compare_false_claims"):      # here fewer is better
+        comparisons += [dict(scope="false claims", **paired(rows, first, second, lambda s: True, rng, false_claim))
+                        for first, second in protocol["compare"]]
     sensors = {}
     for sensor in ("state", "camera"):      # protocols that run both sensors on the same scenes
         for scene, arms in rows.items():
@@ -98,6 +117,8 @@ def main():
     injected = Counter(e["fault"] for a in rows.values() for r in a.values() for e in r["faults"])
     report = dict(protocol_sha256=digest, table=table, comparisons=comparisons, by_suite=by_length,
                   faults_injected=injected)
+    if args.unbuildable:
+        report["unbuildable"] = args.unbuildable
     (args.run / "report.json").write_text(json.dumps(report, indent=2) + "\n")
     print(json.dumps(report, indent=2))
 

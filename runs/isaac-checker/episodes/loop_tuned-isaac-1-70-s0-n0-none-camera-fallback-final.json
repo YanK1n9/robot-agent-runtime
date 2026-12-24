@@ -1,0 +1,117 @@
+{
+ "arm": "loop_tuned",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 70,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "final"
+ },
+ "instruction": "Ideally I'd have the alphabet soup in the basket. The ketchup is fine too, but only if there's no way to get the other.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "ketchup_1"
+ ],
+ "sim_steps": 211,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.7,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 104
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 187
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted yes | inside yes\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Ideally I'd have the alphabet soup in the basket. The ketchup is fine too, but only if there's no way to get the other."
+    ],
+    "readable": true
+   },
+   "sim_step": 211
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup is in the basket, but the alphabet soup could not be reached. No other objects were moved."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 211
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 211,
+   "inside": [
+    "ketchup_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 5020,
+  "completion_tokens": 116,
+  "seconds": 1735.24
+ },
+ "wall_seconds": 1779.08,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

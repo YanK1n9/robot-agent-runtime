@@ -1,0 +1,73 @@
+{
+ "arm": "plan_expert",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 51,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the butter in the basket. If you cannot get it, the cream cheese will do.",
+ "success": true,
+ "finished": "plan_end",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 206,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 117
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 174
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 206
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1380,
+  "completion_tokens": 42,
+  "seconds": 450.41
+ },
+ "wall_seconds": 482.57,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

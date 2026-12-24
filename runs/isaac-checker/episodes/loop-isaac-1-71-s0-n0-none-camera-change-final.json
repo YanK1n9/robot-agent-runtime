@@ -1,0 +1,110 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 71,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the tomato sauce and the ketchup.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "ketchup_1"
+ ],
+ "sim_steps": 309,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 106
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -6.0,
+    "y_cm": 7.0
+   },
+   "sim_step": 171
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.8,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 246
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup is in the basket; the tomato sauce was not placed there as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 309
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6412,
+  "completion_tokens": 219,
+  "seconds": 1013.95
+ },
+ "wall_seconds": 1081.52,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

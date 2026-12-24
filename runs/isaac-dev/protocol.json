@@ -1,0 +1,3 @@
+{"model": "Qwen3-8B", "seed": 0, "states": [20, 21], "tasks": {"isaac": [0, 1, 2]},
+ "arms": ["open_loop", "rule_retry", "closed_binary", "closed_full"],
+ "conditions": {"nominal": {}, "moved": {"fault": "moved"}, "dropped": {"fault": "dropped"}}}

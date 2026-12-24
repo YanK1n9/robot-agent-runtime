@@ -1,0 +1,87 @@
+{
+ "model": "Qwen3-30B-A3B",
+ "seed": 0,
+ "question": "Does an independent completion check stop the agent from claiming success while the basket is wrong, on unseen layouts, unseen wording and object categories absent from fine-tuning? Which part should the fine-tuned vision-language model do?",
+ "primary": "success of loop_routed versus loop over all five kinds",
+ "secondary": [
+  "false completion claims of loop_routed versus loop",
+  "loop_routed versus loop_self: no tuned model at all, the agent's model judges intent and the camera map gives the basket contents",
+  "loop_routed versus loop_tuned: the tuned model alone",
+  "loop_self versus loop"
+ ],
+ "notes": "Isaac Lab, camera perception. The checker was trained on random final scenes with layout seeds 100000 and up, never on robot episodes, and never on requests about drinks or dairy. loop_tuned uses only the tuned model. loop_routed asks the agent's model what is wanted when the user names no object, otherwise the tuned model; the tuned model always judges what is inside. Design history: three tuned models failed offline on category words they were not trained on, and the agent's model often misjudged weights and changes of mind in development runs. The routing was chosen after seeing both, including the tuned models' failure on drinks and dairy, so these two are not untouched test categories. Layouts and the 'final' wording are untouched: it was written before training and never used in development. The checker may reject a done call twice; the agent may insist. All failures count; scenes the generator cannot arrange are excluded for all arms. Analysis is fixed in robot_agent/score.py.",
+ "states": [
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79
+ ],
+ "tasks": {
+  "isaac": [
+   0,
+   1
+  ]
+ },
+ "arms": [
+  "loop",
+  "loop_self",
+  "loop_tuned",
+  "loop_routed"
+ ],
+ "compare": [
+  [
+   "loop_routed",
+   "loop"
+  ],
+  [
+   "loop_routed",
+   "loop_self"
+  ],
+  [
+   "loop_routed",
+   "loop_tuned"
+  ],
+  [
+   "loop_self",
+   "loop"
+  ],
+  [
+   "loop_tuned",
+   "loop"
+  ]
+ ],
+ "conditions": {
+  "semantic": {
+   "sensor": "camera",
+   "challenge": "semantic",
+   "wording": "final"
+  },
+  "weigh": {
+   "sensor": "camera",
+   "challenge": "weigh",
+   "wording": "final"
+  },
+  "change": {
+   "sensor": "camera",
+   "challenge": "change",
+   "wording": "final"
+  },
+  "fallback": {
+   "sensor": "camera",
+   "challenge": "fallback",
+   "wording": "final"
+  },
+  "blocked": {
+   "sensor": "camera",
+   "challenge": "blocked",
+   "wording": "final"
+  }
+ },
+ "compare_false_claims": true
+}

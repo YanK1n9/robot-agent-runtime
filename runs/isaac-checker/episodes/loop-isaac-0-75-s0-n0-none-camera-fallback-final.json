@@ -1,0 +1,84 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 75,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "final"
+ },
+ "instruction": "Ideally I'd have the butter in the basket. The alphabet soup is fine too, but only if there's no way to get the other.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 183,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 130
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 183
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter is in the basket, and the task is complete."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 183
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3943,
+  "completion_tokens": 194,
+  "seconds": 1462.87
+ },
+ "wall_seconds": 1483.75,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

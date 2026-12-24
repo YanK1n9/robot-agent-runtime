@@ -1,0 +1,47 @@
+{
+ "arm": "plan_expert",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback"
+ },
+ "instruction": "Put the tomato sauce in the basket. Only if that is impossible, put the alphabet soup in the basket instead.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 14,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 14
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1402,
+  "completion_tokens": 46,
+  "seconds": 138.72
+ },
+ "wall_seconds": 143.63,
+ "protocol_sha256": "cfdc3434059ee93a58e37d39cde6a21c864be7de6099317f57200db6a1fc7df5"
+}

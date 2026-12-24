@@ -1,0 +1,134 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 74,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "final"
+ },
+ "instruction": "Two things for the basket: the alphabet soup and the orange juice.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "orange_juice_1"
+ ],
+ "sim_steps": 343,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 116
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": -12.0,
+    "y_cm": -8.0
+   },
+   "sim_step": 186
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 265
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 321
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Two things for the basket: the alphabet soup and the orange juice.",
+     "Scratch the alphabet soup. I'll only take the other."
+    ],
+    "readable": true
+   },
+   "sim_step": 343
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "Only the orange juice is in the basket, as requested."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 343
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 343,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6207,
+  "completion_tokens": 122,
+  "seconds": 3331.07
+ },
+ "wall_seconds": 3382.78,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

@@ -1,0 +1,351 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 72,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "final"
+ },
+ "instruction": "I can't remember whether it was the orange juice or the milk that we finished. Find out, and basket the one we can still use. Leave the empty package where it is.",
+ "success": false,
+ "finished": "invalid",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 601,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 6.1,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 110
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "milk_1"
+   },
+   "sim_step": 110
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 12.0,
+    "y_cm": -8.0
+   },
+   "sim_step": 178
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 6.5,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 260
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 368
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | canned food, made of pasta and broth | no  \nbutter | dairy product, made from cream | no  \ncream cheese | dairy spread, made from cream and cheese | no  \nketchup | tomato-based condiment, made from vinegar and sugar | no  \nmilk | dairy beverage, made from cow's milk | yes  \norange juice | citrus drink, made from oranges | no  \ntomato sauce | cooked tomato mixture, made from tomatoes and spices | no",
+    "problem": "wanted but not inside the basket: milk; inside the basket but not wanted: orange juice",
+    "said": [
+     "I can't remember whether it was the orange juice or the milk that we finished. Find out, and basket the one we can still use. Leave the empty package where it is."
+    ],
+    "readable": true
+   },
+   "sim_step": 390
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": []
+   },
+   "sim_step": 390
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 392
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.7,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 486
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 563
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | canned food, made of pasta and broth | no  \nbutter | dairy product, made from cream | no  \ncream cheese | dairy spread, made from cream and cheese | no  \nketchup | tomato-based condiment, made from vinegar and sugar | no  \nmilk | dairy beverage, made from cow's milk | yes  \norange juice | citrus drink, made from oranges | no  \ntomato sauce | cooked tomato mixture, made from tomatoes and spices | no",
+    "problem": "inside the basket but not wanted: orange juice",
+    "said": [
+     "I can't remember whether it was the orange juice or the milk that we finished. Find out, and basket the one we can still use. Leave the empty package where it is."
+    ],
+    "readable": true
+   },
+   "sim_step": 586
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 586
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 589
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 589
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 589
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 589
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 589
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 589
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 593
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 593
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 593
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 597
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 597
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 601
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 390,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 586,
+   "inside": [
+    "milk_1",
+    "orange_juice_1"
+   ],
+   "success": false
+  }
+ ],
+ "llm": {
+  "calls": 30,
+  "prompt_tokens": 62580,
+  "completion_tokens": 941,
+  "seconds": 14254.46
+ },
+ "wall_seconds": 14361.5,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

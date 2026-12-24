@@ -1,0 +1,73 @@
+{
+ "arm": "plan_rules",
+ "scenario": {
+  "suite": "libero_10",
+  "task": 0,
+  "state": 36,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 206,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 109
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 181
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 206
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 689,
+  "completion_tokens": 42,
+  "seconds": 275.94
+ },
+ "wall_seconds": 284.95,
+ "protocol_sha256": "ed7801db6ca4b87c813025ede1b3bc6484f6584ab632eba4202931d1a9502800"
+}

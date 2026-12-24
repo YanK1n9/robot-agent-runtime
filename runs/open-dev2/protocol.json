@@ -1,0 +1,2 @@
+{"model": "Qwen3-30B-A3B", "seed": 0, "states": [0, 1, 2], "tasks": {"libero_10": [0, 1]}, "arms": ["loop", "hybrid"],
+ "conditions": {"weigh": {"sensor": "camera", "challenge": "weigh"}, "semantic": {"sensor": "camera", "challenge": "semantic"}, "change": {"sensor": "camera", "challenge": "change"}}}

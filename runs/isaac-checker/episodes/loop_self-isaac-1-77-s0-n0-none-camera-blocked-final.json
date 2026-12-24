@@ -1,0 +1,147 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 77,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the butter for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 419,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "orange_juice_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.4,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 115
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 15.0,
+    "y_cm": 4.0
+   },
+   "sim_step": 204
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.9,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 317
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 389
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | canned food, made of pasta and broth | no  \nbutter | dairy product, made of cream | yes  \ncream cheese | dairy spread, made of cream and milk | no  \nketchup | condiment, made of tomatoes and vinegar | no  \nmilk | dairy beverage, made of cow's milk | no  \norange juice | fruit beverage, made of oranges | no  \ntomato sauce | condiment, made of tomatoes and spices | no",
+    "problem": null,
+    "said": [
+     "Would you fetch the butter for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 419
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter has been successfully fetched and placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 419
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 419,
+   "inside": [
+    "butter_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 8,
+  "prompt_tokens": 7695,
+  "completion_tokens": 237,
+  "seconds": 1592.36
+ },
+ "wall_seconds": 1650.5,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

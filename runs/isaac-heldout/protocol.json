@@ -1,0 +1,13 @@
+{
+  "frozen_on": "2026-12-23",
+  "question": "Does the value of structured failure feedback found in LIBERO carry over to a second simulator with the skills, prompts and arms unchanged?",
+  "primary": "closed_full versus open_loop on disturbed scenes",
+  "secondary": ["closed_full versus closed_binary on disturbed scenes", "closed_full versus rule_retry on disturbed scenes"],
+  "notes": "Isaac Lab 3.1 with the Newton (MuJoCo Warp) backend. Layout seeds 40-45 were not used in development (20-23). Arms that wait for the model hold their pose while other environments continue. GPU physics is not bitwise deterministic, so pairs share the initial scene but not contact noise. All failures count. Analysis is fixed in robot_agent/score.py.",
+  "model": "Qwen3-8B",
+  "seed": 0,
+  "states": [40, 41, 42, 43, 44, 45],
+  "tasks": {"isaac": [0, 1, 2, 3, 4, 5]},
+  "arms": ["open_loop", "rule_retry", "closed_binary", "closed_full"],
+  "conditions": {"nominal": {}, "moved": {"fault": "moved"}, "dropped": {"fault": "dropped"}}
+}

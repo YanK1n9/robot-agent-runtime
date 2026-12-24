@@ -1,0 +1,164 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 67,
+  "seed": 0,
+  "fault": "moved"
+ },
+ "instruction": "put both the cream cheese and the butter in the basket",
+ "success": false,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 784,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 0
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 2.3
+   },
+   "sim_step": 58
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 3.8
+   },
+   "sim_step": 135
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 189
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {
+    "stopped_above_grasp_cm": 2.2
+   },
+   "sim_step": 263
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 263
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.1
+   },
+   "sim_step": 464
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 624
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 624
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 784
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The task could not be completed due to motion timeouts while placing the cream cheese in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 784
+  }
+ ],
+ "faults": [
+  {
+   "step": 24,
+   "fault": "moved",
+   "object": "cream_cheese_1",
+   "offset_mm": [
+    -65.5,
+    -28.9
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 11,
+  "prompt_tokens": 16309,
+  "completion_tokens": 225,
+  "seconds": 707.6
+ },
+ "wall_seconds": 811.45,
+ "protocol_sha256": "88dbd2dcb49c7ff93cd07f3a3d03ca4e04832bff648ff8420be38085ee68d884"
+}

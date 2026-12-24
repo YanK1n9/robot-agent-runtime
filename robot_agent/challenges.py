@@ -37,7 +37,25 @@ WORDING = {
         swap="Actually, skip the {b} and give me the {c}.",
         add="Oh, and the {c} too.",
         cancel="Sorry, I don't need the {a} after all. Just the other one."),
+    "final": dict(      # new for the completion-check experiment
+        drinks="Guests are coming. Everything we could pour them to drink belongs in the basket.",
+        dairy="My daughter wants to see which of these are dairy. Gather all of them in the basket.",
+        blocked="Would you fetch the {a} for me? The basket is where I want it, alone.",
+        weigh="I can't remember whether it was the {a} or the {b} that we finished. Find out, and basket "
+              "the one we can still use. Leave the empty package where it is.",
+        fallback="Ideally I'd have the {a} in the basket. The {b} is fine too, but only if there's no way to get the other.",
+        change="Two things for the basket: the {a} and the {b}.",
+        swap="Hmm, on second thought, make it the {c} and not the {b}.",
+        add="While you're at it, throw in the {c}.",
+        cancel="Scratch the {a}. I'll only take the other."),
 }
+
+
+def contents(world):
+    """Simulator truth: the objects inside the basket."""
+    shapes = {n: world._shape(n) for n in world._names()}
+    _, rim, center, narrow, _, _ = shapes[RIM]
+    return {n for n, s in shapes.items() if n != RIM and s[0] < rim and max(abs(s[2] - center)) < narrow / 2}
 
 
 class Challenge:
@@ -45,6 +63,8 @@ class Challenge:
         self.world, self.kind, self.words = world, kind, WORDING[wording]
         self.rng = np.random.default_rng([913, world.scenario.task, world.scenario.state, KINDS.index(kind)])
         self.message, self.sent = None, False
+        for name in SPOKEN:       # LIBERO's own objects weigh about as much as an empty carton
+            self._set_mass(name, FULL_KG)
         self.instruction, expected = getattr(self, "_" + kind)()
         self.expected = set(expected)
 
@@ -58,11 +78,7 @@ class Challenge:
         return None
 
     def success(self):
-        shapes = {n: self.world._shape(n) for n in self.world._env.objects_dict}
-        _, rim, center, narrow, _, _ = shapes[RIM]
-        inside = {n for n, s in shapes.items() if n != RIM and s[0] < rim
-                  and max(abs(s[2] - center)) < narrow / 2}
-        return inside == self.expected
+        return contents(self.world) == self.expected
 
     # ---- builders -------------------------------------------------------------
 
@@ -80,8 +96,7 @@ class Challenge:
         a, b = self._choose(2, [("milk_1", "orange_juice_1"), ("alphabet_soup_1", "tomato_sauce_1")][
             self.rng.integers(2)])
         full = str(self.rng.choice([a, b]))
-        for name in (a, b):
-            self._set_mass(name, FULL_KG if name == full else EMPTY_KG)
+        self._set_mass(b if full == a else a, EMPTY_KG)
         return self._say("weigh", a=a, b=b), [full]
 
     def _fallback(self):
@@ -109,7 +124,7 @@ class Challenge:
             low, high, center, narrow, long, axis = world._shape(name)
             return Percept(name, tuple(center), low, high, narrow, long, axis)
         a = self._choose(1, ("butter_1", "cream_cheese_1"))[0]
-        start = {n: percept(n) for n in world._env.objects_dict}
+        start = {n: percept(n) for n in world._names()}
 
         def at(item, spot):
             return Percept(item.name, tuple(spot), item.bottom, item.top, item.narrow, item.long, item.axis)
@@ -147,17 +162,7 @@ class Challenge:
     # ---- scene edits -------------------------------------------------------------
 
     def _move(self, name, spot):
-        sim = self.world._env.sim
-        joint = self.world._env.objects_dict[name].joints[-1]
-        qpos = np.array(sim.data.get_joint_qpos(joint))
-        qpos[:2] += np.asarray(spot) - self.world._shape(name)[2]
-        sim.data.set_joint_qpos(joint, qpos)
-        sim.forward()
+        self.world._shift(name, np.asarray(spot) - self.world._shape(name)[2])
 
     def _set_mass(self, name, mass):
-        sim = self.world._env.sim
-        body = sim.model.body_name2id(self.world._env.objects_dict[name].root_body)
-        scale = mass / sim.model.body_mass[body]
-        sim.model.body_mass[body] = mass
-        sim.model.body_inertia[body] *= scale
-        sim.forward()
+        self.world._set_mass(name, mass)

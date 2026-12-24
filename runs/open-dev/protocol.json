@@ -1,4 +1,4 @@
 {"model": "Qwen3-30B-A3B", "seed": 0, "states": [0, 1, 2], "tasks": {"libero_10": [0, 1]},
- "arms": ["plan_rules", "plan_expert", "loop", "hybrid"],
+ "arms": ["plan_expert", "loop", "hybrid"],
  "conditions": {"semantic": {"sensor": "camera", "challenge": "semantic"}, "blocked": {"sensor": "camera", "challenge": "blocked"},
   "weigh": {"sensor": "camera", "challenge": "weigh"}, "fallback": {"sensor": "camera", "challenge": "fallback"}, "change": {"sensor": "camera", "challenge": "change"}}}

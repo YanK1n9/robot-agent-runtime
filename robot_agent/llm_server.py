@@ -238,6 +238,7 @@ def main():
     args = parser.parse_args()
     batcher = Batcher(args.model, args.batch_size, args.max_wait, args.cache_size)
     name = args.model.rstrip("/").split("/")[-1]
+    ThreadingHTTPServer.request_queue_size = 512      # many environments may ask at the same moment
     server = ThreadingHTTPServer(("127.0.0.1", args.port), handler(batcher, name))
     threading.Thread(target=server.serve_forever, daemon=True).start()
     print("ready", name, flush=True)

@@ -1,0 +1,897 @@
+{
+  "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75",
+  "table": {
+    "loop": {
+      "semantic": {
+        "success": 13,
+        "episodes": 20,
+        "rate": 0.65,
+        "ci95": [
+          0.433,
+          0.819
+        ],
+        "sim_steps": 695.3,
+        "llm_calls": 10.85,
+        "claimed_done_but_failed": 7,
+        "endings": {
+          "done": 20
+        }
+      },
+      "all": {
+        "success": 80,
+        "episodes": 100,
+        "rate": 0.8,
+        "ci95": [
+          0.711,
+          0.867
+        ],
+        "sim_steps": 432.4,
+        "llm_calls": 7.61,
+        "claimed_done_but_failed": 20,
+        "endings": {
+          "done": 100
+        }
+      },
+      "weigh": {
+        "success": 12,
+        "episodes": 20,
+        "rate": 0.6,
+        "ci95": [
+          0.387,
+          0.781
+        ],
+        "sim_steps": 331.2,
+        "llm_calls": 6.6,
+        "claimed_done_but_failed": 8,
+        "endings": {
+          "done": 20
+        }
+      },
+      "change": {
+        "success": 15,
+        "episodes": 20,
+        "rate": 0.75,
+        "ci95": [
+          0.531,
+          0.888
+        ],
+        "sim_steps": 425.6,
+        "llm_calls": 7.05,
+        "claimed_done_but_failed": 5,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 199.2,
+        "llm_calls": 5.25,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 510.8,
+        "llm_calls": 8.3,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "loop_self": {
+      "semantic": {
+        "success": 12,
+        "episodes": 20,
+        "rate": 0.6,
+        "ci95": [
+          0.387,
+          0.781
+        ],
+        "sim_steps": 906.3,
+        "llm_calls": 18.95,
+        "claimed_done_but_failed": 7,
+        "endings": {
+          "done": 19,
+          "call_limit": 1
+        }
+      },
+      "all": {
+        "success": 66,
+        "episodes": 100,
+        "rate": 0.66,
+        "ci95": [
+          0.563,
+          0.745
+        ],
+        "sim_steps": 626.3,
+        "llm_calls": 14.68,
+        "claimed_done_but_failed": 31,
+        "endings": {
+          "done": 96,
+          "invalid": 2,
+          "call_limit": 2
+        }
+      },
+      "weigh": {
+        "success": 6,
+        "episodes": 20,
+        "rate": 0.3,
+        "ci95": [
+          0.145,
+          0.519
+        ],
+        "sim_steps": 598.0,
+        "llm_calls": 18.4,
+        "claimed_done_but_failed": 12,
+        "endings": {
+          "done": 18,
+          "invalid": 1,
+          "call_limit": 1
+        }
+      },
+      "change": {
+        "success": 18,
+        "episodes": 20,
+        "rate": 0.9,
+        "ci95": [
+          0.699,
+          0.972
+        ],
+        "sim_steps": 523.9,
+        "llm_calls": 13.95,
+        "claimed_done_but_failed": 2,
+        "endings": {
+          "done": 19,
+          "invalid": 1
+        }
+      },
+      "fallback": {
+        "success": 11,
+        "episodes": 20,
+        "rate": 0.55,
+        "ci95": [
+          0.342,
+          0.742
+        ],
+        "sim_steps": 584.3,
+        "llm_calls": 11.85,
+        "claimed_done_but_failed": 9,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 519.0,
+        "llm_calls": 10.25,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "loop_tuned": {
+      "semantic": {
+        "success": 10,
+        "episodes": 20,
+        "rate": 0.5,
+        "ci95": [
+          0.299,
+          0.701
+        ],
+        "sim_steps": 1261.3,
+        "llm_calls": 31.75,
+        "claimed_done_but_failed": 5,
+        "endings": {
+          "done": 12,
+          "call_limit": 6,
+          "invalid": 2
+        }
+      },
+      "all": {
+        "success": 86,
+        "episodes": 100,
+        "rate": 0.86,
+        "ci95": [
+          0.779,
+          0.915
+        ],
+        "sim_steps": 618.5,
+        "llm_calls": 12.81,
+        "claimed_done_but_failed": 8,
+        "endings": {
+          "done": 91,
+          "call_limit": 7,
+          "invalid": 2
+        }
+      },
+      "weigh": {
+        "success": 16,
+        "episodes": 20,
+        "rate": 0.8,
+        "ci95": [
+          0.584,
+          0.919
+        ],
+        "sim_steps": 544.3,
+        "llm_calls": 10.35,
+        "claimed_done_but_failed": 3,
+        "endings": {
+          "done": 19,
+          "call_limit": 1
+        }
+      },
+      "change": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 493.6,
+        "llm_calls": 7.9,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 260.9,
+        "llm_calls": 5.85,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 532.6,
+        "llm_calls": 8.2,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "loop_routed": {
+      "semantic": {
+        "success": 14,
+        "episodes": 20,
+        "rate": 0.7,
+        "ci95": [
+          0.481,
+          0.855
+        ],
+        "sim_steps": 854.5,
+        "llm_calls": 18.45,
+        "claimed_done_but_failed": 4,
+        "endings": {
+          "call_limit": 2,
+          "done": 17,
+          "invalid": 1
+        }
+      },
+      "all": {
+        "success": 85,
+        "episodes": 100,
+        "rate": 0.85,
+        "ci95": [
+          0.767,
+          0.907
+        ],
+        "sim_steps": 526.8,
+        "llm_calls": 10.68,
+        "claimed_done_but_failed": 11,
+        "endings": {
+          "call_limit": 3,
+          "done": 95,
+          "invalid": 2
+        }
+      },
+      "weigh": {
+        "success": 12,
+        "episodes": 20,
+        "rate": 0.6,
+        "ci95": [
+          0.387,
+          0.781
+        ],
+        "sim_steps": 548.6,
+        "llm_calls": 13.55,
+        "claimed_done_but_failed": 6,
+        "endings": {
+          "done": 18,
+          "invalid": 1,
+          "call_limit": 1
+        }
+      },
+      "change": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 478.6,
+        "llm_calls": 7.75,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 234.1,
+        "llm_calls": 5.6,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 518.5,
+        "llm_calls": 8.05,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "all",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 7,
+      "second_only": 2,
+      "difference": 0.05,
+      "ci95": [
+        -0.01,
+        0.1
+      ],
+      "mcnemar_p": 0.1796875
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 3,
+      "second_only": 2,
+      "difference": 0.05,
+      "ci95": [
+        -0.15,
+        0.25
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "change",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 0,
+      "difference": 0.2,
+      "ci95": [
+        0.05,
+        0.4
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 100,
+      "first_only": 22,
+      "second_only": 3,
+      "difference": 0.19,
+      "ci95": [
+        0.1,
+        0.28
+      ],
+      "mcnemar_p": 0.00015652179718017578
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 20,
+      "first_only": 3,
+      "second_only": 1,
+      "difference": 0.1,
+      "ci95": [
+        -0.1,
+        0.3
+      ],
+      "mcnemar_p": 0.625
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 20,
+      "first_only": 7,
+      "second_only": 1,
+      "difference": 0.3,
+      "ci95": [
+        0.05,
+        0.55
+      ],
+      "mcnemar_p": 0.0703125
+    },
+    {
+      "scope": "change",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 20,
+      "first_only": 2,
+      "second_only": 1,
+      "difference": 0.05,
+      "ci95": [
+        -0.1,
+        0.2
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 20,
+      "first_only": 9,
+      "second_only": 0,
+      "difference": 0.45,
+      "ci95": [
+        0.25,
+        0.65
+      ],
+      "mcnemar_p": 0.00390625
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 100,
+      "first_only": 4,
+      "second_only": 5,
+      "difference": -0.01,
+      "ci95": [
+        -0.07,
+        0.05
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 0,
+      "difference": 0.2,
+      "ci95": [
+        0.05,
+        0.4
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 4,
+      "difference": -0.2,
+      "ci95": [
+        -0.4,
+        -0.05
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "change",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 1,
+      "difference": -0.05,
+      "ci95": [
+        -0.15,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 6,
+      "second_only": 20,
+      "difference": -0.14,
+      "ci95": [
+        -0.24,
+        -0.04
+      ],
+      "mcnemar_p": 0.009355306625366211
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 2,
+      "difference": -0.05,
+      "ci95": [
+        -0.2,
+        0.1
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 7,
+      "difference": -0.3,
+      "ci95": [
+        -0.55,
+        -0.05
+      ],
+      "mcnemar_p": 0.0703125
+    },
+    {
+      "scope": "change",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 1,
+      "difference": 0.15,
+      "ci95": [
+        -0.05,
+        0.35
+      ],
+      "mcnemar_p": 0.375
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 9,
+      "difference": -0.45,
+      "ci95": [
+        -0.65,
+        -0.25
+      ],
+      "mcnemar_p": 0.00390625
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 1,
+      "difference": -0.05,
+      "ci95": [
+        -0.15,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 10,
+      "second_only": 4,
+      "difference": 0.06,
+      "ci95": [
+        0.0,
+        0.13
+      ],
+      "mcnemar_p": 0.1795654296875
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 4,
+      "difference": -0.15,
+      "ci95": [
+        -0.35,
+        0.05
+      ],
+      "mcnemar_p": 0.375
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 0,
+      "difference": 0.2,
+      "ci95": [
+        0.05,
+        0.4
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "change",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 5,
+      "second_only": 0,
+      "difference": 0.25,
+      "ci95": [
+        0.1,
+        0.45
+      ],
+      "mcnemar_p": 0.0625
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 2,
+      "second_only": 11,
+      "difference": -0.09,
+      "ci95": [
+        -0.16,
+        -0.03
+      ],
+      "mcnemar_p": 0.0224609375
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_routed",
+      "second": "loop_self",
+      "pairs": 100,
+      "first_only": 4,
+      "second_only": 24,
+      "difference": -0.2,
+      "ci95": [
+        -0.31,
+        -0.1
+      ],
+      "mcnemar_p": 0.00017999112606048584
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_routed",
+      "second": "loop_tuned",
+      "pairs": 100,
+      "first_only": 8,
+      "second_only": 5,
+      "difference": 0.03,
+      "ci95": [
+        -0.05,
+        0.11
+      ],
+      "mcnemar_p": 0.5810546875
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_self",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 20,
+      "second_only": 9,
+      "difference": 0.11,
+      "ci95": [
+        0.0,
+        0.22
+      ],
+      "mcnemar_p": 0.06142834573984146
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_tuned",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 2,
+      "second_only": 14,
+      "difference": -0.12,
+      "ci95": [
+        -0.2,
+        -0.06
+      ],
+      "mcnemar_p": 0.004180908203125
+    }
+  ],
+  "by_suite": {
+    "loop": {
+      "isaac": "80/100"
+    },
+    "loop_self": {
+      "isaac": "66/100"
+    },
+    "loop_tuned": {
+      "isaac": "86/100"
+    },
+    "loop_routed": {
+      "isaac": "85/100"
+    }
+  },
+  "faults_injected": {}
+}

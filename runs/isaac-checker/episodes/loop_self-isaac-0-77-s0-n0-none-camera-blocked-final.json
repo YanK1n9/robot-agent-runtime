@@ -1,0 +1,221 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 77,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "final"
+ },
+ "instruction": "Would you fetch the cream cheese for me? The basket is where I want it, alone.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1"
+ ],
+ "sim_steps": 427,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "ketchup_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 107
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -11.0
+   },
+   "sim_step": 198
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 311
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 387
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | no  \ncream cheese | soft cheese made from milk | yes  \nketchup | tomato-based sauce with vinegar | no  \nmilk | liquid from cows, mostly water and fat | no  \norange juice | citrus fruit liquid, mostly water | no  \ntomato sauce | cooked tomatoes and seasonings | no",
+    "problem": "wanted but not inside the basket: cream cheese",
+    "said": [
+     "Would you fetch the cream cheese for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 417
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "unknown_object",
+   "data": {},
+   "sim_step": 417
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 419
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "unknown_object",
+   "data": {},
+   "sim_step": 419
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 421
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 423
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | no  \ncream cheese | soft cheese made from milk | yes  \nketchup | tomato-based sauce with vinegar | no  \nmilk | liquid from cows, mostly water and fat | no  \norange juice | citrus fruit liquid, mostly water | no  \ntomato sauce | cooked tomatoes and seasonings | no",
+    "problem": "wanted but not inside the basket: cream cheese",
+    "said": [
+     "Would you fetch the cream cheese for me? The basket is where I want it, alone."
+    ],
+    "readable": true
+   },
+   "sim_step": 425
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 427
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese could not be located or retrieved; it is not present in the current map, so the task cannot be completed."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 427
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 417,
+   "inside": [
+    "cream_cheese_1"
+   ],
+   "success": true
+  },
+  {
+   "step": 425,
+   "inside": [
+    "cream_cheese_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 17,
+  "prompt_tokens": 23146,
+  "completion_tokens": 697,
+  "seconds": 5797.74
+ },
+ "wall_seconds": 5864.3,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

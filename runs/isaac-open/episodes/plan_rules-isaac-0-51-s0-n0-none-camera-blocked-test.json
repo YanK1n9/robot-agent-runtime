@@ -1,0 +1,52 @@
+{
+ "arm": "plan_rules",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 51,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "blocked",
+  "wording": "test"
+ },
+ "instruction": "I only need the butter. Get it into the basket.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 15,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "milk_1"
+    ]
+   },
+   "sim_step": 15
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1360,
+  "completion_tokens": 42,
+  "seconds": 347.0
+ },
+ "wall_seconds": 365.71,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

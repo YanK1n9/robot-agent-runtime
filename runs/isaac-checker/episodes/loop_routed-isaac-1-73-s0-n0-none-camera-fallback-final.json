@@ -1,0 +1,107 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 73,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "final"
+ },
+ "instruction": "Ideally I'd have the milk in the basket. The butter is fine too, but only if there's no way to get the other.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 188,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.7,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 99
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 167
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Ideally I'd have the milk in the basket. The butter is fine too, but only if there's no way to get the other."
+    ],
+    "readable": true
+   },
+   "sim_step": 188
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk is in the basket as requested. The butter was not moved since the milk was successfully placed."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 188
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 188,
+   "inside": [
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3855,
+  "completion_tokens": 93,
+  "seconds": 1903.04
+ },
+ "wall_seconds": 1944.31,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

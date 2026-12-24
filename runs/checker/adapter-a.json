@@ -1,0 +1,255 @@
+{
+ "settings": {
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "data": "data/checker",
+  "output": "runs/checker/adapter-a.pt",
+  "epochs": "2",
+  "rank": "16",
+  "rate": "0.0002",
+  "batch": "2",
+  "accumulate": "8",
+  "categories": "runs/checker/categories.json",
+  "text_share": "1.0",
+  "before": "False",
+  "limit": "None",
+  "memory_gb": "5.0"
+ },
+ "train_scenes": 4000,
+ "before": {},
+ "after": {
+  "valid": {
+   "cases": 400,
+   "unreadable": 0,
+   "verdict_accuracy": 0.99,
+   "finished_scenes": 193,
+   "unfinished_scenes": 207,
+   "false_alarms": 0.016,
+   "missed_errors": 0.005,
+   "wanted_exact": 1.0,
+   "inside_exact": 0.973,
+   "inside_per_object": 0.996
+  },
+  "spreads": {
+   "cases": 100,
+   "unreadable": 0,
+   "verdict_accuracy": 0.9,
+   "finished_scenes": 1,
+   "unfinished_scenes": 99,
+   "false_alarms": 1.0,
+   "missed_errors": 0.091,
+   "wanted_exact": 0.0,
+   "inside_exact": 0.97,
+   "inside_per_object": 0.996
+  },
+  "tomato": {
+   "cases": 100,
+   "unreadable": 0,
+   "verdict_accuracy": 1.0,
+   "finished_scenes": 3,
+   "unfinished_scenes": 97,
+   "false_alarms": 0.0,
+   "missed_errors": 0.0,
+   "wanted_exact": 1.0,
+   "inside_exact": 0.99,
+   "inside_per_object": 0.999
+  },
+  "drinks": {
+   "cases": 100,
+   "unreadable": 0,
+   "verdict_accuracy": 0.99,
+   "finished_scenes": 0,
+   "unfinished_scenes": 100,
+   "false_alarms": null,
+   "missed_errors": 0.01,
+   "wanted_exact": 0.02,
+   "inside_exact": 1.0,
+   "inside_per_object": 1.0
+  },
+  "dairy": {
+   "cases": 100,
+   "unreadable": 0,
+   "verdict_accuracy": 0.91,
+   "finished_scenes": 2,
+   "unfinished_scenes": 98,
+   "false_alarms": 1.0,
+   "missed_errors": 0.071,
+   "wanted_exact": 0.0,
+   "inside_exact": 1.0,
+   "inside_per_object": 1.0
+  }
+ },
+ "camera_map": {
+  "cases": 400,
+  "unreadable": 0,
+  "verdict_accuracy": 0.915,
+  "finished_scenes": 193,
+  "unfinished_scenes": 207,
+  "false_alarms": 0.145,
+  "missed_errors": 0.029,
+  "wanted_exact": 1.0,
+  "inside_exact": 0.853,
+  "inside_per_object": 0.977
+ },
+ "loss": [
+  [
+   25,
+   0.2249
+  ],
+  [
+   50,
+   0.0595
+  ],
+  [
+   75,
+   0.0385
+  ],
+  [
+   100,
+   0.0311
+  ],
+  [
+   125,
+   0.0257
+  ],
+  [
+   150,
+   0.0232
+  ],
+  [
+   175,
+   0.0204
+  ],
+  [
+   200,
+   0.0189
+  ],
+  [
+   225,
+   0.018
+  ],
+  [
+   250,
+   0.0128
+  ],
+  [
+   275,
+   0.0114
+  ],
+  [
+   300,
+   0.0121
+  ],
+  [
+   325,
+   0.0113
+  ],
+  [
+   350,
+   0.0098
+  ],
+  [
+   375,
+   0.0078
+  ],
+  [
+   400,
+   0.0088
+  ],
+  [
+   425,
+   0.0085
+  ],
+  [
+   450,
+   0.0067
+  ],
+  [
+   475,
+   0.0072
+  ],
+  [
+   500,
+   0.0059
+  ],
+  [
+   525,
+   0.0061
+  ],
+  [
+   550,
+   0.0057
+  ],
+  [
+   575,
+   0.0037
+  ],
+  [
+   600,
+   0.0055
+  ],
+  [
+   625,
+   0.0042
+  ],
+  [
+   650,
+   0.0042
+  ],
+  [
+   675,
+   0.0046
+  ],
+  [
+   700,
+   0.0039
+  ],
+  [
+   725,
+   0.0043
+  ],
+  [
+   750,
+   0.0034
+  ],
+  [
+   775,
+   0.0023
+  ],
+  [
+   800,
+   0.0026
+  ],
+  [
+   825,
+   0.0024
+  ],
+  [
+   850,
+   0.0029
+  ],
+  [
+   875,
+   0.0027
+  ],
+  [
+   900,
+   0.0022
+  ],
+  [
+   925,
+   0.003
+  ],
+  [
+   950,
+   0.002
+  ],
+  [
+   975,
+   0.0033
+  ],
+  [
+   1000,
+   0.0029
+  ]
+ ]
+}

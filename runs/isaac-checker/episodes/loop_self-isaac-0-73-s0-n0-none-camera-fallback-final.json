@@ -1,0 +1,115 @@
+{
+ "arm": "loop_self",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 73,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "final"
+ },
+ "instruction": "Ideally I'd have the butter in the basket. The milk is fine too, but only if there's no way to get the other.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 222,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.0,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 127
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 190
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 219
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | processed pasta and broth | no  \nbutter | dairy fat from cream | yes  \ncream cheese | dairy product from cream | no  \nketchup | tomato-based sauce | no  \nmilk | liquid from cows | no  \norange juice | citrus fruit liquid | no  \ntomato sauce | cooked tomato mixture | no",
+    "problem": null,
+    "said": [
+     "Ideally I'd have the butter in the basket. The milk is fine too, but only if there's no way to get the other."
+    ],
+    "readable": true
+   },
+   "sim_step": 222
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter is in the basket, and the task is complete."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 222
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 222,
+   "inside": [
+    "butter_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 5380,
+  "completion_tokens": 264,
+  "seconds": 1406.91
+ },
+ "wall_seconds": 1448.69,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

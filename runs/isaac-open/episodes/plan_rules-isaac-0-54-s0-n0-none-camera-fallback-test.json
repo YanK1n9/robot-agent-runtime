@@ -1,0 +1,48 @@
+{
+ "arm": "plan_rules",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 54,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "test"
+ },
+ "instruction": "I'd like the alphabet soup in the basket. If you cannot get it, the orange juice will do.",
+ "success": false,
+ "finished": "plan_end",
+ "expected": [
+  "orange_juice_1"
+ ],
+ "sim_steps": 15,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 15
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1385,
+  "completion_tokens": 42,
+  "seconds": 406.8
+ },
+ "wall_seconds": 411.48,
+ "protocol_sha256": "3f5168cbdeeeb79144dc843e93cf0d635cb2ff2dab7188e26a2b15385974ffe4"
+}

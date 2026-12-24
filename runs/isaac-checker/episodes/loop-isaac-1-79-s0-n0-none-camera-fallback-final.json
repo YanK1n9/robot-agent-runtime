@@ -1,0 +1,84 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 79,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "final"
+ },
+ "instruction": "Ideally I'd have the butter in the basket. The milk is fine too, but only if there's no way to get the other.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "butter_1"
+ ],
+ "sim_steps": 197,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "butter_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "butter_1",
+    "finger_gap_cm": 4.6,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 129
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 197
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The butter is in the basket as requested, and no other objects were placed in the container."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 197
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3862,
+  "completion_tokens": 91,
+  "seconds": 1021.07
+ },
+ "wall_seconds": 1047.19,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}

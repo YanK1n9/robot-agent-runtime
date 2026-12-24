@@ -1,0 +1,5743 @@
+[
+ {
+  "seed": "fresh fruit",
+  "requests": [
+   "something you can eat right out of hand",
+   "grown outdoors on a plant",
+   "sweet and juicy, not cooked",
+   "picked from a tree or vine"
+  ],
+  "yes": [
+   "apple",
+   "banana",
+   "orange",
+   "grape",
+   "strawberry",
+   "kiwi",
+   "mango",
+   "peach",
+   "pear",
+   "plum",
+   "lemon",
+   "blueberry"
+  ],
+  "no": [
+   "carrot",
+   "potato",
+   "broccoli",
+   "cucumber",
+   "tomato",
+   "onion",
+   "bread",
+   "cheese",
+   "chicken",
+   "milk",
+   "canned peaches",
+   "frozen berries"
+  ]
+ },
+ {
+  "seed": "citrus fruit",
+  "requests": [
+   "something zesty from the grove",
+   "a yellow or orange peel-covered fruit"
+  ],
+  "yes": [
+   "orange",
+   "lemon",
+   "lime",
+   "grapefruit",
+   "tangerine",
+   "clementine",
+   "mandarin",
+   "pomelo",
+   "kumquat",
+   "calamansi",
+   "blood orange",
+   "navel orange"
+  ],
+  "no": [
+   "apple",
+   "banana",
+   "grape",
+   "kiwi",
+   "mango",
+   "pineapple",
+   "peach",
+   "plum",
+   "pear",
+   "cherry",
+   "coconut",
+   "avocado"
+  ]
+ },
+ {
+  "seed": "berries",
+  "requests": [
+   "fruit from a bush",
+   "small round edible plant",
+   "sweet red snack from a vine",
+   "harvested garden treat"
+  ],
+  "yes": [
+   "strawberry",
+   "blueberry",
+   "raspberry",
+   "blackberry",
+   "cranberry",
+   "gooseberry",
+   "lingonberry",
+   "boysenberry",
+   "loganberry",
+   "elderberry",
+   "huckleberry",
+   "mulberry"
+  ],
+  "no": [
+   "grape",
+   "cherry",
+   "apple",
+   "orange",
+   "peach",
+   "plum",
+   "tomato",
+   "kiwi",
+   "mango",
+   "banana",
+   "cucumber",
+   "avocado"
+  ]
+ },
+ {
+  "seed": "root vegetables",
+  "requests": [
+   "things that grow underground",
+   "root-based ingredients for stews",
+   "vegetables you dig up from soil",
+   "edible plant parts below the ground"
+  ],
+  "yes": [
+   "potato",
+   "carrot",
+   "parsnip",
+   "turnip",
+   "rutabaga",
+   "beetroot",
+   "sweet potato",
+   "horseradish",
+   "jicama",
+   "yam",
+   "daikon",
+   "salsify"
+  ],
+  "no": [
+   "onion",
+   "garlic",
+   "celery",
+   "cucumber",
+   "broccoli",
+   "spinach",
+   "apple",
+   "banana",
+   "potato chip",
+   "corn",
+   "peanut",
+   "pumpkin"
+  ]
+ },
+ {
+  "seed": "leafy greens",
+  "requests": [
+   "things to add to a salad",
+   "ingredients for a green smoothie",
+   "plants grown in a garden bed"
+  ],
+  "yes": [
+   "spinach",
+   "kale",
+   "arugula",
+   "swiss chard",
+   "bok choy",
+   "romaine lettuce",
+   "watercress",
+   "collard greens",
+   "dandelion greens",
+   "mustard greens",
+   "endive",
+   "radicchio"
+  ],
+  "no": [
+   "carrot",
+   "broccoli",
+   "celery",
+   "cucumber",
+   "potato",
+   "onion",
+   "tomato",
+   "bell pepper",
+   "zucchini",
+   "eggplant",
+   "parsley",
+   "basil"
+  ]
+ },
+ {
+  "seed": "nuts",
+  "requests": [
+   "things that are often found in a pantry",
+   "items used in baking or cooking",
+   "common snack items that come in shells"
+  ],
+  "yes": [
+   "almonds",
+   "walnuts",
+   "pecans",
+   "hazelnuts",
+   "cashews",
+   "pistachios",
+   "macadamia nuts",
+   "peanuts",
+   "filberts",
+   "brazil nuts",
+   "coconut",
+   "pine nuts"
+  ],
+  "no": [
+   "chickpeas",
+   "lentils",
+   "sunflower seeds",
+   "popcorn",
+   "oats",
+   "rice",
+   "peas",
+   "corn kernels",
+   "raisins",
+   "dried apricots",
+   "cinnamon sticks",
+   "baking powder"
+  ]
+ },
+ {
+  "seed": "dried legumes",
+  "requests": [
+   "things to cook with dried beans",
+   "items that come from legume plants",
+   "dry pantry staples that need soaking",
+   "plant-based protein sources in a bag"
+  ],
+  "yes": [
+   "black beans",
+   "chickpeas",
+   "lentils",
+   "pinto beans",
+   "kidney beans",
+   "split peas",
+   "navy beans",
+   "butter beans",
+   "mung beans",
+   "fava beans",
+   "adzuki beans",
+   "lima beans"
+  ],
+  "no": [
+   "dried pasta",
+   "rice",
+   "oats",
+   "sunflower seeds",
+   "almonds",
+   "dried apricots",
+   "potato chips",
+   "canned tomatoes",
+   "flour",
+   "coconut flakes",
+   "dried mushrooms",
+   "cinnamon sticks"
+  ]
+ },
+ {
+  "seed": "spices",
+  "requests": [
+   "spices for cooking",
+   "seasoning in the pantry",
+   "flavor enhancers for food",
+   "dried plant parts used in meals"
+  ],
+  "yes": [
+   "cinnamon stick",
+   "turmeric powder",
+   "black pepper",
+   "cumin seeds",
+   "dried thyme",
+   "garlic powder",
+   "paprika",
+   "mustard seeds",
+   "oregano leaves",
+   "ginger root",
+   "cloves",
+   "nutmeg"
+  ],
+  "no": [
+   "baking soda",
+   "salt",
+   "olive oil",
+   "vinegar",
+   "flour",
+   "sugar",
+   "canned beans",
+   "dried pasta",
+   "fresh basil",
+   "onion",
+   "butter",
+   "canned tomatoes"
+  ]
+ },
+ {
+  "seed": "fresh herbs",
+  "requests": [
+   "herbs for the salad",
+   "plants to grow on the windowsill",
+   "seasoning from the garden",
+   "green leaves for cooking"
+  ],
+  "yes": [
+   "basil",
+   "cilantro",
+   "parsley",
+   "mint",
+   "dill",
+   "thyme",
+   "rosemary",
+   "oregano",
+   "chives",
+   "tarragon",
+   "lemon balm",
+   "sage"
+  ],
+  "no": [
+   "carrot",
+   "potato",
+   "onion",
+   "lettuce",
+   "spinach",
+   "broccoli",
+   "cucumber",
+   "tomato",
+   "celery",
+   "garlic",
+   "paprika",
+   "curry powder"
+  ]
+ },
+ {
+  "seed": "seafood",
+  "requests": [
+   "something caught in the ocean",
+   "a shellfish from the sea",
+   "a fish you'd find in a market",
+   "a sea creature used in cooking"
+  ],
+  "yes": [
+   "salmon",
+   "shrimp",
+   "crab",
+   "cod",
+   "tuna",
+   "oyster",
+   "scallop",
+   "sardine",
+   "mackerel",
+   "lobster",
+   "clam",
+   "anchovy"
+  ],
+  "no": [
+   "carrot",
+   "chicken",
+   "potato",
+   "pork",
+   "onion",
+   "bread",
+   "butter",
+   "apple",
+   "cucumber",
+   "beef",
+   "rice",
+   "lettuce"
+  ]
+ },
+ {
+  "seed": "red meat",
+  "requests": [
+   "meat from cattle",
+   "steak from a cow",
+   "beef products",
+   "animal flesh from mammals"
+  ],
+  "yes": [
+   "beef chuck roast",
+   "ribeye steak",
+   "ground beef",
+   "pork chop",
+   "lamb leg",
+   "veal cutlet",
+   "beef jerky",
+   "bacon strip",
+   "sirloin steak",
+   "beef tendon",
+   "cow tongue",
+   "pork shoulder"
+  ],
+  "no": [
+   "chicken breast",
+   "salmon fillet",
+   "tuna can",
+   "turkey sausage",
+   "duck breast",
+   "fish stick",
+   "veggie burger",
+   "tofu block",
+   "egg",
+   "cheese slice",
+   "pasta",
+   "apple"
+  ]
+ },
+ {
+  "seed": "poultry",
+  "requests": [
+   "a kitchen item used for cooking eggs",
+   "a farm animal product sold in stores",
+   "a bird-related thing used in cooking"
+  ],
+  "yes": [
+   "chicken",
+   "egg",
+   "duck",
+   "turkey",
+   "rooster",
+   "hen",
+   "chick",
+   "feather",
+   "coop",
+   "nest",
+   "feed",
+   "barn"
+  ],
+  "no": [
+   "apple",
+   "carrot",
+   "knife",
+   "potato",
+   "milk",
+   "bread",
+   "pencil",
+   "shoe",
+   "lamp",
+   "toothbrush",
+   "phone",
+   "book"
+  ]
+ },
+ {
+  "seed": "baked goods",
+  "requests": [
+   "something sweet from the oven",
+   "a treat made with flour and sugar",
+   "a dessert that's been baked",
+   "a pastry you might find in a bakery"
+  ],
+  "yes": [
+   "croissant",
+   "chocolate chip cookie",
+   "banana bread",
+   "blueberry muffin",
+   "apple pie",
+   "sourdough loaf",
+   "pumpkin pie",
+   "brownie",
+   "scone",
+   "cinnamon roll",
+   "coconut macaroon",
+   "lemon bar"
+  ],
+  "no": [
+   "canned beans",
+   "fresh spinach",
+   "plastic container",
+   "toothbrush",
+   "potato",
+   "frozen pizza",
+   "canned soup",
+   "laundry detergent",
+   "butter knife",
+   "cotton ball",
+   "rubber band",
+   "paper towel"
+  ]
+ },
+ {
+  "seed": "breakfast grains",
+  "requests": [
+   "items to start the day with",
+   "cereal for morning meals",
+   "dry breakfast foods in a box"
+  ],
+  "yes": [
+   "oatmeal",
+   "corn flakes",
+   "muesli",
+   "granola",
+   "rice krispies",
+   "puffed wheat",
+   "bran flakes",
+   "oat clusters",
+   "cinnamon toast crunch",
+   "shredded wheat",
+   "instant oats",
+   "whole grain cereal"
+  ],
+  "no": [
+   "potato chips",
+   "chocolate bar",
+   "apple",
+   "yogurt",
+   "bread",
+   "pasta",
+   "peanut butter",
+   "canned beans",
+   "dry pasta",
+   "canned corn",
+   "cereal bars",
+   "energy drink"
+  ]
+ },
+ {
+  "seed": "pasta shapes",
+  "requests": [
+   "things that hold spaghetti",
+   "shapes you find in a pasta box"
+  ],
+  "yes": [
+   "spaghetti",
+   "penne",
+   "fusilli",
+   "rigatoni",
+   "farfalle",
+   "elbow macaroni",
+   "ziti",
+   "rotini",
+   "conchiglie",
+   "linguine",
+   "tagliatelle",
+   "cavatappi"
+  ],
+  "no": [
+   "toothpick",
+   "cotton ball",
+   "paperclip",
+   "binder clip",
+   "rubber band",
+   "straw",
+   "pencil",
+   "screw",
+   "nail",
+   "spoon",
+   "fork",
+   "bottle cap"
+  ]
+ },
+ {
+  "seed": "sweets and candy",
+  "requests": [
+   "something sweet to eat after dinner",
+   "a treat from the candy aisle",
+   "a small sugary snack",
+   "a packaged confection for a quick bite"
+  ],
+  "yes": [
+   "lollipop",
+   "gummy bear",
+   "candy cane",
+   "chocolate bar",
+   "jelly bean",
+   "caramel",
+   "hard candy",
+   "peanut butter cup",
+   "rock candy",
+   "candy apple",
+   "marshmallow",
+   "sour patch kid"
+  ],
+  "no": [
+   "cracker",
+   "banana",
+   "chips",
+   "cereal",
+   "toothpaste",
+   "sugar cube",
+   "honey",
+   "cinnamon stick",
+   "popcorn",
+   "pretzel",
+   "raisin",
+   "candy wrapper"
+  ]
+ },
+ {
+  "seed": "frozen foods",
+  "requests": [
+   "something to keep in the freezer",
+   "food that needs freezing to stay fresh",
+   "items that come frozen from the store"
+  ],
+  "yes": [
+   "ice cream",
+   "frozen peas",
+   "frozen pizza",
+   "frozen chicken breasts",
+   "frozen berries",
+   "frozen vegetables",
+   "frozen fish fillets",
+   "frozen waffles",
+   "frozen dumplings",
+   "frozen meatballs",
+   "frozen hash browns",
+   "frozen smoothie packs"
+  ],
+  "no": [
+   "fresh lettuce",
+   "butter",
+   "canned beans",
+   "dry pasta",
+   "milk",
+   "bread",
+   "potatoes",
+   "onions",
+   "fresh salmon",
+   "frozen yogurt",
+   "ice cubes",
+   "frozen juice concentrate"
+  ]
+ },
+ {
+  "seed": "foods sold in jars",
+  "requests": [
+   "things in glass containers",
+   "canned pantry staples",
+   "shelf-stable food items",
+   "store-bought preserves"
+  ],
+  "yes": [
+   "peanut butter",
+   "spaghetti sauce",
+   "pickles",
+   "honey",
+   "apple sauce",
+   "dill relish",
+   "tomato paste",
+   "olive oil",
+   "jam",
+   "salsa",
+   "marmalade",
+   "fruit cocktail"
+  ],
+  "no": [
+   "fresh apples",
+   "bread",
+   "chicken breast",
+   "potatoes",
+   "canned beans",
+   "bottled water",
+   "frozen peas",
+   "canned tuna",
+   "dry pasta",
+   "butter",
+   "cereal",
+   "fresh carrots"
+  ]
+ },
+ {
+  "seed": "pickled foods",
+  "requests": [
+   "something preserved in vinegar",
+   "a jarred food item from the pantry",
+   "a tangy vegetable stored in brine",
+   "a fermented food in a glass container"
+  ],
+  "yes": [
+   "pickled cucumbers",
+   "kimchi",
+   "sauerkraut",
+   "pickled onions",
+   "gherkins",
+   "pickled beets",
+   "dill pickles",
+   "pickled jalape\u00f1os",
+   "bread and butter pickles",
+   "pickled carrots",
+   "pickled radishes",
+   "pickled eggs"
+  ],
+  "no": [
+   "fresh cucumbers",
+   "canned beans",
+   "dried lentils",
+   "fresh tomatoes",
+   "bottled water",
+   "olive oil",
+   "canned tuna",
+   "frozen peas",
+   "butter",
+   "sugar",
+   "salt",
+   "vinegar"
+  ]
+ },
+ {
+  "seed": "foods made from potatoes",
+  "requests": [
+   "things made from mashed potatoes",
+   "crispy snacks from potatoes",
+   "baked goods using potato flour",
+   "starchy side dishes from potatoes"
+  ],
+  "yes": [
+   "french fries",
+   "potato chips",
+   "mashed potatoes",
+   "potato pancakes",
+   "potato soup",
+   "potato wedges",
+   "potato bread",
+   "potato dumplings",
+   "potato hash browns",
+   "potato croquettes",
+   "potato gnocchi",
+   "potato waffles"
+  ],
+  "no": [
+   "carrot sticks",
+   "corn chips",
+   "rice pudding",
+   "sweet potato fries",
+   "potato salad (with mayonnaise)",
+   "onion rings",
+   "apple pie",
+   "chicken nuggets",
+   "oatmeal",
+   "beef jerky",
+   "cucumber slices",
+   "banana bread"
+  ]
+ },
+ {
+  "seed": "foods made from soy",
+  "requests": [
+   "plant-based meat substitute",
+   "fermented soybean paste",
+   "high-protein bean curd"
+  ],
+  "yes": [
+   "tofu",
+   "tempeh",
+   "soy sauce",
+   "edamame",
+   "miso",
+   "natto",
+   "soy milk",
+   "textured vegetable protein",
+   "soy lecithin",
+   "soybean oil",
+   "soy flour",
+   "soy protein isolate"
+  ],
+  "no": [
+   "almond milk",
+   "lentil soup",
+   "chickpea flour",
+   "wheat bread",
+   "peanut butter",
+   "coconut yogurt",
+   "oatmeal",
+   "fish sauce",
+   "vegetable oil",
+   "rice noodles",
+   "canned tuna",
+   "honey"
+  ]
+ },
+ {
+  "seed": "foods made from wheat",
+  "requests": [
+   "things made from flour and water",
+   "baked goods from grain",
+   "staple foods from wheat",
+   "edible items made by grinding wheat"
+  ],
+  "yes": [
+   "bread",
+   "pasta",
+   "pizza",
+   "cereal",
+   "crackers",
+   "bagel",
+   "muffin",
+   "waffles",
+   "noodles",
+   "pretzel",
+   "tortilla",
+   "pancake"
+  ],
+  "no": [
+   "potato chips",
+   "chicken nuggets",
+   "apple juice",
+   "cheese",
+   "rice",
+   "oatmeal",
+   "carrot",
+   "soda",
+   "butter",
+   "honey",
+   "cucumber",
+   "tofu"
+  ]
+ },
+ {
+  "seed": "foods made from corn",
+  "requests": [
+   "things made from corn flour",
+   "snacks derived from corn kernels",
+   "common pantry items from corn starch"
+  ],
+  "yes": [
+   "corn tortillas",
+   "corn syrup",
+   "popcorn",
+   "cornmeal",
+   "corn chips",
+   "corn oil",
+   "corn flakes",
+   "cornstarch",
+   "cornbread",
+   "tortilla chips",
+   "corn husks"
+  ],
+  "no": [
+   "wheat bread",
+   "potato chips",
+   "rice noodles",
+   "oatmeal",
+   "soy sauce",
+   "peanut butter",
+   "apple juice",
+   "chicken nuggets",
+   "butter",
+   "canned beans",
+   "white rice",
+   "honey"
+  ]
+ },
+ {
+  "seed": "foods containing egg",
+  "requests": [
+   "things made with eggs",
+   "baked goods that include eggs",
+   "processed foods containing egg whites"
+  ],
+  "yes": [
+   "scrambled eggs",
+   "omelette",
+   "cake",
+   "muffin",
+   "pancake",
+   "cookie",
+   "noodle",
+   "mayonnaise",
+   "biscuit",
+   "croissant",
+   "quiche",
+   "egg salad"
+  ],
+  "no": [
+   "butter",
+   "milk",
+   "bread",
+   "cheese",
+   "potato chips",
+   "canned tuna",
+   "apple",
+   "carrot",
+   "rice",
+   "pasta",
+   "sugar",
+   "salt"
+  ]
+ },
+ {
+  "seed": "things a vegan cannot eat because they come from animals",
+  "requests": [
+   "items derived from animal sources",
+   "products made from animal parts",
+   "foods containing animal byproducts"
+  ],
+  "yes": [
+   "butter",
+   "cheese",
+   "eggs",
+   "honey",
+   "leather shoes",
+   "wool sweater",
+   "gelatin",
+   "silk scarf",
+   "milk",
+   "fish oil",
+   "bone china",
+   "carmine dye"
+  ],
+  "no": [
+   "apple",
+   "rice",
+   "cotton t-shirt",
+   "plastic bottle",
+   "wooden spoon",
+   "sugar",
+   "potato",
+   "glass jar",
+   "aluminum foil",
+   "paper towel",
+   "steel knife",
+   "cocoa powder"
+  ]
+ },
+ {
+  "seed": "hot and spicy foods",
+  "requests": [
+   "spicy condiments for cooking",
+   "hot sauce bottles on the shelf",
+   "ingredients that make food burn",
+   "foods that make your mouth feel hot"
+  ],
+  "yes": [
+   "chili peppers",
+   "sriracha bottle",
+   "habanero paste",
+   "cayenne pepper",
+   "ghost pepper powder",
+   "jalape\u00f1o slices",
+   "spicy curry paste",
+   "red pepper flakes",
+   "hot chili oil",
+   "sambal oelek",
+   "spicy mustard",
+   "pepper spray"
+  ],
+  "no": [
+   "baking soda",
+   "cinnamon stick",
+   "white sugar",
+   "butter",
+   "lettuce leaf",
+   "potato",
+   "canned beans",
+   "honey jar",
+   "olive oil",
+   "toothpaste",
+   "laundry detergent",
+   "paper towel"
+  ]
+ },
+ {
+  "seed": "condiments and sauces",
+  "requests": [
+   "something to add flavor to a sandwich",
+   "a jarred item for drizzling on fries",
+   "a spicy paste for cooking"
+  ],
+  "yes": [
+   "ketchup",
+   "mayonnaise",
+   "mustard",
+   "soy sauce",
+   "hot sauce",
+   "barbecue sauce",
+   "honey",
+   "salsa",
+   "tahini",
+   "pesto",
+   "sriracha",
+   "dijon mustard"
+  ],
+  "no": [
+   "butter",
+   "olive oil",
+   "salt",
+   "pepper",
+   "cucumber",
+   "bread",
+   "tomato",
+   "onion",
+   "vinegar",
+   "baking soda",
+   "flour",
+   "sugar"
+  ]
+ },
+ {
+  "seed": "ingredients for baking a cake",
+  "requests": [
+   "things to mix in a cake batter",
+   "ingredients found in a baking pantry",
+   "items used to make a birthday cake",
+   "common baking supplies for a home cook"
+  ],
+  "yes": [
+   "flour",
+   "sugar",
+   "eggs",
+   "butter",
+   "baking powder",
+   "vanilla extract",
+   "milk",
+   "cocoa powder",
+   "salt",
+   "oil",
+   "chocolate chips",
+   "cake pan"
+  ],
+  "no": [
+   "toothbrush",
+   "laundry detergent",
+   "light bulb",
+   "plastic bag",
+   "spatula",
+   "toaster",
+   "car key",
+   "notebook",
+   "sponge",
+   "shampoo",
+   "garden hose",
+   "coffee mug"
+  ]
+ },
+ {
+  "seed": "ingredients for a salad",
+  "requests": [
+   "things to put on a salad",
+   "ingredients for a green salad",
+   "items you might toss in a salad bowl",
+   "common salad components"
+  ],
+  "yes": [
+   "lettuce",
+   "tomato",
+   "cucumber",
+   "carrot",
+   "bell pepper",
+   "radish",
+   "avocado",
+   "olive oil",
+   "vinegar",
+   "croutons",
+   "cheese",
+   "peanut butter"
+  ],
+  "no": [
+   "toothpaste",
+   "shampoo",
+   "butter",
+   "flour",
+   "sugar",
+   "paper towel",
+   "light bulb",
+   "spoon",
+   "sock",
+   "phone charger",
+   "cement",
+   "rubber band"
+  ]
+ },
+ {
+  "seed": "ingredients for sushi",
+  "requests": [
+   "things used to make sushi rolls",
+   "ingredients found in a sushi bar",
+   "items you'd find in a sushi rice bowl"
+  ],
+  "yes": [
+   "rice",
+   "nori",
+   "wasabi",
+   "soy sauce",
+   "sesame seeds",
+   "pickled ginger",
+   "tuna",
+   "avocado",
+   "cucumber",
+   "salmon",
+   "crab sticks",
+   "fish roe"
+  ],
+  "no": [
+   "butter",
+   "potato",
+   "lettuce",
+   "honey",
+   "cinnamon",
+   "chicken",
+   "milk",
+   "onion",
+   "tomato",
+   "peanut butter",
+   "bacon",
+   "olive oil"
+  ]
+ },
+ {
+  "seed": "toppings for pizza",
+  "requests": [
+   "things to put on pizza",
+   "ingredients for pizza toppings",
+   "what goes on top of pizza",
+   "common pizza add-ons"
+  ],
+  "yes": [
+   "pepperoni",
+   "mushrooms",
+   "onions",
+   "bell peppers",
+   "olives",
+   "bacon",
+   "ham",
+   "sausage",
+   "pineapple",
+   "spinach",
+   "garlic",
+   "cheese"
+  ],
+  "no": [
+   "ketchup",
+   "mustard",
+   "butter",
+   "cereal",
+   "toothpaste",
+   "shampoo",
+   "sponge",
+   "lightbulb",
+   "sock",
+   "shoe",
+   "book",
+   "guitar"
+  ]
+ },
+ {
+  "seed": "things to put on a barbecue",
+  "requests": [
+   "things to cook on the grill",
+   "items that go on a barbecue",
+   "foods you can grill outdoors",
+   "ingredients for a summer barbecue"
+  ],
+  "yes": [
+   "chicken thighs",
+   "hot dogs",
+   "burgers",
+   "corn on the cob",
+   "sausages",
+   "steak",
+   "bell peppers",
+   "zucchini",
+   "onions",
+   "pineapple chunks",
+   "halloumi cheese",
+   "bacon strips"
+  ],
+  "no": [
+   "ice cream",
+   "toaster",
+   "potatoes",
+   "laundry detergent",
+   "plastic wrap",
+   "canned beans",
+   "batteries",
+   "paper towels",
+   "lightbulb",
+   "toothpaste",
+   "sponge",
+   "candles"
+  ]
+ },
+ {
+  "seed": "picnic food",
+  "requests": [
+   "something to eat outdoors",
+   "food for a garden gathering",
+   "light meal for a park visit",
+   "packed snacks for a day trip"
+  ],
+  "yes": [
+   "sandwich",
+   "apple",
+   "chips",
+   "water bottle",
+   "banana",
+   "crackers",
+   "grapes",
+   "cooler",
+   "napkins",
+   "pickle",
+   "bento box",
+   "trail mix"
+  ],
+  "no": [
+   "toaster",
+   "shampoo",
+   "pillow",
+   "laptop",
+   "socks",
+   "flashlight",
+   "carrot",
+   "candle",
+   "sponge",
+   "broom",
+   "guitar",
+   "mug"
+  ]
+ },
+ {
+  "seed": "food for a baby",
+  "requests": [
+   "items for infant feeding",
+   "foods suitable for babies",
+   "baby-safe snacks",
+   "nutritious meals for infants"
+  ],
+  "yes": [
+   "banana puree",
+   "rice cereal",
+   "apple sauce",
+   "carrot sticks",
+   "peach puree",
+   "oatmeal porridge",
+   "sweet potato mash",
+   "avocado slices",
+   "pear puree",
+   "yogurt (plain, unsweetened)",
+   "pumpkin puree",
+   "blueberry puree"
+  ],
+  "no": [
+   "chocolate bar",
+   "raw onion",
+   "grape",
+   "honey",
+   "peanut butter",
+   "canned tuna",
+   "chewing gum",
+   "popcorn",
+   "cheese cubes",
+   "cinnamon",
+   "butter",
+   "soda"
+  ]
+ },
+ {
+  "seed": "food that spoils quickly",
+  "requests": [
+   "things that go bad fast in the fridge",
+   "perishable groceries needing quick use",
+   "food items that spoil within a day",
+   "items you shouldn\u2019t leave out overnight"
+  ],
+  "yes": [
+   "milk",
+   "eggs",
+   "yogurt",
+   "fresh berries",
+   "raw chicken",
+   "ground beef",
+   "sliced avocado",
+   "fresh spinach",
+   "leftover sushi",
+   "whipped cream",
+   "canned tuna (once opened)",
+   "fresh mushrooms"
+  ],
+  "no": [
+   "canned beans",
+   "dry pasta",
+   "rice",
+   "butter",
+   "potato chips",
+   "granola bars",
+   "frozen peas",
+   "canned soup",
+   "olive oil",
+   "salt",
+   "honey",
+   "dried herbs"
+  ]
+ },
+ {
+  "seed": "food that keeps for years",
+  "requests": [
+   "things that don't spoil in the pantry",
+   "food you can keep for a long time",
+   "non-perishable kitchen staples"
+  ],
+  "yes": [
+   "canned beans",
+   "dried rice",
+   "powdered milk",
+   "salt",
+   "sugar",
+   "pasta",
+   "oatmeal",
+   "canned tomatoes",
+   "dried lentils",
+   "baking powder",
+   "honey",
+   "canned tuna"
+  ],
+  "no": [
+   "fresh lettuce",
+   "milk",
+   "bananas",
+   "yogurt",
+   "ground beef",
+   "avocado",
+   "bread",
+   "eggs",
+   "fresh herbs",
+   "cheese",
+   "potatoes",
+   "apples"
+  ]
+ },
+ {
+  "seed": "cooking utensils",
+  "requests": [
+   "things used for stirring soup",
+   "kitchen tools for handling food",
+   "items you'd find in a cooking drawer",
+   "utensils for preparing meals"
+  ],
+  "yes": [
+   "spatula",
+   "wooden spoon",
+   "ladle",
+   "peeler",
+   "tongs",
+   "whisk",
+   "can opener",
+   "grater",
+   "pepper mill",
+   "measuring cup",
+   "mixing bowl",
+   "colander"
+  ],
+  "no": [
+   "toaster",
+   "blender",
+   "coffee mug",
+   "dish towel",
+   "oven mitt",
+   "cutting board",
+   "plastic fork",
+   "paper plate",
+   "light bulb",
+   "broom",
+   "toothbrush",
+   "hairbrush"
+  ]
+ },
+ {
+  "seed": "pots and pans",
+  "requests": [
+   "things used for cooking on the stove",
+   "metal containers for boiling water",
+   "kitchen vessels for frying or baking",
+   "round cooking utensils with handles"
+  ],
+  "yes": [
+   "frying pan",
+   "saucepan",
+   "stockpot",
+   "cast iron skillet",
+   "nonstick pan",
+   "casserole dish",
+   "dutch oven",
+   "wok",
+   "steamer basket",
+   "saucepan lid",
+   "griddle",
+   "baking pan"
+  ],
+  "no": [
+   "plastic bowl",
+   "glass jar",
+   "wooden spoon",
+   "coffee mug",
+   "tupperware container",
+   "metal colander",
+   "ceramic plate",
+   "cutting board",
+   "meat thermometer",
+   "kitchen timer",
+   "oven mitt",
+   "paper towel"
+  ]
+ },
+ {
+  "seed": "cutlery",
+  "requests": [
+   "things used for eating with",
+   "items found in a kitchen utensil drawer",
+   "sharp tools for cutting food",
+   "metal objects on a dining table"
+  ],
+  "yes": [
+   "knife",
+   "fork",
+   "spoon",
+   "scissors",
+   "peeler",
+   "can opener",
+   "meat tenderizer",
+   "butter knife",
+   "melon baller",
+   "tongs",
+   "ladle",
+   "grater"
+  ],
+  "no": [
+   "plate",
+   "cup",
+   "bowl",
+   "spatula",
+   "whisk",
+   "pot",
+   "pan",
+   "corkscrew",
+   "pepper mill",
+   "plastic fork",
+   "toothpick",
+   "napkin"
+  ]
+ },
+ {
+  "seed": "tableware",
+  "requests": [
+   "things used for eating at a table",
+   "table accessories for setting a place"
+  ],
+  "yes": [
+   "plate",
+   "bowl",
+   "cup",
+   "glass",
+   "knife",
+   "fork",
+   "spoon",
+   "napkin",
+   "salt shaker",
+   "pepper mill",
+   "tray",
+   "cutting board"
+  ],
+  "no": [
+   "toothbrush",
+   "shampoo bottle",
+   "lamp",
+   "book",
+   "shoe",
+   "toaster",
+   "remote control",
+   "sponge",
+   "broom",
+   "pillow",
+   "mirror",
+   "laptop"
+  ]
+ },
+ {
+  "seed": "kitchen appliances",
+  "requests": [
+   "appliance for cooking meals",
+   "device used in food preparation",
+   "electric tool in the kitchen",
+   "small kitchen gadget for blending"
+  ],
+  "yes": [
+   "blender",
+   "toaster",
+   "microwave",
+   "food processor",
+   "coffee maker",
+   "rice cooker",
+   "kettle",
+   "slow cooker",
+   "stand mixer",
+   "juicer",
+   "waffle maker",
+   "air fryer"
+  ],
+  "no": [
+   "laptop",
+   "toothbrush",
+   "lamp",
+   "showerhead",
+   "bicycle",
+   "garden hose",
+   "screwdriver",
+   "notebook",
+   "phone charger",
+   "broom",
+   "paintbrush",
+   "flashlight"
+  ]
+ },
+ {
+  "seed": "glass containers",
+  "requests": [
+   "clear containers for kitchen use",
+   "bottles from the pantry"
+  ],
+  "yes": [
+   "glass jar",
+   "mason jar",
+   "wine bottle",
+   "soda bottle",
+   "pickle jar",
+   "honey jar",
+   "salad dressing bottle",
+   "vodka bottle",
+   "canning jar",
+   "cream jar",
+   "oil bottle",
+   "baking soda container"
+  ],
+  "no": [
+   "plastic water bottle",
+   "aluminum can",
+   "paper towel roll",
+   "cardboard box",
+   "ceramic mug",
+   "steel can",
+   "tupperware container",
+   "nylon bag",
+   "glass vase",
+   "plastic food container",
+   "metal spoon",
+   "wooden bowl"
+  ]
+ },
+ {
+  "seed": "paper products",
+  "requests": [
+   "something to write on",
+   "used for wrapping gifts",
+   "found in a school supply drawer",
+   "made from wood pulp"
+  ],
+  "yes": [
+   "notebook",
+   "tissue paper",
+   "paper towel",
+   "envelope",
+   "printer paper",
+   "paper plate",
+   "gift wrap",
+   "paper bag",
+   "scrap paper",
+   "calendar",
+   "paper cup",
+   "origami paper"
+  ],
+  "no": [
+   "plastic bag",
+   "aluminum foil",
+   "wooden spoon",
+   "cotton ball",
+   "rubber band",
+   "glass jar",
+   "metal can",
+   "nylon rope",
+   "cardboard box",
+   "plastic wrap",
+   "fabric cloth",
+   "ceramic plate"
+  ]
+ },
+ {
+  "seed": "plastic objects",
+  "requests": [
+   "things made from synthetic resin",
+   "items that can be molded when heated",
+   "lightweight disposable containers"
+  ],
+  "yes": [
+   "plastic bottle",
+   "toothbrush",
+   "cutting board",
+   "soda can",
+   "shower cap",
+   "bottle cap",
+   "food container",
+   "hairbrush",
+   "bathroom scale",
+   "toy block",
+   "measuring cup",
+   "ziplock bag"
+  ],
+  "no": [
+   "wooden spoon",
+   "metal fork",
+   "glass jar",
+   "paper towel",
+   "cotton t-shirt",
+   "ceramic plate",
+   "rubber band",
+   "leather wallet",
+   "aluminum foil",
+   "stone paperweight",
+   "cardboard box"
+  ]
+ },
+ {
+  "seed": "metal objects",
+  "requests": [
+   "things that are made of iron",
+   "items you might find in a toolbox"
+  ],
+  "yes": [
+   "screwdriver",
+   "nail",
+   "key",
+   "fork",
+   "spoon",
+   "knife",
+   "pan",
+   "bottle cap",
+   "paperclip",
+   "door handle",
+   "light bulb",
+   "washer"
+  ],
+  "no": [
+   "plastic cup",
+   "wooden spoon",
+   "rubber band",
+   "cotton ball",
+   "glass jar",
+   "leather wallet",
+   "paper towel",
+   "ceramic plate",
+   "plastic bag",
+   "wool sweater",
+   "rubber duck",
+   "cardboard box"
+  ]
+ },
+ {
+  "seed": "wooden objects",
+  "requests": [
+   "something made from tree material",
+   "a household item carved from timber"
+  ],
+  "yes": [
+   "wooden spoon",
+   "pine table",
+   "oak chair",
+   "maple cutting board",
+   "birch cabinet",
+   "walnut drawer",
+   "cedar birdhouse",
+   "teak lamp base",
+   "balsa model airplane",
+   "hickory walking stick",
+   "cherry picture frame",
+   "poplar toolbox"
+  ],
+  "no": [
+   "plastic fork",
+   "metal knife",
+   "glass vase",
+   "rubber band",
+   "ceramic mug",
+   "aluminum foil",
+   "leather wallet",
+   "paper notebook",
+   "stone statue",
+   "nylon rope",
+   "cardboard box",
+   "foam cushion"
+  ]
+ },
+ {
+  "seed": "ceramic objects",
+  "requests": [
+   "things made from fired clay",
+   "dishes used for serving food",
+   "decorative items from a pottery shop"
+  ],
+  "yes": [
+   "ceramic mug",
+   "pottery vase",
+   "tile floor",
+   "bathroom sink",
+   "flower pot",
+   "ceramic plate",
+   "wall art",
+   "kitchen countertop",
+   "ceramic figurine",
+   "dishwasher safe bowl",
+   "fireplace surround",
+   "ceramic candle holder"
+  ],
+  "no": [
+   "plastic cup",
+   "wooden spoon",
+   "metal fork",
+   "glass jar",
+   "rubber mat",
+   "paper towel",
+   "leather wallet",
+   "steel pan",
+   "fabric curtain",
+   "plastic bag",
+   "cardboard box",
+   "aluminum foil"
+  ]
+ },
+ {
+  "seed": "leather goods",
+  "requests": [
+   "something to carry my wallet",
+   "a bag made from animal hide",
+   "a belt for my pants"
+  ],
+  "yes": [
+   "leather wallet",
+   "cowhide belt",
+   "saddlebag",
+   "leather journal",
+   "handbag",
+   "boots",
+   "leather phone case",
+   "briefcase",
+   "leather gloves",
+   "purse",
+   "leather keychain",
+   "satchel"
+  ],
+  "no": [
+   "plastic water bottle",
+   "cotton t-shirt",
+   "wooden spoon",
+   "metal toolbox",
+   "paper notebook",
+   "rubber band",
+   "glass jar",
+   "nylon backpack",
+   "plastic phone case",
+   "ceramic mug",
+   "cardboard box",
+   "leather-looking fake purse"
+  ]
+ },
+ {
+  "seed": "woollen things",
+  "requests": [
+   "something warm to wear in winter",
+   "made from sheep's wool",
+   "used for keeping cozy on cold days"
+  ],
+  "yes": [
+   "woollen blanket",
+   "knitted scarf",
+   "woollen hat",
+   "cable-knit sweater",
+   "woollen socks",
+   "felted wool pillow",
+   "woollen rug",
+   "hand-knit mittens",
+   "woollen shawl",
+   "woollen throw",
+   "woollen sweater vest",
+   "woollen quilt"
+  ],
+  "no": [
+   "plastic toy",
+   "cotton t-shirt",
+   "leather wallet",
+   "woollen sweater (fake, synthetic)",
+   "wool dryer ball (non-textile)",
+   "cotton quilt",
+   "metal spoon",
+   "plastic bag",
+   "down jacket",
+   "paper napkin",
+   "rubber band"
+  ]
+ },
+ {
+  "seed": "cotton things",
+  "requests": [
+   "something soft and fluffy for the bed",
+   "fabric used in t-shirts",
+   "material that comes from a plant",
+   "stuff you find in a pillow"
+  ],
+  "yes": [
+   "cotton ball",
+   "cotton t-shirt",
+   "cotton blanket",
+   "cotton towel",
+   "cotton quilt",
+   "cotton dress",
+   "cotton socks",
+   "cotton pillow",
+   "cotton sheet",
+   "cotton jeans",
+   "cotton quilt batting",
+   "cotton swab"
+  ],
+  "no": [
+   "plastic bag",
+   "wool sweater",
+   "leather wallet",
+   "paper towel",
+   "silk scarf",
+   "metal spoon",
+   "rubber band",
+   "wooden spoon",
+   "nylon rope",
+   "rayon blouse",
+   "feather pillow",
+   "cotton candy"
+  ]
+ },
+ {
+  "seed": "rubber objects",
+  "requests": [
+   "something that stretches and snaps back",
+   "used to erase pencil marks",
+   "made from natural or synthetic latex"
+  ],
+  "yes": [
+   "eraser",
+   "rubber band",
+   "bicycle tire",
+   "garden hose",
+   "rubber glove",
+   "door seal",
+   "car tire",
+   "rubber duck",
+   "bath mat",
+   "sponge",
+   "rubber stopper",
+   "gasket"
+  ],
+  "no": [
+   "plastic bag",
+   "wooden spoon",
+   "metal spoon",
+   "glass jar",
+   "paper towel",
+   "cotton ball",
+   "ceramic plate",
+   "aluminum foil",
+   "leather wallet",
+   "nylon rope",
+   "plastic toy",
+   "rubber band (fake, made of plastic)"
+  ]
+ },
+ {
+  "seed": "things made of stone",
+  "requests": [
+   "a material used for building old walls"
+  ],
+  "yes": [
+   "flagstone",
+   "granite countertop",
+   "stone sink",
+   "cobblestone",
+   "gravestone",
+   "limestone tile",
+   "river rock",
+   "sandstone statue",
+   "stone fireplace",
+   "quarry tile",
+   "basalt stepping stone",
+   "marble tabletop"
+  ],
+  "no": [
+   "plastic bowl",
+   "wooden table",
+   "ceramic tile",
+   "metal spoon",
+   "glass jar",
+   "concrete block",
+   "rubber mat",
+   "paper towel",
+   "vinyl record",
+   "foam cushion",
+   "aluminum foil",
+   "plastic bottle"
+  ]
+ },
+ {
+  "seed": "hand tools",
+  "requests": [
+   "tools for tightening screws",
+   "handheld devices for cutting materials",
+   "equipment used in woodworking projects"
+  ],
+  "yes": [
+   "hammer",
+   "screwdriver",
+   "wrench",
+   "chisel",
+   "file",
+   "level",
+   "measuring tape",
+   "drill bit",
+   "socket set",
+   "awl",
+   "clamp"
+  ],
+  "no": [
+   "toaster",
+   "light bulb",
+   "sponge",
+   "paintbrush",
+   "ladder",
+   "saw blade",
+   "broom",
+   "circular saw",
+   "nail gun",
+   "extension cord",
+   "workbench"
+  ]
+ },
+ {
+  "seed": "power tools",
+  "requests": [
+   "tools for drilling holes",
+   "electric devices for cutting wood",
+   "handheld devices with rotating bits",
+   "equipment for assembling furniture"
+  ],
+  "yes": [
+   "drill",
+   "sander",
+   "jigsaw",
+   "circular saw",
+   "impact driver",
+   "router",
+   "angle grinder",
+   "nail gun",
+   "planer",
+   "miter saw",
+   "power drill",
+   "cordless screwdriver"
+  ],
+  "no": [
+   "hammer",
+   "wrench",
+   "screwdriver",
+   "tape measure",
+   "paintbrush",
+   "ladder",
+   "light bulb",
+   "extension cord",
+   "plunger",
+   "toaster",
+   "broom",
+   "shovel"
+  ]
+ },
+ {
+  "seed": "gardening tools",
+  "requests": [
+   "tools for digging in the garden",
+   "equipment used to trim plants",
+   "handheld devices for planting seeds",
+   "items found in a gardener's shed"
+  ],
+  "yes": [
+   "trowel",
+   "pruning shears",
+   "garden fork",
+   "rake",
+   "hoe",
+   "garden gloves",
+   "watering can",
+   "shovel",
+   "cultivator",
+   "seed tray",
+   "lawn mower",
+   "wheelbarrow"
+  ],
+  "no": [
+   "toaster",
+   "screwdriver",
+   "coffee mug",
+   "bicycle",
+   "toothbrush",
+   "flashlight",
+   "sponge",
+   "drill",
+   "notebook",
+   "broom",
+   "kettle",
+   "ladder"
+  ]
+ },
+ {
+  "seed": "fasteners",
+  "requests": [
+   "things that hold parts together",
+   "items used to fasten wood or metal"
+  ],
+  "yes": [
+   "screw",
+   "bolt",
+   "nail",
+   "rivet",
+   "washer",
+   "nut",
+   "zip tie",
+   "hook and eye",
+   "toggle bolt",
+   "staple",
+   "clasp",
+   "peg"
+  ],
+  "no": [
+   "screwdriver",
+   "hammer",
+   "paintbrush",
+   "lightbulb",
+   "cable",
+   "wire",
+   "spoon",
+   "fork",
+   "bottle cap",
+   "button",
+   "tape",
+   "glue"
+  ]
+ },
+ {
+  "seed": "painting supplies",
+  "requests": [
+   "things for drawing on canvas",
+   "materials used in art classes",
+   "tools for applying paint",
+   "supplies for creating artwork"
+  ],
+  "yes": [
+   "paintbrush",
+   "canvas",
+   "acrylic paint",
+   "watercolor paper",
+   "palette",
+   "turpentine",
+   "varnish",
+   "paint roller",
+   "easel",
+   "medium",
+   "palette knife",
+   "gesso"
+  ],
+  "no": [
+   "toothbrush",
+   "sponge",
+   "light bulb",
+   "plunger",
+   "spatula",
+   "broom",
+   "shoelace",
+   "zipper",
+   "screwdriver",
+   "candle",
+   "towel",
+   "batteries"
+  ]
+ },
+ {
+  "seed": "electrical parts",
+  "requests": [
+   "things that plug into outlets",
+   "components for wiring a light fixture",
+   "parts used in electrical circuits",
+   "devices that need power to function"
+  ],
+  "yes": [
+   "light bulb",
+   "extension cord",
+   "wall outlet",
+   "circuit breaker",
+   "electrical tape",
+   "fuse",
+   "switch",
+   "power strip",
+   "socket adapter",
+   "wire connector",
+   "transformer",
+   "dimmer switch"
+  ],
+  "no": [
+   "plastic spoon",
+   "wooden ruler",
+   "cotton ball",
+   "rubber band",
+   "paper clip",
+   "aluminum foil",
+   "ceramic mug",
+   "glass jar",
+   "plastic bag",
+   "metal nail",
+   "rubber glove",
+   "cardboard box"
+  ]
+ },
+ {
+  "seed": "plumbing parts",
+  "requests": [
+   "parts for fixing a leaky faucet",
+   "components used in bathroom plumbing",
+   "tools for connecting pipes in a kitchen"
+  ],
+  "yes": [
+   "showerhead",
+   "pipe wrench",
+   "p-trap",
+   "faucet handle",
+   "compression nut",
+   "plumber's tape",
+   "drain strainer",
+   "elbow joint",
+   "water valve",
+   "flexible hose",
+   "thread sealant",
+   "sink stopper"
+  ],
+  "no": [
+   "light bulb",
+   "screwdriver",
+   "toothbrush",
+   "plastic bag",
+   "broom",
+   "coffee mug",
+   "cable tie",
+   "rubber band",
+   "wooden spoon",
+   "zipper",
+   "bicycle chain",
+   "paper clip"
+  ]
+ },
+ {
+  "seed": "measuring instruments",
+  "requests": [
+   "tools for checking size",
+   "devices to measure length",
+   "instruments for accurate readings",
+   "equipment used in precise measurements"
+  ],
+  "yes": [
+   "ruler",
+   "tape measure",
+   "scale",
+   "thermometer",
+   "stopwatch",
+   "protractor",
+   "micrometer",
+   "caliper",
+   "level",
+   "barometer",
+   "hygrometer",
+   "odometer"
+  ],
+  "no": [
+   "spoon",
+   "light bulb",
+   "plunger",
+   "screwdriver",
+   "bottle",
+   "mirror",
+   "candle",
+   "notebook",
+   "fan",
+   "toaster",
+   "garden hose",
+   "plastic bag"
+  ]
+ },
+ {
+  "seed": "cleaning products",
+  "requests": [
+   "cleaning supplies for the kitchen",
+   "products to wipe down surfaces",
+   "items for removing dirt from floors",
+   "things to freshen up the bathroom"
+  ],
+  "yes": [
+   "baking soda",
+   "dish soap",
+   "mop",
+   "sponge",
+   "glass cleaner",
+   "broom",
+   "dusting cloth",
+   "toilet brush",
+   "floor wax",
+   "vinegar",
+   "rubber gloves",
+   "trash bags"
+  ],
+  "no": [
+   "toothbrush",
+   "laundry detergent",
+   "canned beans",
+   "plastic wrap",
+   "light bulb",
+   "spatula",
+   "toilet paper",
+   "shampoo",
+   "paper towel",
+   "coffee mug",
+   "screwdriver",
+   "batteries"
+  ]
+ },
+ {
+  "seed": "laundry supplies",
+  "requests": [
+   "things to wash clothes with",
+   "items for sorting laundry",
+   "supplies for cleaning clothes",
+   "tools for organizing wash day"
+  ],
+  "yes": [
+   "laundry detergent",
+   "fabric softener",
+   "drying rack",
+   "laundry basket",
+   "clothespins",
+   "stain remover",
+   "washing machine",
+   "dryer sheets",
+   "laundry pods",
+   "iron",
+   "hamper",
+   "mesh laundry bag"
+  ],
+  "no": [
+   "toothbrush",
+   "shampoo",
+   "broom",
+   "toilet paper",
+   "sponge",
+   "dish soap",
+   "light bulb",
+   "plunger",
+   "candle",
+   "spatula",
+   "ziplock bag",
+   "toaster"
+  ]
+ },
+ {
+  "seed": "bathroom items",
+  "requests": [
+   "a tool for drying off after a shower"
+  ],
+  "yes": [
+   "toothbrush",
+   "shower curtain",
+   "bath towel",
+   "soap dish",
+   "toilet brush",
+   "shampoo bottle",
+   "razor",
+   "plunger",
+   "towel rack",
+   "bath mat",
+   "toilet paper",
+   "hair dryer"
+  ],
+  "no": [
+   "coffee mug",
+   "kitchen sponge",
+   "laundry basket",
+   "light bulb",
+   "toaster",
+   "broom",
+   "garden hose",
+   "notebook",
+   "car key",
+   "phone charger",
+   "pillow",
+   "book"
+  ]
+ },
+ {
+  "seed": "things for brushing teeth",
+  "requests": [
+   "something used to clean teeth",
+   "item for daily oral hygiene",
+   "tool for removing plaque",
+   "product found in a bathroom sink"
+  ],
+  "yes": [
+   "toothbrush",
+   "toothpaste",
+   "floss",
+   "mouthwash",
+   "toothbrush holder",
+   "denture cleaner",
+   "tongue scraper",
+   "electric toothbrush",
+   "toothpick",
+   "fluoride rinse",
+   "dental mirror",
+   "brushing cup"
+  ],
+  "no": [
+   "shampoo",
+   "razor",
+   "toilet paper",
+   "sponge",
+   "bath towel",
+   "deodorant",
+   "hairbrush",
+   "soap",
+   "cotton swab",
+   "kitchen knife",
+   "light bulb",
+   "notebook"
+  ]
+ },
+ {
+  "seed": "hair care",
+  "requests": [
+   "shampoo bottle",
+   "hairbrush",
+   "conditioner",
+   "hair dryer"
+  ],
+  "yes": [
+   "shampoo bottle",
+   "hairbrush",
+   "conditioner",
+   "hair dryer",
+   "hair clip",
+   "hair tie",
+   "leave-in conditioner",
+   "heat protectant spray",
+   "hair serum",
+   "styling comb",
+   "hair oil",
+   "hair mask"
+  ],
+  "no": [
+   "toothbrush",
+   "toothpaste",
+   "soap bar",
+   "bath towel",
+   "deodorant",
+   "razor",
+   "face moisturizer",
+   "lotion",
+   "sponge",
+   "bath bomb",
+   "cotton swab",
+   "tissue paper"
+  ]
+ },
+ {
+  "seed": "make-up",
+  "requests": [
+   "things to apply to the face",
+   "products for enhancing appearance",
+   "items used in beauty routines",
+   "cosmetics for skin and lips"
+  ],
+  "yes": [
+   "lipstick",
+   "mascara",
+   "foundation",
+   "blush",
+   "eyeshadow",
+   "setting spray",
+   "concealer",
+   "highlighter",
+   "makeup brush",
+   "makeup remover",
+   "face primer",
+   "false eyelashes"
+  ],
+  "no": [
+   "toothpaste",
+   "shampoo",
+   "soap",
+   "deodorant",
+   "sponge",
+   "towel",
+   "hairbrush",
+   "nail polish",
+   "perfume",
+   "face cream",
+   "sunscreen",
+   "lotion"
+  ]
+ },
+ {
+  "seed": "skin care",
+  "requests": [
+   "face moisturizer",
+   "acne treatment",
+   "daily skincare routine",
+   "dermatologist-recommended products"
+  ],
+  "yes": [
+   "face wash",
+   "sunscreen",
+   "moisturizer",
+   "cleanser",
+   "toner",
+   "face mask",
+   "exfoliator",
+   "serum",
+   "lip balm",
+   "face oil",
+   "astringent",
+   "night cream"
+  ],
+  "no": [
+   "toothpaste",
+   "shampoo",
+   "deodorant",
+   "hand sanitizer",
+   "laundry detergent",
+   "dish soap",
+   "bath bomb",
+   "body lotion",
+   "hair dye",
+   "nail polish",
+   "candle wax",
+   "window cleaner"
+  ]
+ },
+ {
+  "seed": "first-aid supplies",
+  "requests": [
+   "things to keep in a medicine cabinet",
+   "supplies for handling cuts and scrapes",
+   "emergency items for small accidents"
+  ],
+  "yes": [
+   "bandage",
+   "antiseptic wipe",
+   "gauze pad",
+   "adhesive tape",
+   "tweezers",
+   "cold pack",
+   "pain reliever",
+   "scissors",
+   "first-aid kit",
+   "digital thermometer",
+   "latex gloves",
+   "cotton balls"
+  ],
+  "no": [
+   "toothbrush",
+   "light bulb",
+   "spatula",
+   "laundry detergent",
+   "plunger",
+   "batteries",
+   "toothpaste",
+   "sponge",
+   "flashlight",
+   "hairbrush",
+   "candle",
+   "screwdriver"
+  ]
+ },
+ {
+  "seed": "medicines",
+  "requests": [
+   "meds for a headache",
+   "pills from the pharmacy",
+   "items to treat illness",
+   "medicine cabinet essentials"
+  ],
+  "yes": [
+   "aspirin",
+   "ibuprofen",
+   "antibiotic",
+   "cough syrup",
+   "vitamin c",
+   "allergy pill",
+   "pain reliever",
+   "cold tablet",
+   "insulin",
+   "antacid",
+   "birth control",
+   "first aid cream"
+  ],
+  "no": [
+   "toothpaste",
+   "shampoo",
+   "laundry detergent",
+   "baking soda",
+   "light bulb",
+   "plastic bag",
+   "toothbrush",
+   "candle",
+   "sugar",
+   "paper towel",
+   "rubber band",
+   "batteries"
+  ]
+ },
+ {
+  "seed": "baby care items",
+  "requests": [
+   "things for newborns",
+   "items to help with infant hygiene",
+   "products used during baby feeding",
+   "daily essentials for a baby's routine"
+  ],
+  "yes": [
+   "diaper",
+   "baby bottle",
+   "pacifier",
+   "baby wash",
+   "baby lotion",
+   "crib sheet",
+   "bottle brush",
+   "baby blanket",
+   "baby shampoo",
+   "wet wipes",
+   "bath thermometer",
+   "feeding pillow"
+  ],
+  "no": [
+   "toothbrush",
+   "laundry detergent",
+   "hair dryer",
+   "coffee mug",
+   "toilet paper",
+   "phone charger",
+   "sponge",
+   "light bulb",
+   "plastic bag",
+   "kitchen knife",
+   "shower curtain",
+   "toothpaste"
+  ]
+ },
+ {
+  "seed": "pet supplies",
+  "requests": [
+   "dog treats for training",
+   "cat scratching post",
+   "pet leash for walks",
+   "small animal cage accessories"
+  ],
+  "yes": [
+   "dog collar",
+   "cat toy",
+   "pet carrier",
+   "treat pouch",
+   "training clicker",
+   "dog harness",
+   "cat bed",
+   "pet water bowl",
+   "leash",
+   "dog toy",
+   "pet brush",
+   "training mat"
+  ],
+  "no": [
+   "plastic water bottle",
+   "kitchen sponge",
+   "light bulb",
+   "toothbrush",
+   "shower curtain",
+   "coffee mug",
+   "bicycle helmet",
+   "phone charger",
+   "notebook",
+   "garden hose",
+   "laptop stand",
+   "baking sheet"
+  ]
+ },
+ {
+  "seed": "things for a cat",
+  "requests": [
+   "something a cat might play with",
+   "an item that fits in a cat's toy box"
+  ],
+  "yes": [
+   "catnip toy",
+   "feather wand",
+   "crinkle ball",
+   "cat bed",
+   "laser pointer",
+   "mouse toy",
+   "tunnel",
+   "scratching post",
+   "ball of yarn",
+   "cat tower",
+   "treat dispenser",
+   "fishing rod toy"
+  ],
+  "no": [
+   "toothbrush",
+   "screwdriver",
+   "shoelace",
+   "light bulb",
+   "plastic bag",
+   "bottle cap",
+   "remote control",
+   "hairbrush",
+   "spoon",
+   "candle",
+   "rubber band",
+   "paperclip"
+  ]
+ },
+ {
+  "seed": "things for a dog",
+  "requests": [
+   "something to chew on",
+   "a toy for the backyard",
+   "a treat container",
+   "a leash for walks"
+  ],
+  "yes": [
+   "kong toy",
+   "dog bowl",
+   "chew bone",
+   "leash",
+   "collar",
+   "treat pouch",
+   "dog bed",
+   "fetch ball",
+   "brush",
+   "water bottle",
+   "training clicker",
+   "dog carrier"
+  ],
+  "no": [
+   "toothbrush",
+   "laptop",
+   "pillow",
+   "shoelace",
+   "remote control",
+   "soda can",
+   "hairbrush",
+   "notebook",
+   "umbrella",
+   "sock",
+   "spatula",
+   "mirror"
+  ]
+ },
+ {
+  "seed": "aquarium equipment",
+  "requests": [
+   "fish tank accessories",
+   "aquarium maintenance tools",
+   "water quality monitors",
+   "tank decoration supplies"
+  ],
+  "yes": [
+   "filter cartridge",
+   "air pump",
+   "thermometer",
+   "net",
+   "gravel",
+   "light fixture",
+   "water conditioner",
+   "test kit",
+   "heater",
+   "decorative rock",
+   "plastic plant",
+   "cleaning brush"
+  ],
+  "no": [
+   "toothbrush",
+   "coffee mug",
+   "ladder",
+   "shower curtain",
+   "broom",
+   "screwdriver",
+   "plastic bag",
+   "candle",
+   "spatula",
+   "garden hose",
+   "bicycle helmet",
+   "notebook"
+  ]
+ },
+ {
+  "seed": "office supplies",
+  "requests": [
+   "need something to organize papers",
+   "looking for a desk accessory",
+   "want to store pens and pencils",
+   "searching for office organization tools"
+  ],
+  "yes": [
+   "paper clip",
+   "stapler",
+   "notebook",
+   "highlighter",
+   "tape dispenser",
+   "scissors",
+   "sticky note",
+   "letter opener",
+   "ruler",
+   "pencil sharpener",
+   "desk calendar",
+   "filing cabinet"
+  ],
+  "no": [
+   "toaster",
+   "spatula",
+   "toothbrush",
+   "laptop",
+   "coffee mug",
+   "shoelace",
+   "bath towel",
+   "flashlight",
+   "garden hose",
+   "screwdriver",
+   "bicycle helmet",
+   "sunglasses"
+  ]
+ },
+ {
+  "seed": "things to write with",
+  "requests": [
+   "something you use to write on paper",
+   "a tool for marking or drawing"
+  ],
+  "yes": [
+   "pencil",
+   "pen",
+   "marker",
+   "crayon",
+   "chalk",
+   "highlighter",
+   "fountain pen",
+   "pencil sharpener",
+   "stylus",
+   "ballpoint pen",
+   "felt tip",
+   "charcoal stick"
+  ],
+  "no": [
+   "spoon",
+   "toothbrush",
+   "light bulb",
+   "scissors",
+   "tape",
+   "rubber band",
+   "key",
+   "coin",
+   "book",
+   "notebook",
+   "eraser",
+   "ruler"
+  ]
+ },
+ {
+  "seed": "school supplies",
+  "requests": [
+   "things to bring to class",
+   "items for writing notes",
+   "school-related tools",
+   "supplies for learning at school"
+  ],
+  "yes": [
+   "pencil",
+   "notebook",
+   "eraser",
+   "ruler",
+   "backpack",
+   "highlighter",
+   "scissors",
+   "glue stick",
+   "calculator",
+   "loose leaf paper",
+   "pencil sharpener",
+   "stapler"
+  ],
+  "no": [
+   "toothbrush",
+   "spoon",
+   "pillow",
+   "lamp",
+   "shampoo",
+   "sneakers",
+   "bottle of water",
+   "toaster",
+   "towel",
+   "laptop",
+   "coffee mug",
+   "guitar"
+  ]
+ },
+ {
+  "seed": "art materials",
+  "requests": [
+   "things used for drawing",
+   "supplies for painting",
+   "materials for crafting",
+   "tools for making art"
+  ],
+  "yes": [
+   "paintbrush",
+   "watercolor",
+   "sketchpad",
+   "crayon",
+   "colored pencil",
+   "acrylic paint",
+   "canvas",
+   "ink",
+   "palette",
+   "glue stick",
+   "scissors",
+   "marker"
+  ],
+  "no": [
+   "toothbrush",
+   "light bulb",
+   "spoon",
+   "notebook",
+   "broom",
+   "sponge",
+   "plastic bag",
+   "towel",
+   "laptop",
+   "shoelace",
+   "rubber band",
+   "flashlight"
+  ]
+ },
+ {
+  "seed": "sewing supplies",
+  "requests": [
+   "things for mending clothes",
+   "tools to stitch fabric",
+   "materials for hand sewing",
+   "items used in a sewing kit"
+  ],
+  "yes": [
+   "needle",
+   "thread",
+   "scissors",
+   "thimble",
+   "sewing machine",
+   "pins",
+   "fabric",
+   "button",
+   "tape measure",
+   "sewing needle case",
+   "embroidery floss",
+   "pattern paper"
+  ],
+  "no": [
+   "toothbrush",
+   "light bulb",
+   "spoon",
+   "batteries",
+   "toilet paper",
+   "laptop",
+   "screwdriver",
+   "candle",
+   "plastic bag",
+   "coffee mug",
+   "garden hose",
+   "bicycle"
+  ]
+ },
+ {
+  "seed": "knitting supplies",
+  "requests": [
+   "need yarn for my project",
+   "where can i get knitting needles",
+   "looking for a knitting bag",
+   "find a stitch marker"
+  ],
+  "yes": [
+   "yarn",
+   "knitting needles",
+   "stitch marker",
+   "knitting bag",
+   "scissors",
+   "tape measure",
+   "row counter",
+   "darning needle",
+   "cable needle",
+   "stitch holder",
+   "pattern book",
+   "ball winder"
+  ],
+  "no": [
+   "toothbrush",
+   "light bulb",
+   "spatula",
+   "notebook",
+   "coffee mug",
+   "toaster",
+   "screwdriver",
+   "bath towel",
+   "laptop",
+   "garden hose",
+   "plastic fork",
+   "bicycle helmet"
+  ]
+ },
+ {
+  "seed": "craft materials",
+  "requests": [
+   "things used for making handmade gifts",
+   "materials found in a craft supply store"
+  ],
+  "yes": [
+   "scissors",
+   "glue stick",
+   "paper",
+   "paint",
+   "fabric",
+   "ribbon",
+   "beads",
+   "clay",
+   "brush",
+   "cardstock",
+   "thread",
+   "sticker"
+  ],
+  "no": [
+   "spoon",
+   "light bulb",
+   "toothbrush",
+   "pillow",
+   "shampoo",
+   "broom",
+   "candle",
+   "laptop",
+   "soda can",
+   "towel",
+   "shoe",
+   "notebook"
+  ]
+ },
+ {
+  "seed": "books and printed matter",
+  "requests": [
+   "something to read at home",
+   "printed pages from a store",
+   "material you can flip through",
+   "written content on paper"
+  ],
+  "yes": [
+   "novel",
+   "magazine",
+   "newspaper",
+   "recipe book",
+   "textbook",
+   "postcard",
+   "calendar",
+   "comic",
+   "notebook",
+   "brochure",
+   "map",
+   "catalog"
+  ],
+  "no": [
+   "toothbrush",
+   "lightbulb",
+   "screwdriver",
+   "pill bottle",
+   "plastic bag",
+   "candle",
+   "towel",
+   "shoelace",
+   "bottle cap",
+   "rubber band",
+   "paper clip",
+   "plastic fork"
+  ]
+ },
+ {
+  "seed": "musical instruments",
+  "requests": [
+   "something you play to make music",
+   "a tool for creating melodies",
+   "an object used in a band"
+  ],
+  "yes": [
+   "guitar",
+   "piano",
+   "drum",
+   "violin",
+   "trumpet",
+   "flute",
+   "keyboard",
+   "cymbal",
+   "saxophone",
+   "harmonica",
+   "bass",
+   "tambourine"
+  ],
+  "no": [
+   "lamp",
+   "spoon",
+   "shoe",
+   "mirror",
+   "toaster",
+   "chair",
+   "book",
+   "phone",
+   "clock",
+   "plate",
+   "broom",
+   "wallet"
+  ]
+ },
+ {
+  "seed": "string instruments",
+  "requests": [
+   "something you play with strings",
+   "a device you pluck or bow to make music"
+  ],
+  "yes": [
+   "guitar",
+   "violin",
+   "cello",
+   "double bass",
+   "ukulele",
+   "mandolin",
+   "harp",
+   "bass guitar",
+   "viola",
+   "concertina",
+   "lute",
+   "banjo"
+  ],
+  "no": [
+   "lamp",
+   "spoon",
+   "toaster",
+   "shoelace",
+   "broom",
+   "pillow",
+   "candle",
+   "screwdriver",
+   "book",
+   "plate",
+   "shoe",
+   "mirror"
+  ]
+ },
+ {
+  "seed": "wind instruments",
+  "requests": [
+   "something you blow into to make music",
+   "a musical device that uses air flow",
+   "a tube-based sound maker used in bands"
+  ],
+  "yes": [
+   "flute",
+   "clarinet",
+   "trumpet",
+   "saxophone",
+   "oboe",
+   "bassoon",
+   "harmonica",
+   "pan flute",
+   "recorder",
+   "trombone",
+   "bagpipe",
+   "slide whistle"
+  ],
+  "no": [
+   "whistle",
+   "vacuum cleaner",
+   "straw",
+   "air compressor",
+   "bicycle pump",
+   "fan",
+   "blender",
+   "hair dryer",
+   "spray bottle",
+   "soda can",
+   "candle",
+   "light bulb"
+  ]
+ },
+ {
+  "seed": "percussion instruments",
+  "requests": [
+   "things that make sound when hit",
+   "items used to play music by striking",
+   "objects you tap to create rhythm",
+   "handheld tools for making beats"
+  ],
+  "yes": [
+   "drum",
+   "triangle",
+   "cymbal",
+   "tambourine",
+   "bongo",
+   "wood block",
+   "snare drum",
+   "maracas",
+   "guiro",
+   "castanets",
+   "timbale",
+   "clapper"
+  ],
+  "no": [
+   "spoon",
+   "hammer",
+   "broom",
+   "plate",
+   "bottle",
+   "key",
+   "fan",
+   "lamp",
+   "shoe",
+   "book",
+   "ruler",
+   "cup"
+  ]
+ },
+ {
+  "seed": "board games",
+  "requests": [
+   "things to organize by size",
+   "items that go in the kitchen drawer",
+   "objects sorted by color in a toy bin",
+   "stuff that fits in a recycling bin"
+  ],
+  "yes": [
+   "spoon",
+   "bowl",
+   "sock",
+   "plate",
+   "cup",
+   "fork",
+   "towel",
+   "bottle",
+   "can",
+   "pan",
+   "mug",
+   "jar"
+  ],
+  "no": [
+   "car",
+   "book",
+   "phone",
+   "shoe",
+   "lamp",
+   "chair",
+   "tree",
+   "cloud",
+   "pencil",
+   "guitar",
+   "bicycle",
+   "clock"
+  ]
+ },
+ {
+  "seed": "toys for toddlers",
+  "requests": [
+   "things to help little hands learn",
+   "play items for kids under three"
+  ],
+  "yes": [
+   "plastic blocks",
+   "wooden shape sorter",
+   "colorful stacking rings",
+   "soft foam numbers",
+   "bath time rubber ducks",
+   "plastic animal figures",
+   "felt puzzle pieces",
+   "magnetic letters",
+   "toy kitchen utensils",
+   "peg dolls",
+   "bouncy balls",
+   "shape sorters"
+  ],
+  "no": [
+   "plastic water bottle",
+   "metal spoon",
+   "paper towel roll",
+   "light bulb",
+   "rubber band",
+   "bicycle helmet",
+   "toothbrush",
+   "soda can",
+   "plastic bag",
+   "remote control",
+   "shoelace",
+   "candle"
+  ]
+ },
+ {
+  "seed": "ball sports equipment",
+  "requests": [
+   "things to play soccer with",
+   "equipment for indoor ball games",
+   "gear for team ball activities"
+  ],
+  "yes": [
+   "soccer ball",
+   "basketball",
+   "tennis racket",
+   "baseball glove",
+   "football helmet",
+   "volleyball net",
+   "cricket bat",
+   "badminton shuttlecock",
+   "golf ball",
+   "ping pong paddle",
+   "hockey stick",
+   "rugby ball"
+  ],
+  "no": [
+   "toaster",
+   "laundry basket",
+   "coffee mug",
+   "bicycle helmet",
+   "kitchen knife",
+   "laptop charger",
+   "plastic bag",
+   "screwdriver",
+   "pillow",
+   "bath towel",
+   "light bulb",
+   "toothbrush"
+  ]
+ },
+ {
+  "seed": "winter sports gear",
+  "requests": [
+   "gear for skiing on snow",
+   "tools for snowboarding adventures",
+   "winter outdoor activity accessories"
+  ],
+  "yes": [
+   "ski boots",
+   "snowboard",
+   "winter jacket",
+   "gloves",
+   "hat",
+   "scarf",
+   "ski poles",
+   "snow goggles",
+   "thermal socks",
+   "piste map",
+   "binding wax",
+   "apres-ski sweater"
+  ],
+  "no": [
+   "swimsuit",
+   "flip flops",
+   "umbrella",
+   "sunscreen",
+   "fishing rod",
+   "lawn mower",
+   "coffee mug",
+   "toaster",
+   "bicycle",
+   "raincoat",
+   "camp stove",
+   "sunglasses"
+  ]
+ },
+ {
+  "seed": "swimming gear",
+  "requests": [
+   "swimming goggles",
+   "pool float",
+   "diving mask",
+   "waterproof watch"
+  ],
+  "yes": [
+   "swimming cap",
+   "pool noodle",
+   "snorkel",
+   "swim fins",
+   "diving board",
+   "water shoes",
+   "pool floatie",
+   "swim trunks",
+   "wetsuit",
+   "pool cleaner",
+   "splash guard",
+   "swim buoy"
+  ],
+  "no": [
+   "bicycle helmet",
+   "coffee mug",
+   "toothbrush",
+   "laptop charger",
+   "garden hose",
+   "kitchen knife",
+   "running shoes",
+   "flashlight",
+   "sunglasses",
+   "umbrella",
+   "bath towel",
+   "hair dryer"
+  ]
+ },
+ {
+  "seed": "hiking gear",
+  "requests": [
+   "gear for trail walking",
+   "outdoor equipment for backpacking",
+   "items to carry on a mountain hike",
+   "tools for wilderness navigation"
+  ],
+  "yes": [
+   "water bottle",
+   "hiking boots",
+   "backpack",
+   "compass",
+   "headlamp",
+   "first aid kit",
+   "tarp",
+   "trail map",
+   "walking poles",
+   "rain jacket",
+   "sun hat",
+   "multi-tool"
+  ],
+  "no": [
+   "toaster",
+   "lawn chair",
+   "coffee mug",
+   "bicycle helmet",
+   "garden hose",
+   "kitchen knife",
+   "phone charger",
+   "car key",
+   "bed sheet",
+   "bath towel",
+   "guitar pick",
+   "sneakers"
+  ]
+ },
+ {
+  "seed": "fishing gear",
+  "requests": [
+   "things used to catch fish",
+   "equipment for fishing trips",
+   "tools for angling",
+   "gear found in a fishing tackle box"
+  ],
+  "yes": [
+   "fishing rod",
+   "reel",
+   "hook",
+   "line",
+   "sinkers",
+   "lures",
+   "bobber",
+   "net",
+   "tackle box",
+   "pliers",
+   "knife",
+   "bait"
+  ],
+  "no": [
+   "spatula",
+   "toaster",
+   "shoelace",
+   "garden hose",
+   "light bulb",
+   "screwdriver",
+   "plastic bag",
+   "toothbrush",
+   "notebook",
+   "umbrella",
+   "bicycle",
+   "coffee mug"
+  ]
+ },
+ {
+  "seed": "cycling gear",
+  "requests": [
+   "gear for bike rides",
+   "things to wear while cycling",
+   "equipment for mountain biking",
+   "accessories for road cycling"
+  ],
+  "yes": [
+   "helmet",
+   "bike gloves",
+   "cycling shoes",
+   "water bottle",
+   "bike lock",
+   "sunglasses",
+   "bike lights",
+   "handlebar tape",
+   "cycling jersey",
+   "puncture repair kit",
+   "bike pump",
+   "cycle computer"
+  ],
+  "no": [
+   "kitchen knife",
+   "toothbrush",
+   "laundry detergent",
+   "coffee mug",
+   "garden hose",
+   "flashlight",
+   "phone charger",
+   "notebook",
+   "umbrella",
+   "sandal",
+   "backpack",
+   "car key"
+  ]
+ },
+ {
+  "seed": "gym equipment",
+  "requests": [
+   "equipment for home workouts",
+   "tools to build muscle at the gym",
+   "devices used in strength training",
+   "fitness gear for lifting and cardio"
+  ],
+  "yes": [
+   "treadmill",
+   "dumbbell",
+   "resistance band",
+   "exercise mat",
+   "pull-up bar",
+   "kettlebell",
+   "jump rope",
+   "weight bench",
+   "barbell",
+   "leg press machine",
+   "cable machine",
+   "ab roller"
+  ],
+  "no": [
+   "toaster",
+   "lawn mower",
+   "coffee mug",
+   "bicycle",
+   "microwave",
+   "garden hose",
+   "screwdriver",
+   "laptop",
+   "bookshelf",
+   "toothbrush",
+   "flashlight",
+   "sneakers"
+  ]
+ },
+ {
+  "seed": "footwear",
+  "requests": [
+   "shoes for walking",
+   "foot coverings at home",
+   "things you wear on your feet",
+   "items to protect your feet"
+  ],
+  "yes": [
+   "sneakers",
+   "sandals",
+   "boots",
+   "slippers",
+   "flip flops",
+   "loafers",
+   "hiking boots",
+   "socks",
+   "clogs",
+   "moccasins",
+   "pumps",
+   "wellingtons"
+  ],
+  "no": [
+   "gloves",
+   "hat",
+   "jacket",
+   "umbrella",
+   "shower cap",
+   "towel",
+   "shoelaces",
+   "shoe rack",
+   "shoe polish",
+   "slippers (for pets)",
+   "foot massager",
+   "foot cream"
+  ]
+ },
+ {
+  "seed": "headwear",
+  "requests": [
+   "something to wear on the head",
+   "a hat for the outdoors",
+   "a cap for sun protection",
+   "head covering for fashion"
+  ],
+  "yes": [
+   "baseball cap",
+   "beanie",
+   "sun hat",
+   "cowboy hat",
+   "beret",
+   "balaclava",
+   "hoodie",
+   "turban",
+   "wimple",
+   "fedorahat",
+   "ski mask"
+  ],
+  "no": [
+   "umbrella",
+   "gloves",
+   "scarf",
+   "sunglasses",
+   "glasses",
+   "hat rack",
+   "pillow",
+   "mug",
+   "lamp",
+   "shoelace",
+   "broom",
+   "toaster"
+  ]
+ },
+ {
+  "seed": "winter clothing",
+  "requests": [
+   "warm clothes for cold weather",
+   "outerwear for snow",
+   "items to wear in winter",
+   "cold-weather gear for outdoors"
+  ],
+  "yes": [
+   "snow boots",
+   "wool hat",
+   "down jacket",
+   "thermal underwear",
+   "fleece sweater",
+   "mittens",
+   "scarf",
+   "winter coat",
+   "heated gloves",
+   "insulated pants",
+   "parka",
+   "thermal socks"
+  ],
+  "no": [
+   "swimsuit",
+   "flip flops",
+   "light jacket",
+   "sun hat",
+   "t-shirt",
+   "umbrella",
+   "sunglasses",
+   "summer dress",
+   "leather boots",
+   "windbreaker",
+   "raincoat",
+   "cotton socks"
+  ]
+ },
+ {
+  "seed": "summer clothing",
+  "requests": [
+   "lightweight tops for warm weather",
+   "outfits for beach outings",
+   "summer wear for outdoor events",
+   "breathable clothing for hot days"
+  ],
+  "yes": [
+   "swimsuit",
+   "sunglasses",
+   "flip flops",
+   "sun hat",
+   "linen shirt",
+   "shorts",
+   "tank top",
+   "beach towel",
+   "cover-up",
+   "sandals",
+   "sun dress",
+   "bathing suit"
+  ],
+  "no": [
+   "winter coat",
+   "boots",
+   "scarf",
+   "gloves",
+   "umbrella",
+   "thermal underwear",
+   "leather jacket",
+   "snow pants",
+   "fleece blanket",
+   "heater",
+   "snow shovel",
+   "ice skates"
+  ]
+ },
+ {
+  "seed": "formal wear",
+  "requests": [
+   "formal attire for a wedding",
+   "evening wear for a black-tie event",
+   "dress clothes for a business gala",
+   "suit and tie for a formal occasion"
+  ],
+  "yes": [
+   "tuxedo",
+   "evening gown",
+   "dress shoes",
+   "bow tie",
+   "cufflinks",
+   "suit jacket",
+   "dress pants",
+   "formal hat",
+   "evening clutch",
+   "wedding ring",
+   "dress shirt",
+   "vest"
+  ],
+  "no": [
+   "jeans",
+   "t-shirt",
+   "sneakers",
+   "backpack",
+   "baseball cap",
+   "swimsuit",
+   "work boots",
+   "hoodie",
+   "flip flops",
+   "golf club",
+   "laptop",
+   "coffee mug"
+  ]
+ },
+ {
+  "seed": "underwear",
+  "requests": [
+   "things to wear under clothes",
+   "inner garments for daily use",
+   "personal wear that touches the skin",
+   "clothing items worn next to the body"
+  ],
+  "yes": [
+   "boxers",
+   "briefs",
+   "panties",
+   "thongs",
+   "slips",
+   "camisoles",
+   "undershirts",
+   "socks",
+   "hosiery",
+   "g-strings",
+   "boyshorts",
+   "tank tops"
+  ],
+  "no": [
+   "t-shirts",
+   "jeans",
+   "jackets",
+   "shoes",
+   "hats",
+   "belts",
+   "scarves",
+   "gloves",
+   "bathing suits",
+   "dresses",
+   "swimsuits",
+   "underwear covers"
+  ]
+ },
+ {
+  "seed": "jewellery",
+  "requests": [
+   "things to wear on the body",
+   "small decorative items for fashion",
+   "items sold at a pawn shop"
+  ],
+  "yes": [
+   "ring",
+   "necklace",
+   "bracelet",
+   "earrings",
+   "brooch",
+   "pendant",
+   "cufflinks",
+   "hairpin",
+   "anklet",
+   "nose ring",
+   "finger ring",
+   "locket"
+  ],
+  "no": [
+   "watch",
+   "glasses",
+   "keychain",
+   "wallet",
+   "scissors",
+   "spoon",
+   "lightbulb",
+   "toothbrush",
+   "screwdriver",
+   "notebook",
+   "bottle",
+   "sunglasses"
+  ]
+ },
+ {
+  "seed": "watches and accessories",
+  "requests": [
+   "things to wear on the wrist",
+   "items that tell time",
+   "accessories for personal style",
+   "small gadgets for daily use"
+  ],
+  "yes": [
+   "watch",
+   "bracelet",
+   "necklace",
+   "earrings",
+   "ring",
+   "belt",
+   "sunglasses",
+   "wallet",
+   "keychain",
+   "hair clip",
+   "scarf",
+   "gloves"
+  ],
+  "no": [
+   "lamp",
+   "toothbrush",
+   "spoon",
+   "book",
+   "shoe",
+   "pillow",
+   "phone",
+   "laptop",
+   "mirror",
+   "candle",
+   "bottle",
+   "plate"
+  ]
+ },
+ {
+  "seed": "bags and luggage",
+  "requests": [
+   "carry my stuff on vacation",
+   "pack my clothes for work",
+   "store my books when moving",
+   "take my laptop to the cafe"
+  ],
+  "yes": [
+   "backpack",
+   "suitcase",
+   "duffle bag",
+   "tote bag",
+   "travel wallet",
+   "laptop case",
+   "duffle",
+   "carry-on",
+   "handbag",
+   "shopping bag",
+   "overnight bag",
+   "briefcase"
+  ],
+  "no": [
+   "toaster",
+   "lamp",
+   "shoelace",
+   "pillow",
+   "bicycle",
+   "umbrella",
+   "sneaker",
+   "notebook",
+   "coffee mug",
+   "bottle opener",
+   "toothbrush",
+   "mirror"
+  ]
+ },
+ {
+  "seed": "bedding",
+  "requests": [
+   "things to sleep on",
+   "bedroom fabric essentials",
+   "items for a comfortable night's rest",
+   "linens for the bed"
+  ],
+  "yes": [
+   "bed sheet",
+   "pillow",
+   "duvet",
+   "blanket",
+   "mattress pad",
+   "comforter",
+   "pillowcase",
+   "bedskirt",
+   "throw blanket",
+   "fitted sheet",
+   "quilt",
+   "bed blanket"
+  ],
+  "no": [
+   "towel",
+   "curtain",
+   "lamp",
+   "rug",
+   "cushion",
+   "candle",
+   "book",
+   "mirror",
+   "plate",
+   "bowl",
+   "shoelace",
+   "toothbrush"
+  ]
+ },
+ {
+  "seed": "furniture",
+  "requests": [
+   "something to sit on",
+   "a piece of wood with legs",
+   "used in a living room",
+   "furniture for storing things"
+  ],
+  "yes": [
+   "sofa",
+   "dining table",
+   "wardrobe",
+   "bookshelf",
+   "chair",
+   "coffee table",
+   "dresser",
+   "bed",
+   "ottoman",
+   "desk",
+   "nightstand",
+   "bookcase"
+  ],
+  "no": [
+   "lamp",
+   "rug",
+   "curtain",
+   "fridge",
+   "toaster",
+   "bicycle",
+   "shoes",
+   "mirror",
+   "plant",
+   "clock",
+   "ladder",
+   "basket"
+  ]
+ },
+ {
+  "seed": "lighting",
+  "requests": [
+   "light fixture for the living room",
+   "lamp that plugs into the wall",
+   "ceiling light for the kitchen",
+   "small light for reading at night"
+  ],
+  "yes": [
+   "desk lamp",
+   "ceiling fan with light",
+   "table lamp",
+   "floor lamp",
+   "night light",
+   "spotlight",
+   "chandelier",
+   "string lights",
+   "wall sconce",
+   "pendant light",
+   "floodlight",
+   "lampshade"
+  ],
+  "no": [
+   "coffee mug",
+   "toaster",
+   "bookshelf",
+   "door handle",
+   "bicycle",
+   "toothbrush",
+   "fan",
+   "radiator",
+   "candle",
+   "flashlight",
+   "mirror",
+   "clock"
+  ]
+ },
+ {
+  "seed": "candles and fragrances",
+  "requests": [
+   "scented wax sticks",
+   "room aroma diffuser",
+   "candle holder set",
+   "essential oil blend"
+  ],
+  "yes": [
+   "scented candle",
+   "vanilla candle",
+   "lavender candle",
+   "candle wax",
+   "candle wick",
+   "candle jar",
+   "essential oil",
+   "fragrance oil",
+   "diffuser reeds",
+   "candle mold",
+   "paraffin wax",
+   "beeswax"
+  ],
+  "no": [
+   "plastic spoon",
+   "tea bag",
+   "cotton ball",
+   "bath bomb",
+   "air freshener spray",
+   "perfume bottle",
+   "wooden spoon",
+   "plastic container",
+   "light bulb",
+   "candle warmer",
+   "scented soap",
+   "fabric softener"
+  ]
+ },
+ {
+  "seed": "things for a birthday party",
+  "requests": [
+   "something to decorate the table",
+   "a fun thing to hand out as a gift",
+   "a treat that kids love",
+   "a noise-making item for celebration"
+  ],
+  "yes": [
+   "balloon",
+   "candle",
+   "cupcake",
+   "streamer",
+   "pi\u00f1ata",
+   "party hat",
+   "confetti",
+   "sugar cookie",
+   "birthday banner",
+   "gift wrap",
+   "soda can",
+   "paper plate"
+  ],
+  "no": [
+   "toothbrush",
+   "laundry detergent",
+   "light bulb",
+   "spoon",
+   "shoelace",
+   "notebook",
+   "car key",
+   "broom",
+   "pillow",
+   "towel",
+   "flashlight",
+   "screwdriver"
+  ]
+ },
+ {
+  "seed": "things for a wedding",
+  "requests": [
+   "something to hold the wedding rings",
+   "a container for guest favors",
+   "something to write on during the vows"
+  ],
+  "yes": [
+   "ring bearer pillow",
+   "wedding invitation",
+   "guest book",
+   "table centerpiece",
+   "bouquet",
+   "vow book",
+   "candle holder",
+   "place card",
+   "confetti",
+   "bridal veil",
+   "flower girl basket",
+   "marriage certificate"
+  ],
+  "no": [
+   "toaster",
+   "laundry detergent",
+   "bicycle helmet",
+   "coffee mug",
+   "garden hose",
+   "toothbrush",
+   "laptop charger",
+   "saw blade",
+   "bath towel",
+   "car key",
+   "sunglasses",
+   "spatula"
+  ]
+ },
+ {
+  "seed": "Christmas decorations",
+  "requests": [
+   "things to hang on the christmas tree",
+   "holiday lights for the house",
+   "decorations for the festive season",
+   "items that make a home feel christmas-y"
+  ],
+  "yes": [
+   "ornament",
+   "tinsel",
+   "christmas tree",
+   "candle holder",
+   "stocking",
+   "nativity scene",
+   "garland",
+   "star topper",
+   "wreath",
+   "snowman figurine",
+   "gingerbread house",
+   "christmas light string"
+  ],
+  "no": [
+   "toaster",
+   "bath towel",
+   "lawn mower",
+   "coffee mug",
+   "plastic bag",
+   "screwdriver",
+   "potted plant",
+   "bookshelf",
+   "bicycle",
+   "pillow",
+   "kitchen knife",
+   "dog leash"
+  ]
+ },
+ {
+  "seed": "phone accessories",
+  "requests": [
+   "phone case",
+   "charger cable",
+   "wireless charger",
+   "screen protector"
+  ],
+  "yes": [
+   "phone case",
+   "charger cable",
+   "wireless charger",
+   "screen protector",
+   "charging dock",
+   "headphone jack adapter",
+   "phone stand",
+   "grip holder",
+   "car mount",
+   "battery pack",
+   "cable organizer",
+   "port cover"
+  ],
+  "no": [
+   "toothbrush",
+   "light bulb",
+   "coffee mug",
+   "notebook",
+   "shoelace",
+   "bicycle helmet",
+   "laptop",
+   "shower curtain",
+   "spatula",
+   "door handle",
+   "sunglasses",
+   "earring"
+  ]
+ },
+ {
+  "seed": "computer hardware",
+  "requests": [
+   "components for building a desktop",
+   "parts used in computer assembly",
+   "electronic devices for data processing",
+   "hardware elements in a pc system"
+  ],
+  "yes": [
+   "motherboard",
+   "ram stick",
+   "power supply",
+   "graphics card",
+   "cpu cooler",
+   "hard drive",
+   "ssd",
+   "case fan",
+   "usb cable",
+   "keyboard",
+   "monitor",
+   "mouse"
+  ],
+  "no": [
+   "toaster",
+   "lamp",
+   "spoon",
+   "shampoo",
+   "pillow",
+   "bicycle",
+   "notebook",
+   "soda can",
+   "shoe",
+   "towel",
+   "laptop charger",
+   "coffee mug"
+  ]
+ },
+ {
+  "seed": "audio equipment",
+  "requests": [
+   "something that plays music at home",
+   "a device to connect headphones",
+   "equipment for improving sound quality",
+   "a gadget for listening to radio"
+  ],
+  "yes": [
+   "bluetooth speaker",
+   "headphone amplifier",
+   "soundbar",
+   "turntable",
+   "audio interface",
+   "subwoofer",
+   "receiver",
+   "microphone",
+   "portable recorder",
+   "home theater system",
+   "digital audio player",
+   "speaker stand"
+  ],
+  "no": [
+   "coffee mug",
+   "light bulb",
+   "laptop charger",
+   "toaster",
+   "door handle",
+   "bicycle helmet",
+   "plastic bag",
+   "garden hose",
+   "toothbrush",
+   "remote control for tv",
+   "wall clock",
+   "kitchen knife"
+  ]
+ },
+ {
+  "seed": "photography equipment",
+  "requests": [
+   "camera lens",
+   "tripod stand",
+   "photo backdrop",
+   "light diffuser"
+  ],
+  "yes": [
+   "dslr camera",
+   "camera bag",
+   "tripod",
+   "memory card",
+   "lens filter",
+   "remote shutter",
+   "flash unit",
+   "camera strap",
+   "tripod head",
+   "grip adapter",
+   "viewfinder",
+   "battery grip"
+  ],
+  "no": [
+   "coffee mug",
+   "toothbrush",
+   "light bulb",
+   "plunger",
+   "screwdriver",
+   "notebook",
+   "bicycle helmet",
+   "garden hose",
+   "hair dryer",
+   "spatula",
+   "door knob",
+   "toaster"
+  ]
+ },
+ {
+  "seed": "things that need batteries",
+  "requests": [
+   "devices needing portable energy sources",
+   "items with a battery compartment inside"
+  ],
+  "yes": [
+   "remote control",
+   "flashlight",
+   "wireless mouse",
+   "digital clock",
+   "key fob",
+   "baby monitor",
+   "toy car",
+   "smartwatch",
+   "calculator",
+   "headphones",
+   "game controller",
+   "thermometer"
+  ],
+  "no": [
+   "lamp",
+   "toaster",
+   "refrigerator",
+   "blender",
+   "wall clock",
+   "light bulb",
+   "charger",
+   "power strip",
+   "phone",
+   "tablet",
+   "doorbell",
+   "coffee maker"
+  ]
+ },
+ {
+  "seed": "things that plug into the wall",
+  "requests": [
+   "devices that charge using a wall plug",
+   "electronics that require a power cord"
+  ],
+  "yes": [
+   "laptop charger",
+   "phone charger",
+   "lamp",
+   "toaster",
+   "coffee maker",
+   "hair dryer",
+   "electric kettle",
+   "fan",
+   "router",
+   "microwave",
+   "desk lamp",
+   "electric toothbrush"
+  ],
+  "no": [
+   "battery",
+   "solar panel",
+   "bicycle",
+   "water bottle",
+   "paperclip",
+   "wooden spoon",
+   "plastic bag",
+   "book",
+   "wall clock (battery-powered)",
+   "candle",
+   "umbrella",
+   "remote control (uses batteries)"
+  ]
+ },
+ {
+  "seed": "things that are sharp",
+  "requests": [
+   "things that can cut skin",
+   "items with a pointed edge",
+   "objects used for slicing food",
+   "sharp tools found in the kitchen"
+  ],
+  "yes": [
+   "knife",
+   "scissors",
+   "razor blade",
+   "needle",
+   "box cutter",
+   "serrated knife",
+   "paper cutter",
+   "ice pick",
+   "filing tool",
+   "cutter blade",
+   "saw blade",
+   "sharpening stone"
+  ],
+  "no": [
+   "spoon",
+   "fork",
+   "bottle",
+   "plastic cup",
+   "wooden spoon",
+   "rubber band",
+   "light bulb",
+   "toothbrush",
+   "plunger",
+   "sponge",
+   "candle",
+   "tape measure"
+  ]
+ },
+ {
+  "seed": "things that are fragile",
+  "requests": [
+   "things that break easily",
+   "items needing careful handling",
+   "objects that shatter on impact",
+   "delicate possessions"
+  ],
+  "yes": [
+   "glass vase",
+   "porcelain figurine",
+   "crystal chandelier",
+   "china plate",
+   "lightbulb",
+   "antique clock",
+   "glass bottle",
+   "wedding ring",
+   "digital watch",
+   "candle holder",
+   "picture frame",
+   "tea cup"
+  ],
+  "no": [
+   "plastic cup",
+   "wooden spoon",
+   "rubber ball",
+   "metal fork",
+   "cotton towel",
+   "paper notebook",
+   "stone statue",
+   "leather wallet",
+   "plastic bag",
+   "ceramic tile",
+   "steel knife",
+   "rubber band"
+  ]
+ },
+ {
+  "seed": "things that are round",
+  "requests": [
+   "things you can roll on the floor",
+   "objects with no corners",
+   "items that look like a clock face",
+   "round things you might spin"
+  ],
+  "yes": [
+   "ball",
+   "plate",
+   "bowl",
+   "wheel",
+   "coin",
+   "clock",
+   "ring",
+   "frisbee",
+   "hula hoop",
+   "doughnut",
+   "basketball"
+  ],
+  "no": [
+   "book",
+   "chair",
+   "lamp",
+   "spoon",
+   "shoe",
+   "window",
+   "table",
+   "key",
+   "phone",
+   "mirror",
+   "candle",
+   "pillow"
+  ]
+ },
+ {
+  "seed": "things that are soft",
+  "requests": [
+   "something you can cuddle",
+   "a fabric that feels gentle",
+   "a pillow for resting your head",
+   "a material that gives when pressed"
+  ],
+  "yes": [
+   "cotton ball",
+   "down feather",
+   "plush toy",
+   "foam cushion",
+   "velvet scarf",
+   "fleece blanket",
+   "silk pillowcase",
+   "moss",
+   "cotton t-shirt",
+   "kitten fur",
+   "cushion pillow",
+   "soft toy"
+  ],
+  "no": [
+   "metal spoon",
+   "glass jar",
+   "wooden block",
+   "plastic cup",
+   "leather wallet",
+   "stone tile",
+   "rubber band",
+   "cardboard box",
+   "concrete brick",
+   "steel nail",
+   "paper notebook",
+   "ceramic mug"
+  ]
+ },
+ {
+  "seed": "things that smell strong",
+  "requests": [
+   "things that make your eyes water",
+   "items that linger in the air",
+   "smells that follow you home",
+   "strong aromas from the kitchen"
+  ],
+  "yes": [
+   "onion",
+   "garlic",
+   "blue cheese",
+   "cinnamon stick",
+   "vinegar",
+   "coffee grounds",
+   "fish sauce",
+   "old gym sock",
+   "mothballs",
+   "burnt toast",
+   "canned tuna",
+   "fermented kimchi"
+  ],
+  "no": [
+   "butter",
+   "fresh mint",
+   "laundry detergent",
+   "cotton ball",
+   "plastic bag",
+   "glass jar",
+   "toothpaste",
+   "apple",
+   "paper towel",
+   "wooden spoon",
+   "candle (unscented)",
+   "rubber band"
+  ]
+ },
+ {
+  "seed": "flammable things",
+  "requests": [
+   "things that catch fire easily",
+   "items you shouldn't leave near a flame",
+   "materials that burn quickly"
+  ],
+  "yes": [
+   "lighter fluid",
+   "propane tank",
+   "gasoline",
+   "kerosene",
+   "matches",
+   "alcohol wipes",
+   "paint thinner",
+   "aerosol spray",
+   "mothballs",
+   "nail polish remover",
+   "turpentine",
+   "fire starter"
+  ],
+  "no": [
+   "plastic bag",
+   "wooden spoon",
+   "cotton ball",
+   "paper towel",
+   "rubber band",
+   "glass jar",
+   "metal spoon",
+   "ceramic plate",
+   "leather wallet",
+   "wool sweater",
+   "plastic container",
+   "stone block"
+  ]
+ },
+ {
+  "seed": "magnetic things",
+  "requests": [
+   "things that stick to the fridge",
+   "objects that might make a compass spin"
+  ],
+  "yes": [
+   "refrigerator door",
+   "iron nail",
+   "paperclip",
+   "magnetic knife holder",
+   "speaker",
+   "electric motor",
+   "hard drive",
+   "magnetic toy block",
+   "doorbell transformer",
+   "washing machine drum",
+   "bicycle lock",
+   "magnetic screwdriver"
+  ],
+  "no": [
+   "plastic spoon",
+   "wooden ruler",
+   "glass jar",
+   "cotton t-shirt",
+   "aluminum can",
+   "rubber band",
+   "ceramic mug",
+   "plastic comb",
+   "leather wallet",
+   "paper notebook",
+   "stainless steel fork",
+   "nickel coin"
+  ]
+ },
+ {
+  "seed": "transparent things",
+  "requests": [
+   "something you can see through",
+   "clear material used in windows",
+   "see-through kitchenware"
+  ],
+  "yes": [
+   "glass jar",
+   "plastic cup",
+   "window pane",
+   "clear plastic bag",
+   "acrylic sheet",
+   "sunglasses",
+   "water bottle",
+   "light bulb",
+   "raincoat",
+   "clear phone case",
+   "glasses",
+   "transparent tape"
+  ],
+  "no": [
+   "wooden table",
+   "metal spoon",
+   "rubber band",
+   "paper towel",
+   "cotton shirt",
+   "brick",
+   "plastic toy",
+   "leather wallet",
+   "ceramic mug",
+   "foam cushion",
+   "cardboard box",
+   "tinted lens"
+  ]
+ },
+ {
+  "seed": "things you can recycle as paper",
+  "requests": [
+   "what can go in the paper bin?",
+   "items that turn into recycled paper",
+   "things made from paper you can sort",
+   "paper-like materials for recycling"
+  ],
+  "yes": [
+   "newspaper",
+   "cardboard box",
+   "envelope",
+   "paper bag",
+   "office paper",
+   "magazine",
+   "gift wrap",
+   "paper towel",
+   "receipt",
+   "notebook",
+   "paper plate",
+   "paper cup"
+  ],
+  "no": [
+   "plastic bag",
+   "aluminum can",
+   "glass jar",
+   "nylon rope",
+   "rubber band",
+   "cereal box (with plastic lining)",
+   "wax paper",
+   "greasy pizza box",
+   "plastic wrap",
+   "foam cup",
+   "metal spoon",
+   "ceramic plate"
+  ]
+ },
+ {
+  "seed": "things you can compost",
+  "requests": [
+   "what goes in the compost bin at home",
+   "organic waste from the kitchen and yard"
+  ],
+  "yes": [
+   "apple cores",
+   "coffee grounds",
+   "eggshells",
+   "banana peels",
+   "tea bags",
+   "grass clippings",
+   "leaves",
+   "nut shells",
+   "paper towels (uncoated)",
+   "wood chips",
+   "citrus peels",
+   "herb stems"
+  ],
+  "no": [
+   "plastic wrap",
+   "aluminum foil",
+   "nylon bags",
+   "glass bottles",
+   "cigarette butts",
+   "pet waste",
+   "meat scraps",
+   "dairy products",
+   "used cooking oil",
+   "cardboard with wax coating",
+   "synthetic fabrics",
+   "rubber bands"
+  ]
+ },
+ {
+  "seed": "things a carpenter uses",
+  "requests": [
+   "tools for shaping wood",
+   "equipment for measuring straight lines",
+   "devices that help mark precise angles"
+  ],
+  "yes": [
+   "hammer",
+   "saw",
+   "level",
+   "square",
+   "chisel",
+   "plane",
+   "drill",
+   "clamps",
+   "tape measure",
+   "wood glue",
+   "nails",
+   "screwdriver"
+  ],
+  "no": [
+   "spatula",
+   "toaster",
+   "broom",
+   "lightbulb",
+   "paintbrush",
+   "pliers",
+   "wrench",
+   "sponge",
+   "ruler",
+   "calculator",
+   "scissors",
+   "candle"
+  ]
+ },
+ {
+  "seed": "things a hairdresser uses",
+  "requests": [
+   "tools for cutting hair",
+   "products for styling hair",
+   "items used in a salon chair",
+   "equipment for washing hair"
+  ],
+  "yes": [
+   "haircutting scissors",
+   "hair dryer",
+   "hair brush",
+   "hair clippers",
+   "shampoo bowl",
+   "styling comb",
+   "hair cape",
+   "hair spray",
+   "hair wax",
+   "hair dye",
+   "barber cape",
+   "hair straightener"
+  ],
+  "no": [
+   "kitchen knife",
+   "toothbrush",
+   "laundry detergent",
+   "coffee mug",
+   "light bulb",
+   "toaster",
+   "bath towel",
+   "shower curtain",
+   "garden hose",
+   "car key",
+   "notebook",
+   "plumbing wrench"
+  ]
+ },
+ {
+  "seed": "things a cook uses",
+  "requests": [
+   "tools for preparing food"
+  ],
+  "yes": [
+   "knife",
+   "spatula",
+   "pot",
+   "pan",
+   "ladle",
+   "peeler",
+   "whisk",
+   "tongs",
+   "measuring cup",
+   "cutting board",
+   "mixing bowl",
+   "colander"
+  ],
+  "no": [
+   "toothbrush",
+   "shampoo",
+   "pillow",
+   "lamp",
+   "remote control",
+   "notebook",
+   "sponge",
+   "broom",
+   "shoes",
+   "wallet",
+   "guitar",
+   "frisbee"
+  ]
+ },
+ {
+  "seed": "things a teacher uses",
+  "requests": [
+   "something used to write on a board",
+   "a tool for organizing student papers"
+  ],
+  "yes": [
+   "whiteboard marker",
+   "student folder",
+   "laptop",
+   "ruler",
+   "stapler",
+   "pencil sharpener",
+   "grade book",
+   "chalk",
+   "clipboard",
+   "eraser",
+   "agenda",
+   "highlighter"
+  ],
+  "no": [
+   "toaster",
+   "shoelace",
+   "soda can",
+   "toothbrush",
+   "guitar",
+   "pillow",
+   "bicycle",
+   "remote control",
+   "coffee mug",
+   "sunglasses",
+   "wallet",
+   "ladder"
+  ]
+ },
+ {
+  "seed": "things a farmer uses",
+  "requests": [
+   "tools for tending crops",
+   "equipment for animal care",
+   "items used in fieldwork",
+   "supplies for harvesting produce"
+  ],
+  "yes": [
+   "tractor",
+   "plow",
+   "pitchfork",
+   "barn door",
+   "seed drill",
+   "hay bale",
+   "watering can",
+   "fence post",
+   "sickle",
+   "feed trough",
+   "rake",
+   "wheelbarrow"
+  ],
+  "no": [
+   "toaster",
+   "lamp shade",
+   "plastic bag",
+   "sponge",
+   "laptop",
+   "coffee mug",
+   "shoelace",
+   "bicycle",
+   "toothbrush",
+   "pillow",
+   "garden gnome",
+   "kitchen knife"
+  ]
+ },
+ {
+  "seed": "things a firefighter uses",
+  "requests": [
+   "gear for protecting against flames",
+   "tools for breaking through walls",
+   "equipment used in emergency rescues",
+   "apparel worn during fire suppression"
+  ],
+  "yes": [
+   "fire helmet",
+   "turnout coat",
+   "self-contained breathing apparatus",
+   "fire axe",
+   "thermal imaging camera",
+   "fire boots",
+   "hose nozzle",
+   "flashlight",
+   "puncture-resistant gloves",
+   "rescue hook",
+   "fire shelter",
+   "radio communicator"
+  ],
+  "no": [
+   "kitchen knife",
+   "plastic water bottle",
+   "bicycle helmet",
+   "coffee mug",
+   "ladder",
+   "garden hose",
+   "first aid kit",
+   "carabiner",
+   "taser",
+   "solar charger",
+   "safety goggles",
+   "work gloves"
+  ]
+ },
+ {
+  "seed": "things for the beach",
+  "requests": [
+   "something to lie on in the sun",
+   "a way to protect from the sun",
+   "a tool for digging in sand"
+  ],
+  "yes": [
+   "beach towel",
+   "sunscreen",
+   "sand shovel",
+   "swimsuit",
+   "water bottle",
+   "sunglasses",
+   "beach umbrella",
+   "flip flops",
+   "floatie",
+   "towel",
+   "sand bucket",
+   "sun hat"
+  ],
+  "no": [
+   "toothbrush",
+   "laptop",
+   "coffee mug",
+   "pillow",
+   "book",
+   "umbrella",
+   "kettle",
+   "toaster",
+   "garden hose",
+   "bicycle",
+   "notebook",
+   "phone charger"
+  ]
+ },
+ {
+  "seed": "things for a rainy day",
+  "requests": [
+   "something to pass the time indoors",
+   "a small activity for a dull afternoon",
+   "a hands-on distraction for a gray day"
+  ],
+  "yes": [
+   "jigsaw puzzle",
+   "coloring book",
+   "board game",
+   "knitting needles",
+   "rubik's cube",
+   "playing cards",
+   "word search",
+   "origami paper",
+   "magnetic tiles",
+   "sticker book",
+   "dice set",
+   "pencil and paper"
+  ],
+  "no": [
+   "umbrella",
+   "raincoat",
+   "boots",
+   "water bottle",
+   "flashlight",
+   "bicycle",
+   "sunscreen",
+   "swimsuit",
+   "camping tent",
+   "solar charger",
+   "cooler",
+   "hiking boots"
+  ]
+ },
+ {
+  "seed": "car maintenance items",
+  "requests": [
+   "things to keep a car running smoothly"
+  ],
+  "yes": [
+   "oil filter",
+   "wiper blades",
+   "air filter",
+   "spark plugs",
+   "battery",
+   "tire pressure gauge",
+   "car wax",
+   "brake fluid",
+   "coolant",
+   "jack",
+   "socket wrench",
+   "car battery charger"
+  ],
+  "no": [
+   "toothbrush",
+   "laundry detergent",
+   "light bulb",
+   "toaster",
+   "plunger",
+   "shower curtain",
+   "screwdriver",
+   "paint brush",
+   "coffee mug",
+   "bicycle helmet",
+   "lawn mower",
+   "kitchen knife"
+  ]
+ },
+ {
+  "seed": "safety equipment",
+  "requests": [
+   "gear used in construction zones",
+   "equipment worn to prevent injury"
+  ],
+  "yes": [
+   "hard hat",
+   "safety goggles",
+   "work gloves",
+   "high visibility vest",
+   "face shield",
+   "ear plugs",
+   "safety harness",
+   "steel toe boots",
+   "respirator",
+   "fire retardant suit",
+   "safety vest",
+   "arc flash suit"
+  ],
+  "no": [
+   "plastic bag",
+   "kitchen knife",
+   "bicycle helmet",
+   "t-shirt",
+   "rubber gloves",
+   "sunscreen",
+   "ladder",
+   "flashlight",
+   "garden hose",
+   "coffee mug",
+   "toothbrush",
+   "bath towel"
+  ]
+ },
+ {
+  "seed": "things for drawing a map",
+  "requests": [
+   "tools for sketching terrain",
+   "items used in cartography",
+   "things to mark locations on paper"
+  ],
+  "yes": [
+   "pencil",
+   "ruler",
+   "eraser",
+   "compass",
+   "protractor",
+   "graph paper",
+   "marker",
+   "highlighter",
+   "tape",
+   "scissors",
+   "sticker",
+   "map case"
+  ],
+  "no": [
+   "spoon",
+   "toothbrush",
+   "lightbulb",
+   "shoelace",
+   "sponge",
+   "bottle",
+   "sock",
+   "notebook",
+   "calculator",
+   "key",
+   "candle",
+   "guitar"
+  ]
+ },
+ {
+  "seed": "things that tell the time",
+  "requests": [
+   "a device that measures elapsed time"
+  ],
+  "yes": [
+   "wall clock",
+   "digital alarm clock",
+   "wristwatch",
+   "stopwatch",
+   "hourglass",
+   "sundial",
+   "clock radio",
+   "timer",
+   "pendulum clock",
+   "smartwatch",
+   "desk clock",
+   "clock tower"
+  ],
+  "no": [
+   "refrigerator",
+   "toaster",
+   "lamp",
+   "coffee mug",
+   "shoe",
+   "book",
+   "telephone",
+   "fan",
+   "mirror",
+   "laptop",
+   "bicycle",
+   "pillow"
+  ]
+ },
+ {
+  "seed": "things that keep you warm",
+  "requests": [
+   "something you wrap around your body",
+   "a fabric that traps heat",
+   "a layer you wear in cold weather",
+   "a device that emits warmth"
+  ],
+  "yes": [
+   "blanket",
+   "sweater",
+   "coat",
+   "scarf",
+   "mittens",
+   "thermal underwear",
+   "heater",
+   "electric blanket",
+   "fleece jacket",
+   "wool socks",
+   "down jacket",
+   "heated blanket"
+  ],
+  "no": [
+   "umbrella",
+   "lamp",
+   "pillow",
+   "towel",
+   "shoes",
+   "window",
+   "fan",
+   "air conditioner",
+   "candle",
+   "sunglasses",
+   "book",
+   "mirror"
+  ]
+ },
+ {
+  "seed": "things that hold things together",
+  "requests": [
+   "a metal loop used to secure cables"
+  ],
+  "yes": [
+   "tape",
+   "string",
+   "zip tie",
+   "rubber band",
+   "button",
+   "hook and loop",
+   "clasp",
+   "binder clip",
+   "twine",
+   "cable tie",
+   "safety pin",
+   "elastic band"
+  ],
+  "no": [
+   "spoon",
+   "light bulb",
+   "door handle",
+   "toothbrush",
+   "pillow",
+   "mirror",
+   "scissors",
+   "plate",
+   "key",
+   "lamp",
+   "book",
+   "shoe"
+  ]
+ },
+ {
+  "seed": "things to sit on",
+  "requests": [
+   "something to rest your bottom on",
+   "a place to sit while eating",
+   "a surface you can lower yourself onto",
+   "a furniture piece for sitting"
+  ],
+  "yes": [
+   "chair",
+   "couch",
+   "stool",
+   "bench",
+   "ottoman",
+   "bean bag",
+   "rocking chair",
+   "barstool",
+   "footstool",
+   "settee",
+   "recliner",
+   "pouf"
+  ],
+  "no": [
+   "table",
+   "lamp",
+   "mirror",
+   "fridge",
+   "shower curtain",
+   "toaster",
+   "bookshelf",
+   "door",
+   "radiator",
+   "window",
+   "bicycle",
+   "ladder"
+  ]
+ },
+ {
+  "seed": "things that open or close with a zip",
+  "requests": [
+   "something that uses a zipper to seal",
+   "a bag that closes with a zip",
+   "a garment with a zippered front"
+  ],
+  "yes": [
+   "zipped backpack",
+   "zippered jacket",
+   "zippered wallet",
+   "zippered sleeping bag",
+   "zippered shoe",
+   "zippered laptop case",
+   "zippered duffel bag",
+   "zippered pencil case",
+   "zippered handbag",
+   "zippered hoodie",
+   "zippered travel pillow",
+   "zippered book cover"
+  ],
+  "no": [
+   "plastic bag",
+   "rubber band",
+   "button shirt",
+   "bottle cap",
+   "velcro strap",
+   "magnetic clasp",
+   "paper clip",
+   "twist tie",
+   "elastic band",
+   "buckle",
+   "hook and loop",
+   "snap button"
+  ]
+ },
+ {
+  "seed": "seeds and grains",
+  "requests": [
+   "things to plant in a garden",
+   "dry edible kernels from plants",
+   "ingredients for a grain bowl",
+   "items stored in a pantry for cooking"
+  ],
+  "yes": [
+   "wheat berries",
+   "brown rice",
+   "quinoa",
+   "oats",
+   "barley",
+   "lentils",
+   "sunflower seeds",
+   "flax seeds",
+   "chickpeas",
+   "millet",
+   "amaranth",
+   "pumpkin seeds"
+  ],
+  "no": [
+   "potatoes",
+   "carrots",
+   "canned beans",
+   "butter",
+   "honey",
+   "cinnamon",
+   "apples",
+   "pasta",
+   "bread",
+   "cheese",
+   "peanut butter",
+   "olive oil"
+  ]
+ },
+ {
+  "seed": "mushrooms",
+  "requests": [
+   "things that grow in the forest",
+   "edible fungi found on logs"
+  ],
+  "yes": [
+   "button mushroom",
+   "portobello",
+   "shiitake",
+   "oyster mushroom",
+   "chanterelle",
+   "morel",
+   "enoki",
+   "maitake",
+   "crimini",
+   "porcini",
+   "truffle",
+   "puffball"
+  ],
+  "no": [
+   "potato",
+   "carrot",
+   "onion",
+   "garlic",
+   "lettuce",
+   "broccoli",
+   "moldy bread",
+   "fungus on a wall",
+   "yeast packet",
+   "baking powder",
+   "cinnamon stick",
+   "dried chili"
+  ]
+ },
+ {
+  "seed": "tropical fruit",
+  "requests": [
+   "fruit from warm climates",
+   "tropical snacks",
+   "exotic produce at the market",
+   "fruits grown near the equator"
+  ],
+  "yes": [
+   "mango",
+   "pineapple",
+   "papaya",
+   "dragon fruit",
+   "guava",
+   "passion fruit",
+   "star fruit",
+   "rambutan",
+   "longan",
+   "soursop",
+   "breadfruit",
+   "jackfruit"
+  ],
+  "no": [
+   "apple",
+   "banana",
+   "orange",
+   "grape",
+   "carrot",
+   "potato",
+   "cucumber",
+   "broccoli",
+   "cherry",
+   "kiwi",
+   "lemon",
+   "coconut"
+  ]
+ },
+ {
+  "seed": "stone fruit",
+  "requests": [
+   "fruit with a pit",
+   "summer produce from trees",
+   "sweet juicy fruits like peaches",
+   "fruits that grow on stone fruit trees"
+  ],
+  "yes": [
+   "peach",
+   "plum",
+   "apricot",
+   "nectarine",
+   "cherry",
+   "olive",
+   "mirabelle",
+   "sloe",
+   "damson",
+   "greengage",
+   "bullace"
+  ],
+  "no": [
+   "apple",
+   "banana",
+   "grape",
+   "orange",
+   "kiwi",
+   "pear",
+   "tomato",
+   "cucumber",
+   "avocado",
+   "mango",
+   "lemon",
+   "lime"
+  ]
+ },
+ {
+  "seed": "cabbages",
+  "requests": [
+   "something green and leafy to eat",
+   "a vegetable often found in a salad",
+   "a root vegetable with a round head"
+  ],
+  "yes": [
+   "cabbage",
+   "lettuce",
+   "kale",
+   "spinach",
+   "broccoli",
+   "cauliflower",
+   "swiss chard",
+   "collard greens",
+   "bok choy",
+   "arugula",
+   "mustard greens",
+   "romaine"
+  ],
+  "no": [
+   "carrot",
+   "potato",
+   "onion",
+   "tomato",
+   "apple",
+   "banana",
+   "cucumber",
+   "pepper",
+   "zucchini",
+   "eggplant",
+   "garlic",
+   "lemon"
+  ]
+ },
+ {
+  "seed": "squashes",
+  "requests": [
+   "things you cook in a pot",
+   "vegetables that grow on vines",
+   "ingredients for fall soups",
+   "round orange produce"
+  ],
+  "yes": [
+   "butternut squash",
+   "acorn squash",
+   "spaghetti squash",
+   "hubbard squash",
+   "kabocha squash",
+   "pumpkin",
+   "zucchini",
+   "yellow squash",
+   "cucumber",
+   "pattypan squash",
+   "buttercup squash",
+   "turkey squash"
+  ],
+  "no": [
+   "carrot",
+   "potato",
+   "onion",
+   "tomato",
+   "apple",
+   "banana",
+   "celery",
+   "broccoli",
+   "pepper",
+   "eggplant",
+   "lemon",
+   "grape"
+  ]
+ },
+ {
+  "seed": "shellfish",
+  "requests": [
+   "things from the sea that have shells",
+   "seafood that comes in a shell",
+   "aquatic animals you find in tide pools"
+  ],
+  "yes": [
+   "crab",
+   "lobster",
+   "clam",
+   "oyster",
+   "shrimp",
+   "scallops",
+   "mussel",
+   "crayfish",
+   "octopus",
+   "squid",
+   "crab legs",
+   "abalone"
+  ],
+  "no": [
+   "tuna",
+   "salmon",
+   "butterfly",
+   "snail",
+   "beetle",
+   "cracker",
+   "canned beans",
+   "peanut",
+   "walnut",
+   "plastic toy",
+   "wooden spoon",
+   "cotton ball"
+  ]
+ },
+ {
+  "seed": "cured meats",
+  "requests": [
+   "things that are preserved by drying",
+   "meats you can slice thin and eat cold",
+   "products from a charcuterie board"
+  ],
+  "yes": [
+   "prosciutto",
+   "salami",
+   "pepperoni",
+   "jam\u00f3n serrano",
+   "bresaola",
+   "capicola",
+   "guanciale",
+   "finocchiona",
+   "lomo",
+   "chorizo",
+   "soppressata",
+   "culatello"
+  ],
+  "no": [
+   "chicken breast",
+   "bacon",
+   "tuna steak",
+   "turkey slice",
+   "ham hock",
+   "hot dog",
+   "beef jerky",
+   "pork chop",
+   "sausage patty",
+   "lamb leg",
+   "duck confit",
+   "pulled pork"
+  ]
+ },
+ {
+  "seed": "sweeteners",
+  "requests": [
+   "natural sugar alternative",
+   "tabletop sweetener",
+   "low-calorie sweetening agent"
+  ],
+  "yes": [
+   "honey",
+   "maple syrup",
+   "brown sugar",
+   "white sugar",
+   "stevia leaves",
+   "erythritol",
+   "agave nectar",
+   "sugar substitute packet",
+   "molasses",
+   "date paste",
+   "xylitol",
+   "cane sugar"
+  ],
+  "no": [
+   "salt",
+   "baking powder",
+   "vanilla extract",
+   "cinnamon",
+   "cornstarch",
+   "butter",
+   "olive oil",
+   "vinegar",
+   "flour",
+   "milk",
+   "cocoa powder",
+   "peanut butter"
+  ]
+ },
+ {
+  "seed": "oils and fats from plants",
+  "requests": [
+   "cooking oil for frying",
+   "plant-based fat for baking",
+   "vegetable oil in a bottle",
+   "natural oil from seeds"
+  ],
+  "yes": [
+   "olive oil",
+   "coconut oil",
+   "canola oil",
+   "sunflower oil",
+   "sesame oil",
+   "avocado oil",
+   "flaxseed oil",
+   "grapeseed oil",
+   "peanut oil",
+   "mustard oil",
+   "rice bran oil",
+   "linseed oil"
+  ],
+  "no": [
+   "butter",
+   "lard",
+   "margarine",
+   "mayonnaise",
+   "cream",
+   "cheese",
+   "fish oil",
+   "cod liver oil",
+   "vegetable shortening",
+   "baking spray",
+   "coconut milk",
+   "almond milk"
+  ]
+ },
+ {
+  "seed": "noodles",
+  "requests": [
+   "something you stir-fry with",
+   "a pasta dish from asia",
+   "a long thin food item often boiled",
+   "a meal that comes in a bowl with broth"
+  ],
+  "yes": [
+   "ramen",
+   "udon",
+   "soba",
+   "lo mein",
+   "buckwheat noodles",
+   "egg noodles",
+   "chow mein",
+   "pho",
+   "somen",
+   "wonton noodles",
+   "bun",
+   "mee goreng"
+  ],
+  "no": [
+   "potato",
+   "spaghetti",
+   "rice",
+   "tortilla",
+   "cucumber",
+   "pasta",
+   "bagel",
+   "bread",
+   "lettuce",
+   "cabbage",
+   "chicken",
+   "carrot"
+  ]
+ },
+ {
+  "seed": "breads",
+  "requests": [
+   "a baked good made from flour and water",
+   "a staple food item in a sandwich",
+   "a round, crusty item from the bakery"
+  ],
+  "yes": [
+   "baguette",
+   "croissant",
+   "ciabatta",
+   "sourdough",
+   "brioche",
+   "pita",
+   "english muffin",
+   "pretzel",
+   "focaccia",
+   "roll",
+   "hamburger bun",
+   "flatbread"
+  ],
+  "no": [
+   "potato",
+   "cheese",
+   "apple",
+   "cucumber",
+   "tortilla",
+   "pasta",
+   "rice",
+   "yogurt",
+   "chips",
+   "cake",
+   "muffin",
+   "pancake"
+  ]
+ },
+ {
+  "seed": "canned vegetables",
+  "requests": [
+   "items from a tin in the pantry",
+   "vegetables preserved in a can",
+   "store-bought veggies in metal packaging",
+   "prepped vegetables sealed in a can"
+  ],
+  "yes": [
+   "green beans",
+   "corn kernels",
+   "carrots",
+   "peas",
+   "tomatoes",
+   "mushrooms",
+   "spinach",
+   "broccoli",
+   "sweet potatoes",
+   "artichoke hearts",
+   "mixed vegetables",
+   "asparagus"
+  ],
+  "no": [
+   "fresh broccoli",
+   "frozen peas",
+   "dried lentils",
+   "canned soup",
+   "canned tuna",
+   "potato chips",
+   "canned fruit",
+   "canned beans",
+   "vegetable oil",
+   "onion powder",
+   "canned corned beef",
+   "canned tomato sauce"
+  ]
+ },
+ {
+  "seed": "canned fish",
+  "requests": [
+   "things that come in a tin",
+   "fish preserved in a can",
+   "shelf-stable seafood",
+   "ready-to-eat fish products"
+  ],
+  "yes": [
+   "tuna can",
+   "sardine can",
+   "salmon can",
+   "mackerel can",
+   "anchovy can",
+   "clam chowder can",
+   "crab meat can",
+   "herring can",
+   "pollock can",
+   "octopus can",
+   "tuna salad can",
+   "fish stew can"
+  ],
+  "no": [
+   "canned beans",
+   "canned corn",
+   "canned soup",
+   "canned peaches",
+   "canned tomatoes",
+   "canned peas",
+   "canned mushrooms",
+   "canned meatballs",
+   "canned chili",
+   "canned pears",
+   "canned green beans",
+   "canned lentils"
+  ]
+ },
+ {
+  "seed": "tomato-free sauces",
+  "requests": [
+   "alternative to marinara"
+  ],
+  "yes": [
+   "alfredo sauce",
+   "pesto sauce",
+   "creamy mushroom sauce",
+   "garlic butter sauce",
+   "white sauce",
+   "barbecue sauce",
+   "salsa verde",
+   "tahini sauce",
+   "curry sauce",
+   "miso sauce",
+   "kimchi sauce",
+   "ranch dressing"
+  ],
+  "no": [
+   "ketchup",
+   "marinara sauce",
+   "spaghetti sauce",
+   "salsa",
+   "tomato soup",
+   "sauce for pizza",
+   "chili sauce",
+   "hot sauce",
+   "sauce for meatballs",
+   "bolognese sauce",
+   "sauce for tacos",
+   "sauce for stir fry"
+  ]
+ }
+]

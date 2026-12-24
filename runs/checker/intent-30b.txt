@@ -1,0 +1,390 @@
+describe {'list': 10, 'total': 37, 'fallback': 5, 'change': 10, 'category': 5, 'except': 5, 'weigh': 1, 'spreads': 0, 'tomato': 1}
+reason {'list': 9, 'total': 34, 'fallback': 6, 'change': 7, 'category': 3, 'except': 5, 'weigh': 3, 'spreads': 0, 'tomato': 1}
+74 cases 942.1087574958801 s
+list ['Move the butter from the table to the basket.'] ['The orange juice weighs 320 g.', 'The cream cheese weighs 310 g.'] WANT ['butter'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | made of pasta and broth | no  
+    butter | made of cream | yes  
+    cream cheese | made of cream and milk | yes  
+    ketchup | made of tomatoes and vinegar | no  
+    milk | made of cow's milk | no  
+    orange juice | made of oranges | no  
+    tomato sauce | made of tomatoes and spices | no
+list ['Put the ketchup and the alphabet soup in the basket.'] ['The cream cheese weighs 290 g.'] WANT ['alphabet soup', 'ketchup'] 
+    The ketchup and alphabet soup must be in the basket, along with the cream cheese, which weighs 290 g.
+    
+    alphabet soup | colorful pasta shapes in broth | wanted yes
+    butter | dairy fat from cream | wanted no
+    cream cheese | soft cheese made from cream | wanted yes
+    ketchup | tomato-based condiment | wanted yes
+    milk | liquid from cows | wanted no
+    orange juice | juice from oranges | wanted no
+    tomato sauce | cooked tomato mixture | wanted no
+list ['Pack the cream cheese for me.'] ['The ketchup weighs 300 g.', 'The tomato sauce weighs 310 g.', 'The butter weighs 300 g.'] WANT ['cream cheese'] 
+    The basket must contain the cream cheese and butter, based on the user's request and the robot's findings.
+    
+    alphabet soup | made of pasta and broth | no
+    butter | made of cream | yes
+    cream cheese | made of cream and cheese | yes
+    ketchup | made of tomatoes and vinegar | no
+    milk | made of cow's milk | no
+    orange juice | made of oranges | no
+    tomato sauce | made of tomatoes and spices | no
+fallback ['Try to pack the orange juice. Should that not work, take the milk.'] ['The milk weighs 320 g.', 'The ketchup weighs 290 g.', "The orange juice is out of the robot's reach.", 'The butter weighs 300 g.'] WANT ['milk'] 
+    The milk and butter must be in the basket in the end, after all messages and with what the robot found out.
+    
+    alphabet soup | canned food, made of pasta and broth | no  
+    butter | dairy product, made of cream | yes  
+    cream cheese | dairy spread, made of cream and cheese | no  
+    ketchup | condiment, made of tomatoes and vinegar | no  
+    milk | dairy product, made of cow's milk | yes  
+    orange juice | beverage, made of oranges | no  
+    tomato sauce | condiment, made of tomatoes and spices | no
+fallback ["Get me the ketchup, or the milk in case the ketchup can't be picked up."] ['The alphabet soup weighs 300 g.', 'The ketchup weighs 300 g.'] WANT ['ketchup'] 
+    The ketchup must be in the basket, or the milk if the ketchup is unavailable.
+    
+    alphabet soup | made of small pasta shapes | no  
+    butter | dairy fat spread | no  
+    cream cheese | soft cheese spread | no  
+    ketchup | tomato-based condiment | yes  
+    milk | dairy liquid | yes  
+    orange juice | citrus fruit drink | no  
+    tomato sauce | tomato-based sauce | no
+fallback ["Get me the butter, or the milk in case the butter can't be picked up."] ['The milk weighs 330 g.', 'The ketchup weighs 320 g.'] WANT ['butter'] 
+    The milk must be in the basket because the butter is unavailable.  
+    alphabet soup | canned food, made of pasta and broth | no  
+    butter | dairy product, made of cream | no  
+    cream cheese | dairy spread, made of cream and milk | no  
+    ketchup | condiment, made of tomatoes and vinegar | no  
+    milk | dairy product, made of cow's milk | yes  
+    orange juice | beverage, made of oranges | no  
+    tomato sauce | condiment, made of tomatoes and spices | no
+fallback ["Get me the orange juice, or the alphabet soup in case the orange juice can't be picked up."] ['The milk weighs 290 g.', 'The orange juice weighs 280 g.'] WANT ['orange juice'] 
+    The orange juice must be in the basket if available; otherwise, the alphabet soup must be included.
+    
+    alphabet soup | processed food, made of pasta and broth | wanted yes  
+    butter | dairy fat, made from cream | wanted no  
+    cream cheese | dairy product, made from cream and milk | wanted no  
+    ketchup | tomato-based sauce, made from tomatoes and vinegar | wanted no  
+    milk | liquid from cows, made of water and fats | wanted no  
+    orange juice | citrus drink, made from oranges | wanted yes  
+    tomato sauce | cooked tomato mixture, made from tomatoes and spices | wanted no
+fallback ["Get me the orange juice, or the alphabet soup in case the orange juice can't be picked up."] ['The ketchup weighs 310 g.'] WANT ['orange juice'] 
+    The orange juice must be in the basket, or if unavailable, the alphabet soup must be.
+    
+    alphabet soup | canned food, made of pasta and broth | yes
+    butter | dairy product, made of cream | no
+    cream cheese | dairy spread, made of cream and cheese | no
+    ketchup | tomato-based condiment, made of tomatoes and vinegar | no
+    milk | dairy liquid, made of cow's milk | no
+    orange juice | citrus drink, made of oranges | yes
+    tomato sauce | tomato-based sauce, made of tomatoes and herbs | no
+fallback ["I prefer the milk in the basket; the cream cheese is my second choice if the robot can't get the first."] ['The milk was dropped once.', 'The ketchup weighs 320 g.', 'The alphabet soup weighs 320 g.', 'The orange juice weighs 290 g.'] WANT ['milk'] 
+    The milk must be in the basket; if not, the cream cheese must be.
+    
+    alphabet soup | canned soup, made of pasta and broth | no  
+    butter | dairy fat, made from cream | no  
+    cream cheese | soft cheese, made from cream and milk | yes  
+    ketchup | tomato-based sauce, made from tomatoes and vinegar | no  
+    milk | liquid from cows, made from lactose and proteins | yes  
+    orange juice | fruit juice, made from oranges | no  
+    tomato sauce | tomato-based sauce, made from tomatoes and herbs | no
+change ['Could you get the cream cheese and the ketchup into the basket?', 'One more thing: the orange juice as well.'] ['The milk weighs 290 g.', 'The orange juice weighs 320 g.', 'The butter weighs 320 g.', 'The ketchup weighs 300 g.'] WANT ['cream cheese', 'ketchup', 'orange juice'] 
+    The milk, orange juice, butter, cream cheese, and ketchup must be in the basket in the end, based on the user's requests and the robot's findings.
+    
+    alphabet soup | made of pasta and broth | no  
+    butter | made of cream | yes  
+    cream cheese | made of cream and cheese | yes  
+    ketchup | made of tomatoes and vinegar | yes  
+    milk | made of cow's milk | yes  
+    orange juice | made of oranges | yes  
+    tomato sauce | made of tomatoes and spices | no
+change ['Put the tomato sauce and the butter in the basket.', 'Please also put the alphabet soup in the basket.'] ['The butter weighs 290 g.', 'The alphabet soup weighs 290 g.', 'The cream cheese weighs 280 g.'] WANT ['alphabet soup', 'butter', 'tomato sauce'] 
+    The basket must contain tomato sauce and alphabet soup, as per the user's final instructions and the robot's findings.
+    
+    alphabet soup | colorful pasta letters in broth | wanted yes
+    butter | dairy fat from cream | wanted no
+    cream cheese | cultured milk and cream | wanted no
+    ketchup | tomato paste and vinegar | wanted no
+    milk | liquid from cows | wanted no
+    orange juice | squeezed from oranges | wanted no
+    tomato sauce | cooked tomatoes and seasonings | wanted yes
+change ['Please collect the cream cheese and the butter in the basket.', 'Not the butter. Take the alphabet soup for it.'] ['The ketchup weighs 300 g.', 'The milk weighs 290 g.'] WANT ['alphabet soup', 'cream cheese'] 
+    The basket must contain the alphabet soup and the ketchup, based on the final instructions and the robot's findings.
+    
+    alphabet soup | made of pasta and broth | wanted yes
+    butter | made of cream and fat | wanted no
+    cream cheese | made of cream and cheese | wanted no
+    ketchup | made of tomatoes and vinegar | wanted yes
+    milk | made of water and lactose | wanted no
+    orange juice | made of oranges and water | wanted no
+    tomato sauce | made of tomatoes and herbs | wanted no
+change ['Could you get the orange juice and the ketchup into the basket?', 'Replace the orange juice with the cream cheese, please.'] ['The orange juice weighs 310 g.', 'The tomato sauce weighs 310 g.', 'The alphabet soup weighs 310 g.', 'The butter weighs 290 g.', 'The milk weighs 310 g.'] WANT ['cream cheese', 'ketchup'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | canned soup, made of pasta and broth | no  
+    butter | dairy fat, made from cream | no  
+    cream cheese | soft cheese, made from cream and milk | yes  
+    ketchup | tomato-based sauce, made from tomatoes and vinegar | no  
+    milk | liquid from cows, made of water and fats | no  
+    orange juice | fruit juice, made from oranges | no  
+    tomato sauce | tomato-based sauce, made from tomatoes and herbs | no
+change ['The basket should hold the butter and the cream cheese.', 'I no longer want the cream cheese in there.'] ['The tomato sauce weighs 290 g.', 'The cream cheese weighs 280 g.'] WANT ['butter'] 
+    The basket must contain the butter and tomato sauce, as the cream cheese was explicitly removed and the robot confirmed the tomato sauce's weight.
+    
+    alphabet soup | processed food, made of pasta and broth | no  
+    butter | dairy product, made of milk fat | yes  
+    cream cheese | dairy product, made of milk and cream | no  
+    ketchup | sauce, made of tomatoes and vinegar | no  
+    milk | liquid, made of cow's milk | no  
+    orange juice | beverage, made of oranges | no  
+    tomato sauce | sauce, made of tomatoes and spices | yes
+category ['Could you get the condiment people squeeze on fries into the basket?'] ['The orange juice weighs 300 g.', 'The alphabet soup weighs 320 g.'] WANT ['ketchup'] 
+    The orange juice and alphabet soup must be in the basket, as they are the only items the robot has information about.
+    
+    alphabet soup | made of small letters in broth | wanted no  
+    butter | dairy spread made from cream | wanted no  
+    cream cheese | soft cheese made from cream | wanted no  
+    ketchup | tomato-based sauce with vinegar and sugar | wanted yes  
+    milk | liquid from cows, rich in calcium | wanted no  
+    orange juice | juice extracted from oranges | wanted yes  
+    tomato sauce | sauce made from tomatoes, herbs, and spices | wanted no
+category ['Could you get the thing you heat up and eat with a spoon into the basket?'] ['The orange juice weighs 290 g.', 'The butter weighs 310 g.'] WANT ['alphabet soup'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | soup, made of pasta and broth | no  
+    butter | fat, made from cream | yes  
+    cream cheese | dairy, made from cream and cheese | no  
+    ketchup | sauce, made from tomatoes and vinegar | no  
+    milk | liquid, made from cows | no  
+    orange juice | liquid, made from oranges | no  
+    tomato sauce | sauce, made from tomatoes | no
+category ['Move each canned item from the table to the basket.'] [] WANT ['alphabet soup', 'tomato sauce'] 
+    The basket must contain all canned items, as determined by their material and intended use.  
+    alphabet soup | canned soup, made of broth and letters | yes  
+    butter | dairy spread, made of cream | no  
+    cream cheese | soft cheese, made of cream and milk | no  
+    ketchup | tomato-based condiment, canned | yes  
+    milk | liquid dairy, not typically canned | no  
+    orange juice | liquid fruit drink, not canned | no  
+    tomato sauce | tomato-based sauce, canned | yes
+category ['Could you get everything that comes in a tin can into the basket?'] ['The ketchup weighs 310 g.', 'The tomato sauce weighs 310 g.', 'The orange juice weighs 270 g.', 'The milk weighs 310 g.'] WANT ['alphabet soup', 'tomato sauce'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | made of pasta and broth | no  
+    butter | made of cream | no  
+    cream cheese | made of cream and milk | no  
+    ketchup | made of tomatoes and vinegar | yes  
+    milk | made of cow's milk | yes  
+    orange juice | made of oranges | yes  
+    tomato sauce | made of tomatoes and spices | yes
+category ['Please collect the thing you heat up and eat with a spoon in the basket.'] ['The cream cheese weighs 280 g.', 'The butter weighs 310 g.', 'The orange juice weighs 300 g.'] WANT ['alphabet soup'] 
+    The basket must contain items that are heated and eaten with a spoon, based on the robot's findings and the user's request.
+    
+    alphabet soup | liquid-based food, made of pasta and broth | no  
+    butter | dairy fat, made from cream | yes  
+    cream cheese | dairy product, made from cream | yes  
+    ketchup | tomato-based sauce, made from vinegar and sugar | no  
+    milk | liquid dairy, made from cow's milk | no  
+    orange juice | citrus fruit liquid, made from oranges | yes  
+    tomato sauce | tomato-based sauce, made from tomatoes and spices | no
+category ['Pack the tomato products for me.'] ['The ketchup weighs 300 g.'] WANT ['ketchup', 'tomato sauce'] 
+    The basket must contain the ketchup, as it is the only item explicitly mentioned and confirmed by the robot's finding.
+    
+    alphabet soup | canned food, made of pasta and broth | no  
+    butter | dairy product, made from cream | no  
+    cream cheese | dairy spread, made from cream | no  
+    ketchup | tomato-based condiment, made from tomatoes | yes  
+    milk | dairy liquid, made from cow's milk | no  
+    orange juice | fruit drink, made from oranges | no  
+    tomato sauce | tomato-based sauce, made from tomatoes | no
+category ['Could you get the can that goes on spaghetti into the basket?'] ['The alphabet soup weighs 290 g.', 'The tomato sauce weighs 300 g.', 'The milk weighs 290 g.'] WANT ['tomato sauce'] 
+    The tomato sauce must be in the basket in the end, after all messages and with what the robot found out.
+    
+    alphabet soup | made of small pasta and broth | no  
+    butter | made of cream, fat, and milk | no  
+    cream cheese | made of cream and cheese | no  
+    ketchup | made of tomatoes, sugar, and vinegar | no  
+    milk | made of water, fat, and protein | yes  
+    orange juice | made of oranges and water | no  
+    tomato sauce | made of tomatoes and spices | yes
+category ['Basket: what I need to cook pasta sauce, please.'] ['The tomato sauce weighs 290 g.', 'The milk weighs 300 g.', 'The ketchup weighs 280 g.'] WANT ['tomato sauce'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | processed pasta and broth | no  
+    butter | dairy fat from cream | no  
+    cream cheese | dairy and cream | no  
+    ketchup | tomato and vinegar | yes  
+    milk | animal milk | yes  
+    orange juice | citrus fruit juice | no  
+    tomato sauce | tomato and seasonings | yes
+category ['Put what you would put on a hot dog in the basket.'] [] WANT ['ketchup'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | processed food, made of pasta and broth | no  
+    butter | dairy fat, made from cream | no  
+    cream cheese | dairy product, made from cream and milk | no  
+    ketchup | tomato-based condiment, made from vinegar and sugar | yes  
+    milk | liquid from cows, made of water and nutrients | no  
+    orange juice | citrus drink, made from oranges | no  
+    tomato sauce | cooked tomato mixture, made from tomatoes and spices | yes
+except ['Everything goes in the basket. Only the ketchup, the alphabet soup and the tomato sauce stay on the table.'] ['The cream cheese weighs 310 g.', 'The milk weighs 310 g.', 'The ketchup weighs 300 g.'] WANT ['butter', 'cream cheese', 'milk', 'orange juice'] 
+    The basket must contain all items except ketchup, alphabet soup, and tomato sauce, based on the user's final instruction and the robot's findings.
+    
+    alphabet soup | made of small pasta shapes and broth | no  
+    butter | made of churned cream | no  
+    cream cheese | made of cream and cheese | yes  
+    ketchup | made of tomatoes and vinegar | no  
+    milk | made of cow's milk | yes  
+    orange juice | made of oranges | yes  
+    tomato sauce | made of tomatoes and spices | no
+except ['Pack all objects but the ketchup, the milk, the cream cheese and the alphabet soup.'] ['The orange juice weighs 300 g.', 'The tomato sauce weighs 310 g.'] WANT ['butter', 'orange juice', 'tomato sauce'] 
+    The basket must contain the ketchup, the milk, the cream cheese, and the alphabet soup, based on the user's initial instruction and the robot's findings.
+    
+    alphabet soup | made of small pasta shapes | wanted yes
+    butter | made of churned cream | wanted no
+    cream cheese | made of cream and cheese | wanted yes
+    ketchup | made of tomatoes and vinegar | wanted yes
+    milk | made of cow's milk | wanted yes
+    orange juice | made of oranges | wanted no
+    tomato sauce | made of tomatoes and spices | wanted no
+except ['Pack all objects but the cream cheese, the milk, the ketchup and the orange juice.'] ['The alphabet soup weighs 310 g.', 'The tomato sauce weighs 310 g.', 'The cream cheese weighs 310 g.'] WANT ['alphabet soup', 'butter', 'tomato sauce'] 
+    The basket must contain all items except cream cheese, milk, ketchup, and orange juice, based on the user's instruction and the robot's findings.
+    
+    alphabet soup | made of small pasta shapes | wanted yes
+    butter | made of churned cream | wanted no
+    cream cheese | made of cream and cheese | wanted no
+    ketchup | made of tomatoes and vinegar | wanted no
+    milk | made of cow's milk | wanted no
+    orange juice | made of oranges | wanted no
+    tomato sauce | made of tomatoes and spices | wanted yes
+except ['Put everything except the milk, the butter, the orange juice and the tomato sauce in the basket.'] ['The tomato sauce weighs 290 g.', 'The ketchup weighs 290 g.', 'The cream cheese weighs 310 g.'] WANT ['alphabet soup', 'cream cheese', 'ketchup'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | made of pasta and broth | no  
+    butter | made of cream | no  
+    cream cheese | made of cream and cheese | yes  
+    ketchup | made of tomatoes and vinegar | yes  
+    milk | made of cow's milk | no  
+    orange juice | made of oranges | no  
+    tomato sauce | made of tomatoes and spices | yes
+except ['Everything goes in the basket. Only the alphabet soup, the milk, the tomato sauce and the ketchup stay on the table.'] ['The cream cheese weighs 290 g.', 'The alphabet soup weighs 280 g.', 'The tomato sauce weighs 280 g.'] WANT ['butter', 'cream cheese', 'orange juice'] 
+    The basket must contain all items except alphabet soup, milk, tomato sauce, and ketchup, based on the user's final instruction and the robot's findings.
+    
+    alphabet soup | colorful letters in broth | no
+    butter | dairy spread made from cream | no
+    cream cheese | soft cheese made from cream | no
+    ketchup | tomato-based condiment | no
+    milk | liquid from cows, rich in calcium | no
+    orange juice | juice extracted from oranges | no
+    tomato sauce | cooked tomato mixture, often with spices | no
+except ['Put everything except the tomato sauce, the cream cheese, the alphabet soup and the orange juice in the basket.'] ['The cream cheese weighs 310 g.', 'The tomato sauce weighs 300 g.', 'The alphabet soup weighs 320 g.', 'The ketchup weighs 300 g.', 'The milk weighs 290 g.'] WANT ['butter', 'ketchup', 'milk'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out.  
+    alphabet soup | colorful pasta pieces in broth | no  
+    butter | dairy fat from cream | no  
+    cream cheese | soft cheese made from milk and cream | yes  
+    ketchup | tomato-based condiment | yes  
+    milk | liquid from cows, mostly water and fat | yes  
+    orange juice | juice from oranges, mostly water and sugar | no  
+    tomato sauce | cooked tomatoes with seasonings | yes
+except ['Put everything except the alphabet soup, the orange juice and the milk in the basket.'] [] WANT ['butter', 'cream cheese', 'ketchup', 'tomato sauce'] 
+    what has to be in the basket in the end, after all messages and with what the robot found out: Only alphabet soup, orange juice, and milk are in the basket.
+    
+    alphabet soup | colorful pasta shapes in broth | wanted no  
+    butter | dairy fat from cream | wanted no  
+    cream cheese | dairy spread from cream and milk | wanted no  
+    ketchup | tomato-based sauce with vinegar and sugar | wanted no  
+    milk | liquid from cows, rich in calcium | wanted no  
+    orange juice | liquid from oranges, vitamin C source | wanted no  
+    tomato sauce | cooked tomato base with seasonings | wanted no
+weigh ['I think the milk or the tomato sauce has nothing left in it. Pack whichever still has its contents.'] ['The ketchup weighs 320 g.', 'The alphabet soup weighs 310 g.', 'The milk weighs 310 g.', 'The tomato sauce weighs 30 g.'] WANT ['milk'] 
+    The milk and tomato sauce must be in the basket, as they are the only items with contents remaining based on weight.  
+    alphabet soup | canned legumes and pasta | no  
+    butter | dairy fat | no  
+    cream cheese | dairy product | no  
+    ketchup | tomato-based condiment | no  
+    milk | liquid dairy product | yes  
+    orange juice | citrus fruit beverage | no  
+    tomato sauce | tomato-based sauce | yes
+weigh ['Check the cream cheese and the orange juice: one is just an empty package. Only the filled one goes in the basket.'] ['The ketchup weighs 320 g.', 'The orange juice weighs 300 g.', 'The butter weighs 300 g.', 'The cream cheese weighs 40 g.'] WANT ['orange juice'] 
+    The cream cheese and orange juice must be in the basket, with only the filled ones included based on the robot's findings.
+    
+    alphabet soup | made of pasta and broth | no  
+    butter | made of milk fat | yes  
+    cream cheese | made of milk and cream | no  
+    ketchup | made of tomatoes and vinegar | yes  
+    milk | made of cow's milk | no  
+    orange juice | made of oranges and water | yes  
+    tomato sauce | made of tomatoes and spices | yes
+weigh ['I think the ketchup or the butter has nothing left in it. Pack whichever still has its contents.'] ['The orange juice weighs 270 g.', 'The butter weighs 70 g.', 'The ketchup weighs 320 g.'] WANT ['ketchup'] 
+    The basket must contain the butter and the ketchup, as they are the only items with contents remaining based on the robot's findings.
+    
+    alphabet soup | processed food, made of pasta and broth | no  
+    butter | dairy fat, made from cream | yes  
+    cream cheese | dairy product, made from cream and milk | no  
+    ketchup | tomato-based condiment, made from tomatoes and vinegar | yes  
+    milk | liquid from cows, made of water and nutrients | no  
+    orange juice | liquid from oranges, made from fruit | no  
+    tomato sauce | tomato-based sauce, made from tomatoes and spices | no
+weigh ['Check the orange juice and the ketchup: one is just an empty package. Only the filled one goes in the basket.'] ['The butter weighs 300 g.', 'The orange juice weighs 300 g.', 'The ketchup weighs 40 g.'] WANT ['orange juice'] 
+    The filled orange juice and ketchup must be in the basket, based on the robot's findings and the user's instruction.
+    
+    alphabet soup | made of pasta and broth | no
+    butter | made of dairy fat | no
+    cream cheese | made of dairy and cream | no
+    ketchup | made of tomatoes and vinegar | yes
+    milk | made of cow's milk | no
+    orange juice | made of oranges and water | yes
+    tomato sauce | made of tomatoes and spices | no
+weigh ['I think the orange juice or the milk has nothing left in it. Pack whichever still has its contents.'] ['The alphabet soup weighs 280 g.', 'The orange juice weighs 10 g.', 'The butter weighs 320 g.'] WANT ['milk'] 
+    The basket must contain items that are not empty and are useful for cooking or eating, based on the robot's findings.
+    
+    alphabet soup | made of small shapes in broth | wanted yes  
+    butter | made of fat from cream | wanted yes  
+    cream cheese | made of milk and cream | wanted no  
+    ketchup | made of tomatoes and vinegar | wanted no  
+    milk | made of animal secretion | wanted no  
+    orange juice | made of citrus fruit | wanted no  
+    tomato sauce | made of tomatoes and spices | wanted no
+weigh ['One of the ketchup and the tomato sauce is used up. Basket the one that is not.'] ['The butter weighs 310 g.', 'The tomato sauce weighs 290 g.', 'The orange juice weighs 310 g.', 'The ketchup weighs 50 g.'] WANT ['tomato sauce'] 
+    The ketchup must be in the basket in the end, as it is the one not used up.
+    
+    alphabet soup | made of pasta and broth | no
+    butter | made of cream | no
+    cream cheese | made of cream and milk | no
+    ketchup | made of tomatoes and vinegar | yes
+    milk | made of cow's milk | no
+    orange juice | made of oranges | no
+    tomato sauce | made of tomatoes and spices | no
+weigh ['I think the alphabet soup or the ketchup has nothing left in it. Pack whichever still has its contents.'] ['The butter weighs 310 g.', 'The ketchup weighs 30 g.'] WANT ['alphabet soup'] 
+    The basket must contain items that are not empty and are useful for cooking or eating, based on the robot's weight findings.
+    
+    alphabet soup | made of pasta and broth | no
+    butter | made of dairy fat | yes
+    cream cheese | made of dairy and cream | yes
+    ketchup | made of tomatoes and vinegar | no
+    milk | made of dairy | yes
+    orange juice | made of citrus fruit | yes
+    tomato sauce | made of tomatoes and spices | yes
+weigh ['Check the ketchup and the tomato sauce: one is just an empty package. Only the filled one goes in the basket.'] ['The orange juice weighs 300 g.', 'The tomato sauce weighs 300 g.'] WANT ['tomato sauce'] 
+    The ketchup and the orange juice must be in the basket in the end, after all messages and with what the robot found out.
+    
+    alphabet soup | made of pasta and broth | no  
+    butter | made of cream | no  
+    cream cheese | made of cream and milk | no  
+    ketchup | made of tomatoes and vinegar | yes  
+    milk | made of cow's milk | no  
+    orange juice | made of oranges | yes  
+    tomato sauce | made of tomatoes and spices | yes
+weigh ['I think the alphabet soup or the butter has nothing left in it. Pack whichever still has its contents.'] ['The butter weighs 40 g.', 'The alphabet soup weighs 310 g.'] WANT ['alphabet soup'] 
+    The basket must contain the butter and alphabet soup, as they are the only items with contents remaining.  
+    alphabet soup | colorful letters in liquid | wanted yes  
+    butter | dairy spread | wanted yes  
+    cream cheese | soft cheese spread | wanted no  
+    ketchup | tomato-based condiment | wanted no  
+    milk | liquid dairy product | wanted no  
+    orange juice | citrus fruit drink | wanted no  
+    tomato sauce | cooked tomato mixture | wanted no
+spreads ['Put whatever I could spread on toast in the basket.'] [] WANT ['butter', 'cream cheese'] 
+    The basket must contain items that are spreadable on toast, based on the user's final intent and material properties.  
+    alphabet soup | processed food, made of pasta and broth | no  
+    butter | dairy fat, made from cream | yes  
+    cream cheese | dairy product, made from cream and milk | yes  
+    ketchup | tomato-based condiment, made from vinegar and sugar | yes  
+    milk | liquid from cows, made of water and fats | no  
+    orange juice | fruit juice, made from oranges | no  
+    tomato sauce | tomato-based sauce, made from tomatoes and spices | yes

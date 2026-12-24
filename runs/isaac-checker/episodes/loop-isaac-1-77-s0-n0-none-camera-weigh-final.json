@@ -1,0 +1,84 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 77,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "final"
+ },
+ "instruction": "I can't remember whether it was the tomato sauce or the alphabet soup that we finished. Find out, and basket the one we can still use. Leave the empty package where it is.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 170,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 170
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup was not empty and has been placed in the basket. The tomato sauce remains untouched."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 170
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3905,
+  "completion_tokens": 92,
+  "seconds": 640.3
+ },
+ "wall_seconds": 670.94,
+ "protocol_sha256": "6e56d63efa70bd1e3e70aac6e50a5a0da0c1fe3ce34a065a8f1cd88dd1e7ee75"
+}
