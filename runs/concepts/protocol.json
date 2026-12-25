@@ -1,0 +1,36 @@
+{
+ "frozen": "2026-12-25, before any trained adapter was measured on the test set",
+ "question": "Does further training on 552 other categories teach the checker categories it never saw, and which of three methods does it best?",
+ "settings": "300 steps, 8 category and 8 original questions per step, rate 1e-4, 6 samples (grpo), same for all three; chosen on the development set with seed 0",
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "score": "exact: every one of the seven wanted verdicts right. Mean over phrases and scenes within a concept, then over concepts, then over seeds",
+ "primary": "grpo (best on development) minus the starting adapter, on the 15 concepts of the test that are not in KNOWN; 95% bootstrap interval over concepts must exclude 0",
+ "secondary": [
+  "sft and opd minus start",
+  "the three pairwise differences between methods",
+  "all 17 concepts",
+  "per_object, inside, verdict"
+ ],
+ "guardrail": "exact on the 400 original questions may fall by at most 2 points against the starting adapter",
+ "baselines": [
+  "untuned Qwen3-VL-2B",
+  "starting adapter",
+  "Qwen3-30B-A3B teacher with written reasoning (measured on the test before freezing: 46/51 phrases)"
+ ],
+ "known_before": [
+  "the teacher's test score and answers",
+  "drinks and dairy failures of the starting adapter in the previous round",
+  "second round of training phrases was added after development, not test, results"
+ ],
+ "sha256": {
+  "robot_agent/checker_post.py": "af891ddc0981f42ef8a71b3c251203f0ef9b6bec2e5a264598c5a9d3acf12cc4",
+  "robot_agent/concepts.py": "28dccc124a18516507a71164a73187660c2e26fd9416414e7b0bec418d72e72d",
+  "robot_agent/checker_teacher.py": "42f185c83c52d7d36a91340746935b1f7fb5f6af083195b6433ec2091fdae1c0",
+  "runs/concepts/train.json": "6371031be2a81798e87a8181447dfa2812aef7d2cbc62588971c06a007def024",
+  "runs/concepts/uses.json": "ee7c18ed5aac7742b412cbec765b9303953d6de6f8f30e1b8acbcd2f9335c7db"
+ }
+}

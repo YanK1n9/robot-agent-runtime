@@ -1,0 +1,42 @@
+{
+ "settings": {
+  "method": "none",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts/try/fake.json",
+  "output": "runs/concepts/start.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "sample_batch": "12",
+  "seed": "0",
+  "scenes": "2000",
+  "every": "0",
+  "test": "False",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 0,
+   "questions": 52,
+   "exact": 0.429,
+   "per_object": 0.839,
+   "inside": 0.946,
+   "verdict": 0.911,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.0,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": []
+}

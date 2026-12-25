@@ -1,0 +1,285 @@
+{
+ "settings": {
+  "method": "opd",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts",
+  "output": "runs/concepts/final/opd-1.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "1",
+  "scenes": "2000",
+  "every": "0",
+  "test": "True",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 300,
+   "questions": 52,
+   "exact": 0.554,
+   "per_object": 0.911,
+   "inside": 0.929,
+   "verdict": 0.982,
+   "by_concept": {
+    "cereal": 0.12,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.25,
+    "spreads": 0.5,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 396,
+   "imitation": 0.006,
+   "teacher agrees with student": 0.6781,
+   "teacher agrees with label": 0.8317
+  },
+  {
+   "step": 20,
+   "seconds": 656,
+   "imitation": 0.0232,
+   "teacher agrees with student": 0.6823,
+   "teacher agrees with label": 0.7398
+  },
+  {
+   "step": 30,
+   "seconds": 886,
+   "imitation": 0.0149,
+   "teacher agrees with student": 0.7176,
+   "teacher agrees with label": 0.8265
+  },
+  {
+   "step": 40,
+   "seconds": 1111,
+   "imitation": 0.012,
+   "teacher agrees with student": 0.6332,
+   "teacher agrees with label": 0.8162
+  },
+  {
+   "step": 50,
+   "seconds": 1328,
+   "imitation": 0.0071,
+   "teacher agrees with student": 0.7436,
+   "teacher agrees with label": 0.8096
+  },
+  {
+   "step": 60,
+   "seconds": 1525,
+   "imitation": 0.0057,
+   "teacher agrees with student": 0.7816,
+   "teacher agrees with label": 0.8178
+  },
+  {
+   "step": 70,
+   "seconds": 1742,
+   "imitation": 0.007,
+   "teacher agrees with student": 0.7643,
+   "teacher agrees with label": 0.8615
+  },
+  {
+   "step": 80,
+   "seconds": 1967,
+   "imitation": 0.0086,
+   "teacher agrees with student": 0.7008,
+   "teacher agrees with label": 0.8935
+  },
+  {
+   "step": 90,
+   "seconds": 2189,
+   "imitation": 0.0029,
+   "teacher agrees with student": 0.8146,
+   "teacher agrees with label": 0.8923
+  },
+  {
+   "step": 100,
+   "seconds": 2413,
+   "imitation": 0.0053,
+   "teacher agrees with student": 0.815,
+   "teacher agrees with label": 0.8978
+  },
+  {
+   "step": 110,
+   "seconds": 2647,
+   "imitation": 0.006,
+   "teacher agrees with student": 0.7873,
+   "teacher agrees with label": 0.8941
+  },
+  {
+   "step": 120,
+   "seconds": 2871,
+   "imitation": 0.0038,
+   "teacher agrees with student": 0.8187,
+   "teacher agrees with label": 0.9233
+  },
+  {
+   "step": 130,
+   "seconds": 3079,
+   "imitation": 0.0025,
+   "teacher agrees with student": 0.8497,
+   "teacher agrees with label": 0.9121
+  },
+  {
+   "step": 140,
+   "seconds": 3297,
+   "imitation": 0.0045,
+   "teacher agrees with student": 0.8435,
+   "teacher agrees with label": 0.9344
+  },
+  {
+   "step": 150,
+   "seconds": 3512,
+   "imitation": 0.0038,
+   "teacher agrees with student": 0.8645,
+   "teacher agrees with label": 0.9361
+  },
+  {
+   "step": 160,
+   "seconds": 3741,
+   "imitation": 0.0034,
+   "teacher agrees with student": 0.8504,
+   "teacher agrees with label": 0.9017
+  },
+  {
+   "step": 170,
+   "seconds": 3958,
+   "imitation": 0.0059,
+   "teacher agrees with student": 0.8657,
+   "teacher agrees with label": 0.951
+  },
+  {
+   "step": 180,
+   "seconds": 4206,
+   "imitation": 0.0023,
+   "teacher agrees with student": 0.8707,
+   "teacher agrees with label": 0.9457
+  },
+  {
+   "step": 190,
+   "seconds": 4453,
+   "imitation": 0.0041,
+   "teacher agrees with student": 0.8662,
+   "teacher agrees with label": 0.8923
+  },
+  {
+   "step": 200,
+   "seconds": 4664,
+   "imitation": 0.002,
+   "teacher agrees with student": 0.8523,
+   "teacher agrees with label": 0.9389
+  },
+  {
+   "step": 210,
+   "seconds": 4880,
+   "imitation": 0.0023,
+   "teacher agrees with student": 0.8491,
+   "teacher agrees with label": 0.8955
+  },
+  {
+   "step": 220,
+   "seconds": 5092,
+   "imitation": 0.0022,
+   "teacher agrees with student": 0.8679,
+   "teacher agrees with label": 0.8858
+  },
+  {
+   "step": 230,
+   "seconds": 5290,
+   "imitation": 0.0011,
+   "teacher agrees with student": 0.886,
+   "teacher agrees with label": 0.9542
+  },
+  {
+   "step": 240,
+   "seconds": 5512,
+   "imitation": 0.0017,
+   "teacher agrees with student": 0.904,
+   "teacher agrees with label": 0.897
+  },
+  {
+   "step": 250,
+   "seconds": 5721,
+   "imitation": 0.0018,
+   "teacher agrees with student": 0.8989,
+   "teacher agrees with label": 0.9581
+  },
+  {
+   "step": 260,
+   "seconds": 5933,
+   "imitation": 0.0021,
+   "teacher agrees with student": 0.9048,
+   "teacher agrees with label": 0.9422
+  },
+  {
+   "step": 270,
+   "seconds": 6148,
+   "imitation": 0.0018,
+   "teacher agrees with student": 0.903,
+   "teacher agrees with label": 0.9717
+  },
+  {
+   "step": 280,
+   "seconds": 6386,
+   "imitation": 0.0024,
+   "teacher agrees with student": 0.9136,
+   "teacher agrees with label": 0.9581
+  },
+  {
+   "step": 290,
+   "seconds": 6592,
+   "imitation": 0.0029,
+   "teacher agrees with student": 0.9245,
+   "teacher agrees with label": 0.9708
+  },
+  {
+   "step": 300,
+   "seconds": 6797,
+   "imitation": 0.0008,
+   "teacher agrees with student": 0.9001,
+   "teacher agrees with label": 0.9402
+  }
+ ],
+ "phrases": 552,
+ "test": {
+  "questions": 306,
+  "exact": 0.556,
+  "per_object": 0.899,
+  "inside": 0.928,
+  "verdict": 0.948,
+  "by_concept": {
+   "bagel": 0.06,
+   "bicycle": 1.0,
+   "dairy": 0.67,
+   "dip": 0.11,
+   "drinks": 0.56,
+   "edible": 0.67,
+   "frying": 0.83,
+   "goldfish": 1.0,
+   "latte": 0.11,
+   "lunch": 0.22,
+   "music": 1.0,
+   "not_dairy": 0.61,
+   "not_drink": 0.28,
+   "pizza": 0.39,
+   "sauces": 1.0,
+   "solid": 0.22,
+   "vitamin": 0.72
+  }
+ },
+ "original_tasks": {
+  "questions": 400,
+  "exact": 0.995,
+  "inside": 0.955,
+  "verdict": 0.973
+ }
+}

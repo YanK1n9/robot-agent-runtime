@@ -1,0 +1,197 @@
+{
+ "settings": {
+  "method": "grpo",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts/train.json",
+  "output": "runs/concepts/pilot/grpo.pt",
+  "steps": "150",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "0",
+  "scenes": "2000",
+  "every": "50",
+  "test": "False",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 50,
+   "questions": 52,
+   "exact": 0.446,
+   "per_object": 0.816,
+   "inside": 0.929,
+   "verdict": 0.982,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 0.88,
+    "not_tomato": 0.0,
+    "popcorn": 0.5,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 0.75
+   }
+  },
+  {
+   "step": 100,
+   "questions": 52,
+   "exact": 0.446,
+   "per_object": 0.878,
+   "inside": 0.893,
+   "verdict": 0.946,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.38,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 0.75
+   }
+  },
+  {
+   "step": 150,
+   "questions": 52,
+   "exact": 0.482,
+   "per_object": 0.898,
+   "inside": 0.893,
+   "verdict": 0.946,
+   "by_concept": {
+    "cereal": 0.12,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.38,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 0.88
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 359,
+   "imitation": 0.0016,
+   "reward": 0.5341,
+   "groups that differ": 0.7,
+   "best is right": 0.175
+  },
+  {
+   "step": 20,
+   "seconds": 494,
+   "imitation": 0.0194,
+   "reward": 0.4976,
+   "groups that differ": 0.8375,
+   "best is right": 0.0875
+  },
+  {
+   "step": 30,
+   "seconds": 633,
+   "imitation": 0.0205,
+   "reward": 0.5393,
+   "groups that differ": 0.725,
+   "best is right": 0.125
+  },
+  {
+   "step": 40,
+   "seconds": 777,
+   "imitation": 0.0137,
+   "reward": 0.5646,
+   "groups that differ": 0.725,
+   "best is right": 0.1625
+  },
+  {
+   "step": 50,
+   "seconds": 910,
+   "imitation": 0.0097,
+   "reward": 0.5993,
+   "groups that differ": 0.525,
+   "best is right": 0.225
+  },
+  {
+   "step": 60,
+   "seconds": 1064,
+   "imitation": 0.0253,
+   "reward": 0.5997,
+   "groups that differ": 0.4875,
+   "best is right": 0.1875
+  },
+  {
+   "step": 70,
+   "seconds": 1187,
+   "imitation": 0.0126,
+   "reward": 0.6148,
+   "groups that differ": 0.2625,
+   "best is right": 0.225
+  },
+  {
+   "step": 80,
+   "seconds": 1314,
+   "imitation": 0.0083,
+   "reward": 0.6204,
+   "groups that differ": 0.375,
+   "best is right": 0.175
+  },
+  {
+   "step": 90,
+   "seconds": 1438,
+   "imitation": 0.0131,
+   "reward": 0.6612,
+   "groups that differ": 0.35,
+   "best is right": 0.3125
+  },
+  {
+   "step": 100,
+   "seconds": 1569,
+   "imitation": 0.0094,
+   "reward": 0.6192,
+   "groups that differ": 0.3625,
+   "best is right": 0.2125
+  },
+  {
+   "step": 110,
+   "seconds": 1699,
+   "imitation": 0.0124,
+   "reward": 0.6146,
+   "groups that differ": 0.3875,
+   "best is right": 0.2125
+  },
+  {
+   "step": 120,
+   "seconds": 1806,
+   "imitation": 0.0084,
+   "reward": 0.6823,
+   "groups that differ": 0.3125,
+   "best is right": 0.325
+  },
+  {
+   "step": 130,
+   "seconds": 1919,
+   "imitation": 0.0122,
+   "reward": 0.674,
+   "groups that differ": 0.4625,
+   "best is right": 0.3375
+  },
+  {
+   "step": 140,
+   "seconds": 2034,
+   "imitation": 0.0019,
+   "reward": 0.7197,
+   "groups that differ": 0.3625,
+   "best is right": 0.3875
+  },
+  {
+   "step": 150,
+   "seconds": 2161,
+   "imitation": 0.0044,
+   "reward": 0.7031,
+   "groups that differ": 0.4,
+   "best is right": 0.3875
+  }
+ ],
+ "phrases": 343
+}

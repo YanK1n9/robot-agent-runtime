@@ -1,0 +1,227 @@
+{
+ "settings": {
+  "method": "sft",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts",
+  "output": "runs/concepts/pilot2/sft.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "0",
+  "scenes": "2000",
+  "every": "100",
+  "test": "False",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 100,
+   "questions": 52,
+   "exact": 0.536,
+   "per_object": 0.921,
+   "inside": 0.929,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.38,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.38,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  },
+  {
+   "step": 200,
+   "questions": 52,
+   "exact": 0.554,
+   "per_object": 0.89,
+   "inside": 0.929,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.5,
+    "spreads": 0.38,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  },
+  {
+   "step": 300,
+   "questions": 52,
+   "exact": 0.554,
+   "per_object": 0.888,
+   "inside": 0.893,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.5,
+    "spreads": 0.38,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 250,
+   "imitation": 0.1416
+  },
+  {
+   "step": 20,
+   "seconds": 288,
+   "imitation": 0.0802
+  },
+  {
+   "step": 30,
+   "seconds": 325,
+   "imitation": 0.065
+  },
+  {
+   "step": 40,
+   "seconds": 364,
+   "imitation": 0.0657
+  },
+  {
+   "step": 50,
+   "seconds": 402,
+   "imitation": 0.048
+  },
+  {
+   "step": 60,
+   "seconds": 440,
+   "imitation": 0.0448
+  },
+  {
+   "step": 70,
+   "seconds": 478,
+   "imitation": 0.0395
+  },
+  {
+   "step": 80,
+   "seconds": 517,
+   "imitation": 0.0435
+  },
+  {
+   "step": 90,
+   "seconds": 558,
+   "imitation": 0.038
+  },
+  {
+   "step": 100,
+   "seconds": 600,
+   "imitation": 0.0397
+  },
+  {
+   "step": 110,
+   "seconds": 667,
+   "imitation": 0.0341
+  },
+  {
+   "step": 120,
+   "seconds": 708,
+   "imitation": 0.0319
+  },
+  {
+   "step": 130,
+   "seconds": 750,
+   "imitation": 0.0269
+  },
+  {
+   "step": 140,
+   "seconds": 791,
+   "imitation": 0.0328
+  },
+  {
+   "step": 150,
+   "seconds": 833,
+   "imitation": 0.035
+  },
+  {
+   "step": 160,
+   "seconds": 874,
+   "imitation": 0.026
+  },
+  {
+   "step": 170,
+   "seconds": 916,
+   "imitation": 0.024
+  },
+  {
+   "step": 180,
+   "seconds": 958,
+   "imitation": 0.025
+  },
+  {
+   "step": 190,
+   "seconds": 1000,
+   "imitation": 0.0206
+  },
+  {
+   "step": 200,
+   "seconds": 1041,
+   "imitation": 0.0207
+  },
+  {
+   "step": 210,
+   "seconds": 1108,
+   "imitation": 0.018
+  },
+  {
+   "step": 220,
+   "seconds": 1149,
+   "imitation": 0.02
+  },
+  {
+   "step": 230,
+   "seconds": 1191,
+   "imitation": 0.0234
+  },
+  {
+   "step": 240,
+   "seconds": 1232,
+   "imitation": 0.0149
+  },
+  {
+   "step": 250,
+   "seconds": 1275,
+   "imitation": 0.0153
+  },
+  {
+   "step": 260,
+   "seconds": 1317,
+   "imitation": 0.0142
+  },
+  {
+   "step": 270,
+   "seconds": 1358,
+   "imitation": 0.0214
+  },
+  {
+   "step": 280,
+   "seconds": 1399,
+   "imitation": 0.0178
+  },
+  {
+   "step": 290,
+   "seconds": 1441,
+   "imitation": 0.0184
+  },
+  {
+   "step": 300,
+   "seconds": 1483,
+   "imitation": 0.0162
+  }
+ ],
+ "phrases": 552
+}

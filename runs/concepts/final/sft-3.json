@@ -1,0 +1,225 @@
+{
+ "settings": {
+  "method": "sft",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts",
+  "output": "runs/concepts/final/sft-3.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "3",
+  "scenes": "2000",
+  "every": "0",
+  "test": "True",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 300,
+   "questions": 52,
+   "exact": 0.518,
+   "per_object": 0.883,
+   "inside": 0.911,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.12,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.25,
+    "spreads": 0.25,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 306,
+   "imitation": 0.1269
+  },
+  {
+   "step": 20,
+   "seconds": 345,
+   "imitation": 0.0815
+  },
+  {
+   "step": 30,
+   "seconds": 384,
+   "imitation": 0.0529
+  },
+  {
+   "step": 40,
+   "seconds": 424,
+   "imitation": 0.0563
+  },
+  {
+   "step": 50,
+   "seconds": 466,
+   "imitation": 0.0503
+  },
+  {
+   "step": 60,
+   "seconds": 508,
+   "imitation": 0.0466
+  },
+  {
+   "step": 70,
+   "seconds": 549,
+   "imitation": 0.0439
+  },
+  {
+   "step": 80,
+   "seconds": 591,
+   "imitation": 0.0397
+  },
+  {
+   "step": 90,
+   "seconds": 632,
+   "imitation": 0.0421
+  },
+  {
+   "step": 100,
+   "seconds": 673,
+   "imitation": 0.0343
+  },
+  {
+   "step": 110,
+   "seconds": 716,
+   "imitation": 0.039
+  },
+  {
+   "step": 120,
+   "seconds": 757,
+   "imitation": 0.0291
+  },
+  {
+   "step": 130,
+   "seconds": 799,
+   "imitation": 0.0239
+  },
+  {
+   "step": 140,
+   "seconds": 841,
+   "imitation": 0.0286
+  },
+  {
+   "step": 150,
+   "seconds": 882,
+   "imitation": 0.0307
+  },
+  {
+   "step": 160,
+   "seconds": 924,
+   "imitation": 0.0273
+  },
+  {
+   "step": 170,
+   "seconds": 965,
+   "imitation": 0.025
+  },
+  {
+   "step": 180,
+   "seconds": 1007,
+   "imitation": 0.0232
+  },
+  {
+   "step": 190,
+   "seconds": 1049,
+   "imitation": 0.0243
+  },
+  {
+   "step": 200,
+   "seconds": 1090,
+   "imitation": 0.0237
+  },
+  {
+   "step": 210,
+   "seconds": 1132,
+   "imitation": 0.02
+  },
+  {
+   "step": 220,
+   "seconds": 1174,
+   "imitation": 0.0188
+  },
+  {
+   "step": 230,
+   "seconds": 1216,
+   "imitation": 0.0232
+  },
+  {
+   "step": 240,
+   "seconds": 1257,
+   "imitation": 0.0208
+  },
+  {
+   "step": 250,
+   "seconds": 1299,
+   "imitation": 0.0159
+  },
+  {
+   "step": 260,
+   "seconds": 1342,
+   "imitation": 0.0179
+  },
+  {
+   "step": 270,
+   "seconds": 1385,
+   "imitation": 0.0185
+  },
+  {
+   "step": 280,
+   "seconds": 1427,
+   "imitation": 0.0169
+  },
+  {
+   "step": 290,
+   "seconds": 1470,
+   "imitation": 0.0156
+  },
+  {
+   "step": 300,
+   "seconds": 1512,
+   "imitation": 0.0163
+  }
+ ],
+ "phrases": 552,
+ "test": {
+  "questions": 306,
+  "exact": 0.627,
+  "per_object": 0.915,
+  "inside": 0.967,
+  "verdict": 0.958,
+  "by_concept": {
+   "bagel": 0.5,
+   "bicycle": 1.0,
+   "dairy": 0.56,
+   "dip": 0.22,
+   "drinks": 0.44,
+   "edible": 0.72,
+   "frying": 0.67,
+   "goldfish": 1.0,
+   "latte": 0.06,
+   "lunch": 0.56,
+   "music": 1.0,
+   "not_dairy": 0.83,
+   "not_drink": 0.44,
+   "pizza": 0.44,
+   "sauces": 1.0,
+   "solid": 0.39,
+   "vitamin": 0.83
+  }
+ },
+ "original_tasks": {
+  "questions": 400,
+  "exact": 0.998,
+  "inside": 0.968,
+  "verdict": 0.978
+ }
+}

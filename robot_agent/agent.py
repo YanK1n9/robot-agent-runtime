@@ -47,14 +47,14 @@ ARGUMENTS["put_down"] = set()      # offered only by the arms in hybrid.py
 class ChatClient:
     """Any OpenAI-compatible endpoint works, for example a local server or the DeepSeek API."""
 
-    def __init__(self, base_url=None, model=None):
+    def __init__(self, base_url=None, model=None, timeout=900):
         # Several comma-separated servers may share the load; each worker process sticks to one.
         servers = (base_url or os.environ["LLM_BASE_URL"]).split(",")
         self.base_url = servers[os.getpid() % len(servers)].rstrip("/")
         self.model = model or os.environ["LLM_MODEL"]
         self.key = os.environ.get("LLM_API_KEY", "none")
         self.calls = self.prompt_tokens = self.completion_tokens = 0
-        self.seconds = 0.0
+        self.seconds, self.timeout = 0.0, timeout
         self.tools = TOOLS
 
     def __call__(self, messages, max_tokens=256):
@@ -63,7 +63,7 @@ class ChatClient:
         request = urllib.request.Request(self.base_url + "/chat/completions", body, {
             "Content-Type": "application/json", "Authorization": f"Bearer {self.key}"})
         start = time.time()
-        with urllib.request.urlopen(request, timeout=900) as response:
+        with urllib.request.urlopen(request, timeout=self.timeout) as response:
             answer = json.load(response)
         self.seconds += time.time() - start
         self.calls += 1

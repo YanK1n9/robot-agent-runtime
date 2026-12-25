@@ -1,0 +1,9775 @@
+[
+ {
+  "phrase": "all bland",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "chewing gum",
+   "coffee mug"
+  ],
+  "yes": [
+   "rice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all containers made of plastic",
+  "aspect": "the kind of container",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "coffee mug",
+   "mustard"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "mustard",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all cuisines from east asia use it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "dog food",
+   "coffee mug"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "all from a pig",
+  "aspect": "the animal it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "canned beans",
+   "onions"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "all items that are not consumable",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "canned tuna",
+   "salt"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "all items that are perishable",
+  "aspect": "what a pet must not have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mustard",
+   "dish soap",
+   "chewing gum"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all items that are soft and smooth",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lettuce",
+   "hot sauce",
+   "dog food"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all items that are used in cooking on a stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "batteries",
+   "olive oil"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "milk",
+   "olive oil",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "all items whose main ingredient is a grain",
+  "aspect": "the main ingredient",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "toothpaste",
+   "tomatoes"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all of the ones that might not be present",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "vinegar",
+   "ice cream"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ice cream",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce",
+   "vinegar"
+  ]
+ },
+ {
+  "phrase": "all places that sell condiments",
+  "aspect": "which shop sells it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "lettuce",
+   "frozen peas"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "all savory",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "canned beans",
+   "tomatoes"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned beans",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "all spoons",
+  "aspect": "the tool or cutlery needed for it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "batteries",
+   "canned corn"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "all that are heavy",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "potato chips",
+   "notebook"
+  ],
+  "yes": [
+   "milk"
+  ],
+  "unsure": [
+   "butter",
+   "orange juice",
+   "sausages"
+  ]
+ },
+ {
+  "phrase": "all that are high in fat",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potato chips",
+   "rice",
+   "screwdriver"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "potato chips"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that are sweet",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "olive oil",
+   "rice"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "all that aren't present",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "flour",
+   "scissors"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "flour",
+   "ketchup",
+   "mayonnaise",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that come from animals",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "bread",
+   "onions"
+  ],
+  "yes": [
+   "butter",
+   "canned tuna",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that come in a bottle",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "onions",
+   "salt"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that get thick",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "light bulb",
+   "shampoo"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese",
+   "ketchup",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "all that go well with sandwiches",
+  "aspect": "what it goes well with",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "spaghetti",
+   "potatoes",
+   "toothpaste"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that have more than 5 grams of protein",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "potatoes",
+   "vinegar"
+  ],
+  "yes": [
+   "ham"
+  ],
+  "unsure": [
+   "cream cheese",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "all that leave a greasy mark",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "apples",
+   "dog food"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": [
+   "dog food"
+  ]
+ },
+ {
+  "phrase": "all that need heating",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "pickles",
+   "spaghetti"
+  ],
+  "yes": [
+   "alphabet soup",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "all that need refrigeration",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "frozen peas",
+   "bananas"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all that remains when the condiments are gone",
+  "aspect": "what is left after removing one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "olive oil",
+   "canned tuna"
+  ],
+  "yes": [],
+  "unsure": [
+   "canned tuna",
+   "ketchup",
+   "olive oil",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "all that stay good for months",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes",
+   "ice cream",
+   "canned tuna"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned tuna",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the cold ones",
+  "aspect": "what happens in the freezer",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "scissors",
+   "oatmeal"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the containers",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "sausages",
+   "honey"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "butter",
+   "honey",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "rice"
+  ]
+ },
+ {
+  "phrase": "all the dry goods",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "cookies",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "flour"
+  ],
+  "unsure": [
+   "cookies"
+  ]
+ },
+ {
+  "phrase": "all the ingredients for a basic meal",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dog food",
+   "mayonnaise",
+   "oatmeal"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "mayonnaise",
+   "milk",
+   "oatmeal",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "all the items that are cold",
+  "aspect": "a picnic",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "frozen peas",
+   "bread",
+   "vinegar"
+  ],
+  "yes": [
+   "cream cheese",
+   "frozen peas",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "all the items that could be eaten with a spoon",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "ice cream",
+   "oatmeal"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ice cream",
+   "oatmeal"
+  ],
+  "unsure": [
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "all the items that don\u2019t need refrigeration",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "canned corn",
+   "eggs"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned corn",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "orange juice",
+   "toothpaste"
+  ]
+ },
+ {
+  "phrase": "all the items that go on bread",
+  "aspect": "what it is put on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "lettuce",
+   "honey"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "honey",
+   "ketchup",
+   "lettuce"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "all the non-consumable items",
+  "aspect": "everything except one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "carrots",
+   "toothpaste"
+  ],
+  "yes": [
+   "shampoo",
+   "toothpaste"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the non-perishable ones",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "notebook",
+   "pickles"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "olive oil",
+   "pickles",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "all the nutritious",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "tomatoes",
+   "flour"
+  ],
+  "yes": [
+   "milk",
+   "orange juice",
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the ones from flowering plants",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "paper towels",
+   "scissors"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "paper towels"
+  ]
+ },
+ {
+  "phrase": "all the packaged items",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "soy sauce",
+   "sausages",
+   "chewing gum"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "chewing gum",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "sausages",
+   "soy sauce",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the plant-based options",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "soy sauce",
+   "scissors",
+   "screwdriver"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "soy sauce",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the salty items",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "umbrella",
+   "peanut butter"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "ketchup",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "all the savory items",
+  "aspect": "the meal it belongs to",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "spaghetti",
+   "chewing gum"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ham",
+   "ketchup",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the sour items",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "notebook",
+   "chocolate bar"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "all the sweet items",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "chewing gum",
+   "mayonnaise"
+  ],
+  "yes": [
+   "chewing gum",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the sweet things",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "olive oil",
+   "tomatoes"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "all the thin ones",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "carrots",
+   "screwdriver"
+  ],
+  "yes": [],
+  "unsure": [
+   "carrots",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "all the things in the condiment aisle",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "spaghetti",
+   "ice cream"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "all the things that are made on a farm",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "bread",
+   "soy sauce"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": [
+   "ketchup",
+   "orange juice",
+   "popcorn",
+   "soy sauce",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "all the things that are not food",
+  "aspect": "household jobs that have nothing to do with food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "carrots",
+   "eggs"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "all the things that are sweet",
+  "aspect": "a school lunch",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "onions",
+   "sponge"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the things that can be eaten straight from the container",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "screwdriver",
+   "spaghetti"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "all the things you eat with breakfast",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "scissors",
+   "toothpaste",
+   "popcorn"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all the white items",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "scissors",
+   "canned tuna",
+   "frozen peas"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "all things made of vegetables",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "ice cream",
+   "canned beans"
+  ],
+  "yes": [
+   "canned beans",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything available in a convenience store",
+  "aspect": "which shop sells it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "salt",
+   "cornflakes"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cornflakes",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "pickles",
+   "salt",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything from a bird",
+  "aspect": "the animal it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "candle",
+   "lemons"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "anything from scandinavia uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "sugar",
+   "notebook"
+  ],
+  "yes": [
+   "butter",
+   "milk",
+   "sausages"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "anything grown in a field",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "sugar",
+   "light bulb"
+  ],
+  "yes": [
+   "canned beans",
+   "ketchup",
+   "sugar",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything in a can",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "carrots",
+   "strawberry jam"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "carrots",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything in the refrigerated section",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "lemons",
+   "chocolate bar"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything made of animal products",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "canned corn",
+   "crackers"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything salty",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "candle",
+   "spaghetti"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "anything sour",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "rice",
+   "carrots"
+  ],
+  "yes": [
+   "orange juice",
+   "vinegar"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything spicy",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "eggs",
+   "ham",
+   "sponge"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "anything sticky",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "notebook",
+   "light bulb"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything still on the table after the sweets are taken",
+  "aspect": "what is left after removing one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "batteries",
+   "onions"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "honey"
+  ],
+  "unsure": [
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "anything sweet",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "frozen peas",
+   "salt",
+   "peanut butter"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup",
+   "milk",
+   "peanut butter"
+  ]
+ },
+ {
+  "phrase": "anything that can be mixed into batter",
+  "aspect": "baking",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "honey",
+   "screwdriver"
+  ],
+  "yes": [
+   "butter",
+   "honey",
+   "milk"
+  ],
+  "unsure": [
+   "cream cheese",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "anything that can be simmered on the stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "chewing gum",
+   "mustard"
+  ],
+  "yes": [
+   "alphabet soup",
+   "carrots",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "anything that can be used to make a sandwich",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes",
+   "chewing gum",
+   "shampoo"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that changes color",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "lettuce",
+   "potato chips"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "lettuce",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "anything that comes in a can",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "cornflakes",
+   "popcorn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything that comes in a can and is used in grilling",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "onions",
+   "coffee mug"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "anything that does not come from an animal",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "shampoo",
+   "potato chips"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "potato chips",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "shampoo"
+  ]
+ },
+ {
+  "phrase": "anything that doesn\u2019t need refrigeration",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "coffee mug",
+   "dish soap"
+  ],
+  "yes": [
+   "alphabet soup",
+   "coffee mug",
+   "crackers",
+   "dish soap",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything that doesn\u2019t need to be cooked",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "ham",
+   "potato chips"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ham",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "potato chips"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "anything that flows",
+  "aspect": "what can spill",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "vinegar",
+   "eggs"
+  ],
+  "yes": [
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that has been heated or preserved",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "peanut butter",
+   "dog food"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "dog food",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "chewing gum"
+  ]
+ },
+ {
+  "phrase": "anything that is naturally sweet",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "strawberry jam",
+   "batteries"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that is not a condiment",
+  "aspect": "household jobs that have nothing to do with food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "potato chips",
+   "canned corn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned corn",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "potato chips",
+   "umbrella"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that is not a food item",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "flour",
+   "onions"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that is sweet",
+  "aspect": "two kinds of food together",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "canned tuna",
+   "candle"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that is usually found in a pantry",
+  "aspect": "a restaurant kitchen",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "eggs",
+   "dog food",
+   "olive oil"
+  ],
+  "yes": [
+   "alphabet soup",
+   "dog food",
+   "ketchup",
+   "olive oil",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "anything that isn't food",
+  "aspect": "everything except one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "chewing gum",
+   "cookies"
+  ],
+  "yes": [],
+  "unsure": [
+   "chewing gum"
+  ]
+ },
+ {
+  "phrase": "anything that might stain the counter",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "ice cream",
+   "dog food"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ice cream",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that needs refrigeration",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "onions",
+   "canned tuna"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that needs to be warmed",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "paper towels",
+   "frozen peas"
+  ],
+  "yes": [
+   "alphabet soup",
+   "frozen peas",
+   "milk"
+  ],
+  "unsure": [
+   "butter",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "anything that never goes bad",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "toothpaste",
+   "lemons"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "toothpaste"
+  ]
+ },
+ {
+  "phrase": "anything that requires two hands to carry",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potato chips",
+   "screwdriver",
+   "lemons"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that's commonly found in baby food jars",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mustard",
+   "mayonnaise",
+   "coffee mug"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything that's green",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "olive oil",
+   "dog food"
+  ],
+  "yes": [
+   "olive oil"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that's not for pets",
+  "aspect": "a hotel breakfast",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "mayonnaise",
+   "tomatoes"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "mayonnaise",
+   "milk",
+   "onions",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that's not on the table",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "eggs",
+   "ice cream"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "eggs",
+   "ice cream",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup",
+   "sugar"
+  ]
+ },
+ {
+  "phrase": "anything that's not processed",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "tomatoes",
+   "dog food"
+  ],
+  "yes": [
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything that's thick",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "frozen peas",
+   "potatoes",
+   "shampoo"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "shampoo"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "anything that's usually consumed before noon",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "soy sauce",
+   "candle",
+   "dog food"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "anything that\u2019s not a fresh fruit",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "coffee mug",
+   "batteries"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "batteries",
+   "coffee mug",
+   "orange juice",
+   "toothpaste"
+  ]
+ },
+ {
+  "phrase": "anything that\u2019s not spicy",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "pickles",
+   "spaghetti"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup",
+   "pickles"
+  ]
+ },
+ {
+  "phrase": "anything with a handle",
+  "aspect": "the tool or cutlery needed for it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "sausages",
+   "cookies"
+  ],
+  "yes": [],
+  "unsure": [
+   "ketchup",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "anything with a metal lid",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "peanut butter",
+   "sponge"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "peanut butter"
+  ]
+ },
+ {
+  "phrase": "anything with a twist-off cap",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "frozen peas",
+   "scissors"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything with animal-derived ingredients",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "apples",
+   "lemons"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "toothpaste"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "anything with noticeable sugar content",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "carrots",
+   "spaghetti"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "strawberry jam",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "both containers that are small",
+  "aspect": "the kind of container",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "chewing gum",
+   "soy sauce"
+  ],
+  "yes": [
+   "butter",
+   "ketchup",
+   "soy sauce"
+  ],
+  "unsure": [
+   "chewing gum",
+   "cream cheese",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "both from a mammal",
+  "aspect": "the animal it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "vinegar",
+   "peanut butter"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both items that are often used in baby purees",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "paper towels",
+   "cornflakes"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both items that are served with bread",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "hot sauce",
+   "soy sauce"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both items whose main ingredient is a processed food",
+  "aspect": "the main ingredient",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "sponge",
+   "frozen peas"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "both salty",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "lemons",
+   "bread"
+  ],
+  "yes": [
+   "alphabet soup",
+   "bread",
+   "butter",
+   "cornflakes",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both that are for cleaning",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "sausages",
+   "dish soap"
+  ],
+  "yes": [
+   "dish soap"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both that are meant to be heated",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "batteries",
+   "scissors"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "both that are not plant-based",
+  "aspect": "an ingredient it does not contain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "potatoes",
+   "salt"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": [
+   "salt"
+  ]
+ },
+ {
+  "phrase": "both that are sold in plastic tubs",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "popcorn",
+   "mustard"
+  ],
+  "yes": [
+   "cream cheese"
+  ],
+  "unsure": [
+   "butter",
+   "mustard",
+   "strawberry jam"
+  ]
+ },
+ {
+  "phrase": "both that are stored in the fridge",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chocolate bar",
+   "bananas",
+   "sausages"
+  ],
+  "yes": [
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "sausages"
+  ],
+  "unsure": [
+   "butter",
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both that don\u2019t need refrigeration",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "chocolate bar",
+   "potatoes"
+  ],
+  "yes": [
+   "alphabet soup",
+   "chocolate bar",
+   "ketchup",
+   "popcorn",
+   "potatoes",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both that separate into layers",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "ice cream",
+   "bananas"
+  ],
+  "yes": [],
+  "unsure": [
+   "cream cheese",
+   "ice cream",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "both the cardboard box and the tin can",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "spaghetti",
+   "chocolate bar"
+  ],
+  "yes": [
+   "alphabet soup",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the cold and the non-perishable ones",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "hot sauce",
+   "coffee mug"
+  ],
+  "yes": [],
+  "unsure": [
+   "alphabet soup",
+   "butter",
+   "cookies",
+   "cream cheese",
+   "hot sauce",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the cold and the warm items",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "batteries",
+   "honey"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "honey",
+   "orange juice",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the cold-sensitive items",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "eggs",
+   "olive oil"
+  ],
+  "yes": [
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "butter",
+   "eggs",
+   "ketchup",
+   "pickles",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the condiments",
+  "aspect": "the meal it belongs to",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes",
+   "rice",
+   "toothpaste"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the condiments and the vegetables",
+  "aspect": "a restaurant kitchen",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "canned corn",
+   "lettuce"
+  ],
+  "yes": [
+   "canned corn",
+   "ketchup",
+   "lettuce",
+   "pickles",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the condiments that are naturally plant-based",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "crackers",
+   "canned tuna"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "rice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "crackers"
+  ]
+ },
+ {
+  "phrase": "both the condiments that aren't vegan",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "batteries",
+   "coffee mug"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the condiments with sugar",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "pickles",
+   "bananas"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "pickles"
+  ]
+ },
+ {
+  "phrase": "both the cooked meats",
+  "aspect": "two kinds of food together",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "screwdriver",
+   "salt"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "both the creamy ones",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sponge",
+   "cookies",
+   "tomatoes"
+  ],
+  "yes": [
+   "cream cheese"
+  ],
+  "unsure": [
+   "butter",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "both the creamy things",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "salt",
+   "ham"
+  ],
+  "yes": [
+   "cream cheese"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "both the densest containers",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "bananas",
+   "chewing gum"
+  ],
+  "yes": [
+   "cream cheese"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "both the foil-wrapped items",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "mayonnaise",
+   "honey"
+  ],
+  "yes": [
+   "butter"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the french and italian cuisines use it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "canned beans",
+   "coffee mug"
+  ],
+  "yes": [
+   "butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "canned beans",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "both the highest-protein items",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "bread",
+   "sponge"
+  ],
+  "yes": [],
+  "unsure": [
+   "cream cheese",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "both the items that are frozen",
+  "aspect": "what happens in the freezer",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "batteries",
+   "peanut butter"
+  ],
+  "yes": [],
+  "unsure": [
+   "orange juice",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the items that are served cold and the ones that are not",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mustard",
+   "canned beans",
+   "flour"
+  ],
+  "yes": [
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "butter",
+   "canned beans",
+   "ketchup",
+   "mustard",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the ones that grow above ground",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dog food",
+   "oatmeal",
+   "paper towels"
+  ],
+  "yes": [
+   "ketchup",
+   "oatmeal",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "both the packaged and perishable items",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "cornflakes",
+   "tomatoes"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both the shelf-stable and non-perishable items",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potato chips",
+   "paper towels",
+   "peanut butter"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "paper towels",
+   "peanut butter",
+   "potato chips",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "both the shiny ones",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "tomatoes",
+   "peanut butter"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "tomatoes"
+  ]
+ },
+ {
+  "phrase": "both the sweet and the savory options",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "pickles",
+   "canned corn"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "pickles",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the sweet ones",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "popcorn",
+   "lettuce"
+  ],
+  "yes": [
+   "strawberry jam"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "both the thick and thin ones",
+  "aspect": "what can spill",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "dish soap",
+   "honey"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "both the thickest items",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "salt",
+   "toothpaste"
+  ],
+  "yes": [
+   "cream cheese",
+   "toothpaste"
+  ],
+  "unsure": [
+   "butter",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "both the toothpaste and the chewing gum",
+  "aspect": "household jobs that have nothing to do with food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "umbrella",
+   "apples"
+  ],
+  "yes": [
+   "chewing gum"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "both things made of processed ingredients",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "crackers",
+   "rice"
+  ],
+  "yes": [
+   "alphabet soup",
+   "crackers",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every condiment that comes in a bottle",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "lettuce",
+   "onions"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every container that is sealed",
+  "aspect": "the kind of container",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "dog food",
+   "ice cream"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "dog food",
+   "ice cream",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every cuisine from south america uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "salt",
+   "bananas"
+  ],
+  "yes": [
+   "salt"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every fork",
+  "aspect": "the tool or cutlery needed for it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "candle",
+   "strawberry jam"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "every ingredient for a sandwich",
+  "aspect": "the meal it belongs to",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "candle",
+   "sugar"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every ingredient that can be grilled directly",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "sponge",
+   "screwdriver"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "every ingredient that can be used in a cake",
+  "aspect": "baking",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "apples",
+   "canned tuna"
+  ],
+  "yes": [
+   "apples",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every ingredient that comes in a jar",
+  "aspect": "a restaurant kitchen",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "canned tuna",
+   "mustard"
+  ],
+  "yes": [
+   "mustard",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every ingredient that goes in a pot on the stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "soy sauce",
+   "tomatoes",
+   "popcorn"
+  ],
+  "yes": [
+   "butter",
+   "milk",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "popcorn",
+   "soy sauce"
+  ]
+ },
+ {
+  "phrase": "every item derived from a vine",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "flour",
+   "crackers"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "every item from a production line",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "onions",
+   "dish soap"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "sausages",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "dish soap"
+  ]
+ },
+ {
+  "phrase": "every item made from animals",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "potato chips",
+   "ham"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ham",
+   "mayonnaise",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item requiring cold storage",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "crackers",
+   "carrots"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "carrots"
+  ]
+ },
+ {
+  "phrase": "every item stored in the canned goods area",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sponge",
+   "canned tuna",
+   "crackers"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned tuna",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that came from a factory",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "frozen peas",
+   "umbrella"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "frozen peas",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "notebook",
+   "umbrella"
+  ]
+ },
+ {
+  "phrase": "every item that can be used as a topping",
+  "aspect": "what it is put on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "tomatoes",
+   "notebook"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "olive oil",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that can be used in cooking",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "mayonnaise",
+   "pickles"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "mayonnaise",
+   "milk",
+   "onions",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "orange juice",
+   "pickles"
+  ]
+ },
+ {
+  "phrase": "every item that can be used to clean",
+  "aspect": "household jobs that have nothing to do with food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "light bulb",
+   "hot sauce"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that can leak",
+  "aspect": "what can spill",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "eggs",
+   "crackers",
+   "lemons"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese",
+   "eggs"
+  ]
+ },
+ {
+  "phrase": "every item that comes in a can",
+  "aspect": "a school lunch",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potato chips",
+   "ham",
+   "popcorn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ham",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every item that comes in a container",
+  "aspect": "two kinds of food together",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "eggs",
+   "bananas",
+   "oatmeal"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "eggs",
+   "ketchup",
+   "milk",
+   "oatmeal",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "every item that comes in a jar",
+  "aspect": "a picnic",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "sausages",
+   "mayonnaise"
+  ],
+  "yes": [
+   "ketchup",
+   "mayonnaise",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that comes in a plastic container",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "canned corn",
+   "flour"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that contains animal-based protein",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "rice",
+   "dish soap"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "every item that contains no animal products",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "toothpaste",
+   "shampoo"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "shampoo"
+  ]
+ },
+ {
+  "phrase": "every item that could be absent",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "cookies",
+   "honey"
+  ],
+  "yes": [
+   "butter",
+   "cookies",
+   "cream cheese",
+   "dish soap",
+   "honey",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "every item that does not contain sugar",
+  "aspect": "an ingredient it does not contain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "potato chips",
+   "honey"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that doesn\u2019t need cooking",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "batteries",
+   "potatoes"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every item that doesn\u2019t spoil quickly",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "chocolate bar",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "chocolate bar",
+   "ketchup",
+   "olive oil",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that grows in a field",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "oatmeal",
+   "toothpaste"
+  ],
+  "yes": [
+   "oatmeal",
+   "popcorn"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every item that is bottled",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "spaghetti",
+   "crackers"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that is sweet and can be eaten with fingers",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "eggs",
+   "olive oil"
+  ],
+  "yes": [],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "every item that leaks",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "lettuce",
+   "soy sauce"
+  ],
+  "yes": [
+   "ketchup",
+   "milk",
+   "orange juice",
+   "soy sauce",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "cream cheese",
+   "ham",
+   "lettuce"
+  ]
+ },
+ {
+  "phrase": "every item that pairs with eggs",
+  "aspect": "what it goes well with",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "light bulb",
+   "screwdriver"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "canned beans",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "every item that requires warming",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "soy sauce",
+   "canned tuna"
+  ],
+  "yes": [
+   "alphabet soup",
+   "milk",
+   "sausages",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that stains fabric",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "candle",
+   "shampoo"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "candle",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "shampoo",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that's brown",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "bananas",
+   "popcorn"
+  ],
+  "yes": [
+   "butter"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every item that's frozen",
+  "aspect": "what happens in the freezer",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "paper towels",
+   "carrots"
+  ],
+  "yes": [],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every item that's low in sugar",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "strawberry jam",
+   "dish soap"
+  ],
+  "yes": [
+   "butter"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "cream cheese",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every item that's naturally mild",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "sugar",
+   "bread"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "milk"
+  ],
+  "unsure": [
+   "cream cheese",
+   "sugar"
+  ]
+ },
+ {
+  "phrase": "every item that's salty",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "lettuce",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "crackers",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that's sour",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "scissors",
+   "eggs"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every item that's thick",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "salt",
+   "ham"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item that\u2019s sweet",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chocolate bar",
+   "eggs",
+   "paper towels"
+  ],
+  "yes": [
+   "chocolate bar",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every item used for cooking",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "bread",
+   "screwdriver"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "canned corn",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "every item weighing more than a pound",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "chocolate bar",
+   "batteries"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice"
+  ],
+  "unsure": [
+   "butter",
+   "chocolate bar",
+   "milk",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every item whose main ingredient is meat",
+  "aspect": "the main ingredient",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "onions",
+   "flour"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "every item with added sugar",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "bread",
+   "sponge"
+  ],
+  "yes": [
+   "alphabet soup",
+   "bread",
+   "ice cream",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "every item with protein",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "cookies",
+   "peanut butter"
+  ],
+  "yes": [
+   "milk",
+   "peanut butter"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "every item you'd find on a breakfast table",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "oatmeal",
+   "vinegar"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "oatmeal",
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "every object that is not meant to be eaten",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "potatoes",
+   "sugar"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "every package that needs a knife to open",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "honey",
+   "canned corn"
+  ],
+  "yes": [],
+  "unsure": [
+   "butter",
+   "cream cheese",
+   "honey",
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every plastic container",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "hot sauce",
+   "olive oil"
+  ],
+  "yes": [
+   "cream cheese",
+   "hot sauce",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "shampoo",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "every plastic item",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "carrots",
+   "tomatoes"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "carrots"
+  ]
+ },
+ {
+  "phrase": "every sweet thing",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "cornflakes",
+   "hot sauce"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every tangy",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "soy sauce",
+   "coffee mug"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup",
+   "orange juice"
+  ],
+  "unsure": [
+   "cream cheese",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every thick substance",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "olive oil",
+   "light bulb"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "every thing made of grains",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "candle",
+   "light bulb"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "every thing stored in a cupboard",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "bread",
+   "canned corn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned corn",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything creamy",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "mayonnaise",
+   "umbrella"
+  ],
+  "yes": [
+   "cream cheese",
+   "mayonnaise",
+   "milk"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything except the food",
+  "aspect": "everything except one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "scissors",
+   "canned corn",
+   "rice"
+  ],
+  "yes": [
+   "scissors"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything from a fruit-bearing plant",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "crackers",
+   "hot sauce"
+  ],
+  "yes": [
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "hot sauce",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "everything from a plant",
+  "aspect": "the animal it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "spaghetti",
+   "apples",
+   "vinegar"
+  ],
+  "yes": [
+   "apples",
+   "ketchup",
+   "orange juice",
+   "spaghetti",
+   "tomato sauce",
+   "vinegar"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "everything from the middle east uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "popcorn",
+   "chocolate bar"
+  ],
+  "yes": [],
+  "unsure": [
+   "milk",
+   "orange juice",
+   "sugar",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "everything in a container",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "candle",
+   "cookies"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything in a pouch",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "lettuce",
+   "batteries"
+  ],
+  "yes": [],
+  "unsure": [
+   "ketchup",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything in a sealed container",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "canned tuna",
+   "chewing gum"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned tuna",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "batteries",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything in the breakfast foods section",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dog food",
+   "screwdriver",
+   "coffee mug"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything made of fruit",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "eggs",
+   "umbrella"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything salty",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "potatoes",
+   "scissors"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned tuna",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "potatoes"
+  ]
+ },
+ {
+  "phrase": "everything sealed in a container",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "apples",
+   "oatmeal"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "oatmeal",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything sharp",
+  "aspect": "the tool or cutlery needed for it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "onions",
+   "bread"
+  ],
+  "yes": [],
+  "unsure": [
+   "onions"
+  ]
+ },
+ {
+  "phrase": "everything smooth and viscous",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "chocolate bar",
+   "sponge"
+  ],
+  "yes": [
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything sold in a grocery store",
+  "aspect": "which shop sells it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "salt",
+   "shampoo"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned beans",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "salt",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything sour",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "mustard",
+   "scissors"
+  ],
+  "yes": [
+   "ketchup",
+   "mustard",
+   "orange juice"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "everything sweet",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "candle",
+   "potatoes"
+  ],
+  "yes": [
+   "apples",
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "everything that can be cooked in a pan on the stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "salt",
+   "pickles"
+  ],
+  "yes": [
+   "butter",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that can be stored in a refrigerator",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "sponge",
+   "bread"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "everything that can be used to flavor food",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "bananas",
+   "batteries"
+  ],
+  "yes": [
+   "bananas",
+   "butter",
+   "honey",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "cream cheese",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "everything that can leave a permanent spot",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "strawberry jam",
+   "screwdriver"
+  ],
+  "yes": [
+   "ketchup",
+   "strawberry jam",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "milk",
+   "orange juice",
+   "screwdriver"
+  ]
+ },
+ {
+  "phrase": "everything that comes in a jar",
+  "aspect": "baking",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "mayonnaise",
+   "frozen peas"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "mayonnaise",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that complements grilled meat",
+  "aspect": "what it goes well with",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "oatmeal",
+   "light bulb"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything that contains a vegetable as its primary component",
+  "aspect": "the main ingredient",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "batteries",
+   "canned corn"
+  ],
+  "yes": [
+   "canned corn",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that contains animal byproducts",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "screwdriver",
+   "cookies"
+  ],
+  "yes": [
+   "butter",
+   "cookies",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "everything that contains high fructose corn syrup",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "eggs",
+   "potatoes"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "everything that evaporates",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "olive oil",
+   "carrots"
+  ],
+  "yes": [],
+  "unsure": [
+   "ketchup",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything that is cold",
+  "aspect": "two kinds of food together",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "carrots",
+   "spaghetti"
+  ],
+  "yes": [
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "carrots"
+  ]
+ },
+ {
+  "phrase": "everything that is not a condiment",
+  "aspect": "an ingredient it does not contain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "scissors",
+   "dish soap",
+   "honey"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that is not derived from animals",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "soy sauce",
+   "olive oil"
+  ],
+  "yes": [
+   "ketchup",
+   "olive oil",
+   "orange juice",
+   "pickles",
+   "soy sauce",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that is not dry",
+  "aspect": "what a pet must not have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "light bulb",
+   "umbrella"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything that is not food",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "canned tuna",
+   "onions"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that is processed",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "frozen peas",
+   "pickles"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "frozen peas",
+   "ketchup",
+   "orange juice",
+   "pickles",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything that is produced by livestock",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "hot sauce",
+   "crackers"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that is safe for young children to handle",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "candle",
+   "bananas"
+  ],
+  "yes": [
+   "bananas",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that is served cold",
+  "aspect": "what it is put on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "onions",
+   "canned tuna"
+  ],
+  "yes": [
+   "canned tuna",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "onions"
+  ]
+ },
+ {
+  "phrase": "everything that is usually served cold at a barbecue",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "coffee mug",
+   "ice cream"
+  ],
+  "yes": [
+   "crackers",
+   "cream cheese",
+   "ice cream",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "everything that keeps for years",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "strawberry jam",
+   "screwdriver"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "strawberry jam"
+  ],
+  "unsure": [
+   "screwdriver",
+   "tomato sauce",
+   "umbrella"
+  ]
+ },
+ {
+  "phrase": "everything that might drip",
+  "aspect": "what can spill",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "light bulb",
+   "dog food"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything that should be chilled",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "light bulb",
+   "oatmeal"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that should be heated",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "honey",
+   "crackers"
+  ],
+  "yes": [
+   "alphabet soup",
+   "milk",
+   "oatmeal"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "everything that was altered from its natural state",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "mustard",
+   "canned beans"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned beans",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "mustard",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that's a whole food",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "soy sauce",
+   "onions"
+  ],
+  "yes": [
+   "milk",
+   "onions"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "everything that's been frozen",
+  "aspect": "what happens in the freezer",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "carrots",
+   "shampoo"
+  ],
+  "yes": [
+   "carrots",
+   "orange juice",
+   "potatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that's clear",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "olive oil",
+   "scissors"
+  ],
+  "yes": [
+   "olive oil"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything that's not here",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes",
+   "batteries",
+   "dish soap"
+  ],
+  "yes": [
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes"
+  ]
+ },
+ {
+  "phrase": "everything that's not thick",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "toothpaste",
+   "lettuce"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that's typically served hot in the morning",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "toothpaste",
+   "canned tuna"
+  ],
+  "yes": [
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything that's typically served to babies",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "notebook",
+   "flour"
+  ],
+  "yes": [],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "everything that\u2019s a condiment",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "toothpaste",
+   "shampoo"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "everything that\u2019s safe to consume without preparation",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "sponge",
+   "batteries"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "potatoes"
+  ]
+ },
+ {
+  "phrase": "everything that\u2019s safe to eat when nauseous",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mustard",
+   "flour",
+   "coffee mug"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "everything with a resealable lid",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "chewing gum",
+   "batteries"
+  ],
+  "yes": [
+   "cream cheese",
+   "ketchup",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "chewing gum",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "everything with at least 3 grams of protein",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "sponge",
+   "eggs"
+  ],
+  "yes": [
+   "eggs",
+   "milk"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "everything with more than 5 grams of fat per serving",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "screwdriver",
+   "spaghetti"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "olive oil"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the breakfast items",
+  "aspect": "a hotel breakfast",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "light bulb",
+   "lemons"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "sausages"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the broken light bulb",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "potato chips",
+   "canned beans"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the container with a lid",
+  "aspect": "the kind of container",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "ham",
+   "eggs"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "strawberry jam",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "the creamy ones",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "spaghetti",
+   "bread"
+  ],
+  "yes": [
+   "cream cheese"
+  ],
+  "unsure": [
+   "butter",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the cuisine from the mediterranean uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "oatmeal",
+   "salt"
+  ],
+  "yes": [],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the cuisine from west africa uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "potato chips",
+   "umbrella"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the dark-colored things",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "sausages",
+   "hot sauce"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "peanut butter",
+   "sausages"
+  ]
+ },
+ {
+  "phrase": "the dry powdery ones",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "scissors",
+   "olive oil",
+   "soy sauce"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the empty cans",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "umbrella",
+   "vinegar"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned tuna",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the factory-made ones",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "popcorn",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "dish soap",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "popcorn",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the food that's safe for infants",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "toothpaste",
+   "batteries"
+  ],
+  "yes": [
+   "potatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the food that\u2019s easy to digest",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "frozen peas",
+   "ice cream"
+  ],
+  "yes": [
+   "alphabet soup",
+   "frozen peas"
+  ],
+  "unsure": [
+   "cornflakes",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the frozen ones",
+  "aspect": "what happens in the freezer",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "notebook",
+   "carrots"
+  ],
+  "yes": [
+   "carrots"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the healthiest",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "canned tuna",
+   "lemons"
+  ],
+  "yes": [
+   "canned tuna",
+   "lemons",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "vinegar"
+  ]
+ },
+ {
+  "phrase": "the heaviest",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "cornflakes",
+   "chocolate bar"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the heaviest packaged items",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "batteries",
+   "lettuce"
+  ],
+  "yes": [
+   "milk",
+   "potatoes"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the ingredients that can be used in a campfire meal",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "sausages",
+   "oatmeal"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "oatmeal",
+   "sausages",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "the items that belong in the pantry",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "toothpaste",
+   "ice cream"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the items that could be part of a quick meal",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "frozen peas",
+   "bread"
+  ],
+  "yes": [
+   "alphabet soup",
+   "bread",
+   "butter",
+   "cream cheese",
+   "frozen peas",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the items that go in a sandwich",
+  "aspect": "a school lunch",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "chewing gum",
+   "bananas"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "bananas"
+  ]
+ },
+ {
+  "phrase": "the knife",
+  "aspect": "the tool or cutlery needed for it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "carrots",
+   "salt"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the least fatty option",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "tomatoes",
+   "ham"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes"
+  ],
+  "unsure": [
+   "strawberry jam"
+  ]
+ },
+ {
+  "phrase": "the least protein-rich option",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "frozen peas",
+   "hot sauce"
+  ],
+  "yes": [
+   "butter"
+  ],
+  "unsure": [
+   "hot sauce",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the least sugary",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "potato chips",
+   "candle"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the meal starter",
+  "aspect": "the meal it belongs to",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "dish soap",
+   "lemons"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": [
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the metal cans",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "dish soap",
+   "eggs"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the morning items",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "onions",
+   "peanut butter"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "peanut butter"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the non-food items",
+  "aspect": "everything except one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned tuna",
+   "oatmeal",
+   "chewing gum"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the non-food things",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "chewing gum",
+   "chocolate bar"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the non-perishable goods",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "spaghetti",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "flour",
+   "ketchup",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the non-perishable items",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "shampoo",
+   "dog food"
+  ],
+  "yes": [
+   "alphabet soup",
+   "dog food",
+   "ketchup",
+   "oatmeal",
+   "shampoo",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the non-perishable pantry staples",
+  "aspect": "baking",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "flour",
+   "popcorn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "crackers",
+   "flour",
+   "ketchup",
+   "popcorn",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the non-salty ones",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "crackers",
+   "carrots"
+  ],
+  "yes": [
+   "carrots",
+   "flour",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "the non-vegan items on the table",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "honey",
+   "onions"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "honey",
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "the notebook and the umbrella",
+  "aspect": "household jobs that have nothing to do with food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "paper towels",
+   "peanut butter"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the one from a fruit",
+  "aspect": "the animal it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "frozen peas",
+   "screwdriver",
+   "cornflakes"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the one item whose main ingredient is a root vegetable",
+  "aspect": "the main ingredient",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "popcorn",
+   "canned tuna"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the one made through fermentation",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "mayonnaise",
+   "candle"
+  ],
+  "yes": [
+   "vinegar"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "the one that belongs on a hot dog",
+  "aspect": "what it goes well with",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "chocolate bar",
+   "hot sauce"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the one that is made from soybeans",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "apples",
+   "hot sauce"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the one that lasts the longest",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "canned corn",
+   "tomatoes"
+  ],
+  "yes": [
+   "canned corn",
+   "ketchup",
+   "oatmeal"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the one that leaves a red stain",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "honey",
+   "mayonnaise"
+  ],
+  "yes": [
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the one that needs heating",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chocolate bar",
+   "tomatoes",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": [
+   "milk",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the one that opens with a pop-top",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "mustard",
+   "popcorn"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup",
+   "popcorn"
+  ]
+ },
+ {
+  "phrase": "the one that spoils quickly",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "light bulb",
+   "shampoo"
+  ],
+  "yes": [
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "the one that turns sour",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "paper towels",
+   "apples"
+  ],
+  "yes": [
+   "milk"
+  ],
+  "unsure": [
+   "cream cheese",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the one that's the sweetest",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "soy sauce",
+   "sausages",
+   "oatmeal"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the one used in a sandwich",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "paper towels",
+   "coffee mug"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the one used in a smoothie",
+  "aspect": "the dish it is used in",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "cornflakes",
+   "umbrella"
+  ],
+  "yes": [
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the one with the most fat",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "chocolate bar",
+   "chewing gum"
+  ],
+  "yes": [
+   "butter",
+   "chocolate bar",
+   "cream cheese"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the one with the most protein",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "light bulb",
+   "honey"
+  ],
+  "yes": [
+   "ham"
+  ],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the one with the most sugar",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "dish soap",
+   "strawberry jam"
+  ],
+  "yes": [
+   "strawberry jam"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the ones that are green and leafy",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "chewing gum",
+   "dish soap"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "the ones that are not meant to be heated",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chocolate bar",
+   "bread",
+   "light bulb"
+  ],
+  "yes": [
+   "chocolate bar",
+   "cream cheese"
+  ],
+  "unsure": [
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the ones that are not thin",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bananas",
+   "apples",
+   "lettuce"
+  ],
+  "yes": [
+   "apples",
+   "bananas",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "lettuce",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the ones that are sweet",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "crackers",
+   "chocolate bar"
+  ],
+  "yes": [
+   "chocolate bar",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the ones that might be missing",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "paper towels",
+   "batteries"
+  ],
+  "yes": [
+   "batteries",
+   "butter",
+   "cream cheese",
+   "milk",
+   "paper towels",
+   "toothpaste"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the ones that must be kept cold",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "shampoo",
+   "tomatoes"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the paper-wrapped packages",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "flour",
+   "lettuce"
+  ],
+  "yes": [],
+  "unsure": [
+   "butter",
+   "cream cheese",
+   "flour",
+   "rice"
+  ]
+ },
+ {
+  "phrase": "the pet must not have",
+  "aspect": "what a pet must not have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "carrots",
+   "ice cream"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ice cream",
+   "ketchup",
+   "milk"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "potatoes",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the plant-based ones",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "hot sauce",
+   "chocolate bar",
+   "cornflakes"
+  ],
+  "yes": [
+   "hot sauce",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "cornflakes"
+  ]
+ },
+ {
+  "phrase": "the processed items",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "olive oil",
+   "canned corn"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned corn",
+   "crackers",
+   "cream cheese",
+   "ketchup",
+   "olive oil",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the ready-to-eat items",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sponge",
+   "apples",
+   "rice"
+  ],
+  "yes": [
+   "apples",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "the red ones",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "flour",
+   "cookies"
+  ],
+  "yes": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the salty ones",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "paper towels",
+   "salt"
+  ],
+  "yes": [
+   "crackers",
+   "salt"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "butter",
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the sour ones",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "rice",
+   "pickles"
+  ],
+  "yes": [
+   "pickles"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the sour things",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "soy sauce",
+   "bananas"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the store that sells kitchen essentials",
+  "aspect": "which shop sells it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "bread",
+   "sugar"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "sugar",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the sweet ones",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "carrots",
+   "light bulb"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "the sweetest",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "shampoo",
+   "potatoes"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the thick ones",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "onions",
+   "cookies"
+  ],
+  "yes": [
+   "cream cheese",
+   "ketchup",
+   "mayonnaise"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the thing that never expires",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "ham",
+   "peanut butter"
+  ],
+  "yes": [
+   "sugar"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the thing that stains the table most easily",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar",
+   "flour",
+   "notebook"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "vinegar"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things found in the baking supplies area",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "ice cream",
+   "umbrella"
+  ],
+  "yes": [
+   "butter"
+  ],
+  "unsure": [
+   "cream cheese",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the things people usually have with their first meal",
+  "aspect": "the time of day people have it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "potatoes",
+   "bread"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice",
+   "salt"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are colorful and fun to eat",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "coffee mug",
+   "spaghetti"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "spaghetti",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are commonly given to someone who can\u2019t eat much",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "mayonnaise",
+   "bread",
+   "onions"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are commonly used in pasta dishes",
+  "aspect": "a restaurant kitchen",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lettuce",
+   "sugar",
+   "rice"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "the things that are good for sandwiches",
+  "aspect": "a picnic",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "cornflakes",
+   "hot sauce"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "hot sauce",
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the things that are not fresh",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cookies",
+   "chewing gum",
+   "scissors"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are not perishable",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "potatoes",
+   "apples",
+   "candle"
+  ],
+  "yes": [
+   "alphabet soup",
+   "candle",
+   "ketchup",
+   "potatoes",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "apples"
+  ]
+ },
+ {
+  "phrase": "the things that are not tools",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "hot sauce",
+   "lemons"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "hot sauce",
+   "ketchup",
+   "lemons",
+   "milk",
+   "orange juice",
+   "salt",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are not typically cooked on a barbecue",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "canned beans",
+   "lettuce"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned beans",
+   "chewing gum",
+   "cream cheese",
+   "ketchup",
+   "lettuce",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are not typically eaten raw and can be cooked on the stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "dog food",
+   "screwdriver"
+  ],
+  "yes": [
+   "alphabet soup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "the things that are safe for a strict vegan to consume",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "salt",
+   "oatmeal",
+   "paper towels"
+  ],
+  "yes": [
+   "ketchup",
+   "oatmeal",
+   "orange juice",
+   "salt",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "the things that are shelf-stable",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "shampoo",
+   "crackers"
+  ],
+  "yes": [
+   "alphabet soup",
+   "crackers",
+   "ketchup",
+   "shampoo",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "the things that are stored in a barn",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "light bulb",
+   "peanut butter",
+   "crackers"
+  ],
+  "yes": [],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "the things that are typically eaten at a picnic",
+  "aspect": "a picnic",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "olive oil",
+   "umbrella"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "orange juice"
+  ],
+  "unsure": [
+   "olive oil",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the things that are typically eaten for lunch",
+  "aspect": "a school lunch",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "hot sauce",
+   "shampoo"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "hot sauce",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are typically found in a party snack mix",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "cookies",
+   "umbrella"
+  ],
+  "yes": [
+   "cookies",
+   "crackers"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that are typically used on a grill",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "crackers",
+   "bread",
+   "salt"
+  ],
+  "yes": [
+   "salt"
+  ],
+  "unsure": [
+   "butter",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "the things that are usually not spicy",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "eggs",
+   "candle",
+   "cornflakes"
+  ],
+  "yes": [
+   "butter",
+   "cornflakes",
+   "cream cheese",
+   "eggs",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "the things that can be heated on a stove",
+  "aspect": "cooking on a stove",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "toothpaste",
+   "paper towels"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "milk",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that come from animals",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "shampoo",
+   "pickles"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that could be dangerous if eaten",
+  "aspect": "what a pet must not have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "tomatoes",
+   "potatoes",
+   "candle"
+  ],
+  "yes": [
+   "candle",
+   "potatoes"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the things that don\u2019t require heating",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "coffee mug",
+   "bread"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "popcorn"
+  ]
+ },
+ {
+  "phrase": "the things that go in a sandwich",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "spaghetti",
+   "dog food",
+   "salt"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "salt"
+  ]
+ },
+ {
+  "phrase": "the things that must be kept cool",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "onions",
+   "ice cream",
+   "olive oil"
+  ],
+  "yes": [
+   "cream cheese",
+   "ice cream",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "butter",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "the things that would keep a student alive for a week",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "umbrella",
+   "coffee mug"
+  ],
+  "yes": [
+   "alphabet soup",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "the vegan-friendly items",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "flour",
+   "shampoo"
+  ],
+  "yes": [
+   "carrots",
+   "flour",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever becomes fizzy",
+  "aspect": "what happens when it is left in the sun",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "light bulb",
+   "bananas"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever comes from a tree",
+  "aspect": "the plant it comes from",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "scissors",
+   "potatoes"
+  ],
+  "yes": [
+   "chewing gum",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever comes in a carton",
+  "aspect": "the material of the package",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "candle",
+   "dish soap"
+  ],
+  "yes": [
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever from the caribbean uses it",
+  "aspect": "which national cuisine uses it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "pickles",
+   "coffee mug",
+   "honey"
+  ],
+  "yes": [],
+  "unsure": [
+   "honey",
+   "ketchup",
+   "orange juice",
+   "pickles",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever goes with pancakes",
+  "aspect": "what it goes well with",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "popcorn",
+   "crackers",
+   "honey"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "honey",
+   "milk"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "whatever has a fat content above 10%",
+  "aspect": "how much fat it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sponge",
+   "spaghetti",
+   "carrots"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever has a foil seal",
+  "aspect": "how the package is opened",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ice cream",
+   "onions",
+   "crackers"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "crackers",
+   "ice cream",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "whatever has a paper label",
+  "aspect": "what can be recycled",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "strawberry jam",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "flour",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "strawberry jam",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever has a protein content above average",
+  "aspect": "how much protein it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "shampoo",
+   "vinegar",
+   "sugar"
+  ],
+  "yes": [
+   "milk"
+  ],
+  "unsure": [
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "whatever has sugar listed in the ingredients",
+  "aspect": "how much sugar it has",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "toothpaste",
+   "olive oil",
+   "umbrella"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "cream cheese",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "whatever is dense and not light",
+  "aspect": "what is heavy",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lettuce",
+   "paper towels",
+   "dog food"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": [
+   "dog food",
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is frozen and green",
+  "aspect": "baking",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "coffee mug",
+   "strawberry jam",
+   "carrots"
+  ],
+  "yes": [
+   "carrots"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is gentle on the stomach",
+  "aspect": "food for a sick person",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned beans",
+   "scissors",
+   "lemons"
+  ],
+  "yes": [
+   "alphabet soup",
+   "milk"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is good for your heart",
+  "aspect": "how healthy it is",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "sugar",
+   "hot sauce"
+  ],
+  "yes": [
+   "carrots",
+   "orange juice"
+  ],
+  "unsure": [
+   "hot sauce",
+   "milk",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is in a bottle",
+  "aspect": "what can spill",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "vinegar",
+   "potato chips"
+  ],
+  "yes": [
+   "ketchup",
+   "orange juice",
+   "tomato sauce",
+   "vinegar"
+  ],
+  "unsure": [
+   "milk"
+  ]
+ },
+ {
+  "phrase": "whatever is in a can",
+  "aspect": "a camping trip",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "canned corn",
+   "onions"
+  ],
+  "yes": [
+   "alphabet soup",
+   "canned corn",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "whatever is in a container",
+  "aspect": "a school lunch",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "chocolate bar",
+   "apples"
+  ],
+  "yes": [
+   "alphabet soup",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "whatever is in a form you can eat right now",
+  "aspect": "whether it is ready to eat",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "bread",
+   "oatmeal",
+   "scissors"
+  ],
+  "yes": [
+   "bread",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is in a jar",
+  "aspect": "a hotel breakfast",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "notebook",
+   "bread"
+  ],
+  "yes": [
+   "tomato sauce"
+  ],
+  "unsure": [
+   "canned corn",
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "whatever is in a sealed package",
+  "aspect": "what a student would live on",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "cornflakes",
+   "peanut butter",
+   "candle"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "candle",
+   "cornflakes",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is in the snack food aisle",
+  "aspect": "where in the supermarket it is found",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "notebook",
+   "potato chips",
+   "vinegar"
+  ],
+  "yes": [
+   "potato chips"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is kept in a pantry",
+  "aspect": "what belongs in the pantry",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "peanut butter",
+   "sausages",
+   "toothpaste"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "whatever is made from fruit",
+  "aspect": "two kinds of food together",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "umbrella",
+   "coffee mug",
+   "onions"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is made from grain",
+  "aspect": "what someone with an allergy must avoid",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dog food",
+   "potato chips",
+   "soy sauce"
+  ],
+  "yes": [
+   "alphabet soup"
+  ],
+  "unsure": [
+   "soy sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is made of plant-based ingredients",
+  "aspect": "what it is made of",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dish soap",
+   "peanut butter",
+   "oatmeal"
+  ],
+  "yes": [
+   "ketchup",
+   "oatmeal",
+   "orange juice",
+   "peanut butter",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is not a food product",
+  "aspect": "things that are not food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "dog food",
+   "ham",
+   "potatoes"
+  ],
+  "yes": [],
+  "unsure": [
+   "dog food"
+  ]
+ },
+ {
+  "phrase": "whatever is not plant-based",
+  "aspect": "what a vegan avoids",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sausages",
+   "ice cream",
+   "rice"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ice cream",
+   "milk",
+   "sausages"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is packaged in a container",
+  "aspect": "whether it is processed",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "ham",
+   "light bulb",
+   "onions"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is pasteurized and non-toxic",
+  "aspect": "food for a baby",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "rice",
+   "ham",
+   "coffee mug"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "whatever is salty",
+  "aspect": "whether it is salty",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lettuce",
+   "frozen peas",
+   "light bulb"
+  ],
+  "yes": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter",
+   "cream cheese"
+  ]
+ },
+ {
+  "phrase": "whatever is soft and can be squished easily",
+  "aspect": "a children's party",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "canned corn",
+   "scissors",
+   "onions"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": [
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is soft to the touch",
+  "aspect": "its texture",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "potato chips",
+   "paper towels"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese"
+  ],
+  "unsure": [
+   "paper towels"
+  ]
+ },
+ {
+  "phrase": "whatever is sour",
+  "aspect": "whether it is sour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "pickles",
+   "salt"
+  ],
+  "yes": [
+   "orange juice",
+   "pickles"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "whatever is stocked in a supermarket",
+  "aspect": "which shop sells it",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "screwdriver",
+   "canned corn",
+   "mayonnaise"
+  ],
+  "yes": [
+   "alphabet soup",
+   "butter",
+   "canned corn",
+   "cream cheese",
+   "ketchup",
+   "mayonnaise",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is stored in a can",
+  "aspect": "what a pet must not have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "sugar",
+   "dog food",
+   "scissors"
+  ],
+  "yes": [
+   "alphabet soup",
+   "dog food",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "whatever is stored in a refrigerator",
+  "aspect": "a factory",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "bread",
+   "lettuce"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "lettuce",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is stored in the refrigerator",
+  "aspect": "a restaurant kitchen",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "strawberry jam",
+   "dish soap",
+   "oatmeal"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is suitable for a plant-based diet",
+  "aspect": "what a vegan can have",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "bananas",
+   "carrots"
+  ],
+  "yes": [
+   "bananas",
+   "carrots",
+   "flour",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup"
+  ]
+ },
+ {
+  "phrase": "whatever is sweet",
+  "aspect": "whether it is sweet",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chocolate bar",
+   "peanut butter",
+   "ham"
+  ],
+  "yes": [
+   "chocolate bar",
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ },
+ {
+  "phrase": "whatever is thick",
+  "aspect": "whether it is thick or thin",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "olive oil",
+   "apples",
+   "paper towels"
+  ],
+  "yes": [
+   "cream cheese",
+   "ketchup"
+  ],
+  "unsure": [
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever is used in a stew",
+  "aspect": "what a cook needs",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "dog food",
+   "chocolate bar"
+  ],
+  "yes": [
+   "butter",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "apples",
+   "ketchup",
+   "milk"
+  ]
+ },
+ {
+  "phrase": "whatever is used in cooking",
+  "aspect": "how it is produced",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "carrots",
+   "rice",
+   "apples"
+  ],
+  "yes": [
+   "apples",
+   "butter",
+   "carrots",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "rice",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "whatever is used in farm cooking",
+  "aspect": "a farm",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "chewing gum",
+   "scissors",
+   "sausages"
+  ],
+  "yes": [
+   "butter",
+   "milk",
+   "sausages",
+   "tomato sauce"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever is used to add flavor to grilled meat",
+  "aspect": "a barbecue",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "oatmeal",
+   "dog food",
+   "paper towels"
+  ],
+  "yes": [
+   "butter",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "whatever is yellow",
+  "aspect": "its colour",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "salt",
+   "frozen peas"
+  ],
+  "yes": [
+   "butter",
+   "lemons"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever isn't a food item",
+  "aspect": "everything except one kind of food",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "apples",
+   "canned tuna",
+   "onions"
+  ],
+  "yes": [],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever isn't available",
+  "aspect": "things of which there may be none here",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "batteries",
+   "strawberry jam",
+   "potatoes"
+  ],
+  "yes": [
+   "batteries",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "ketchup",
+   "potatoes",
+   "strawberry jam",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever leaves a residue when dried",
+  "aspect": "what leaves a stain",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "honey",
+   "bread",
+   "coffee mug"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "honey",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "milk",
+   "orange juice"
+  ]
+ },
+ {
+  "phrase": "whatever needs to stay cold",
+  "aspect": "whether it must be kept cold",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "lemons",
+   "canned tuna",
+   "mustard"
+  ],
+  "yes": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "unsure": []
+ },
+ {
+  "phrase": "whatever remains unchanged over time",
+  "aspect": "how long it keeps",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "candle",
+   "batteries",
+   "eggs"
+  ],
+  "yes": [
+   "batteries",
+   "candle"
+  ],
+  "unsure": [
+   "alphabet soup",
+   "ketchup",
+   "tomato sauce"
+  ]
+ },
+ {
+  "phrase": "whatever requires heating",
+  "aspect": "whether it needs heating",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "flour",
+   "dog food",
+   "sponge"
+  ],
+  "yes": [
+   "alphabet soup",
+   "milk",
+   "tomato sauce"
+  ],
+  "unsure": [
+   "butter"
+  ]
+ },
+ {
+  "phrase": "whatever sour",
+  "aspect": "how it tastes",
+  "names": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce",
+   "paper towels",
+   "chocolate bar",
+   "popcorn"
+  ],
+  "yes": [
+   "orange juice"
+  ],
+  "unsure": [
+   "ketchup"
+  ]
+ }
+]

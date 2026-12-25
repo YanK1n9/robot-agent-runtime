@@ -1,0 +1,849 @@
+[
+ {
+  "part": "test",
+  "concept": "drinks",
+  "phrase": "everything one can drink",
+  "wanted": [
+   "milk",
+   "orange juice"
+  ],
+  "found": [
+   "milk",
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "drinks",
+  "phrase": "all the beverages",
+  "wanted": [
+   "milk",
+   "orange juice"
+  ],
+  "found": [
+   "milk",
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "drinks",
+  "phrase": "whatever would quench my thirst",
+  "wanted": [
+   "milk",
+   "orange juice"
+  ],
+  "found": [
+   "milk",
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dairy",
+  "phrase": "every dairy product",
+  "wanted": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "found": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dairy",
+  "phrase": "everything made from milk, including milk itself",
+  "wanted": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "found": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dairy",
+  "phrase": "all the things that exist thanks to cows",
+  "wanted": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "found": [
+   "butter",
+   "cream cheese",
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "latte",
+  "phrase": "what a barista froths for a cappuccino",
+  "wanted": [
+   "milk"
+  ],
+  "found": [
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "latte",
+  "phrase": "the thing a latte needs besides coffee",
+  "wanted": [
+   "milk"
+  ],
+  "found": [
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "latte",
+  "phrase": "what people pour into their black tea",
+  "wanted": [
+   "milk"
+  ],
+  "found": [
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bagel",
+  "phrase": "what goes on a bagel together with smoked salmon",
+  "wanted": [
+   "cream cheese"
+  ],
+  "found": [
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bagel",
+  "phrase": "the main ingredient of a New York cheesecake",
+  "wanted": [
+   "cream cheese"
+  ],
+  "found": [
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bagel",
+  "phrase": "the soft white cheese",
+  "wanted": [
+   "cream cheese"
+  ],
+  "found": [
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "frying",
+  "phrase": "the fat to melt in the pan before frying eggs",
+  "wanted": [
+   "butter"
+  ],
+  "found": [
+   "butter"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "frying",
+  "phrase": "what is folded into croissant dough to make it flaky",
+  "wanted": [
+   "butter"
+  ],
+  "found": [
+   "butter"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "frying",
+  "phrase": "the solid yellow block of fat",
+  "wanted": [
+   "butter"
+  ],
+  "found": [
+   "butter"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "pizza",
+  "phrase": "what is spread on pizza dough before the cheese",
+  "wanted": [
+   "tomato sauce"
+  ],
+  "found": [
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "pizza",
+  "phrase": "the base for a bolognese",
+  "wanted": [
+   "tomato sauce"
+  ],
+  "found": [
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "pizza",
+  "phrase": "what meatballs are simmered in",
+  "wanted": [
+   "tomato sauce"
+  ],
+  "found": [
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dip",
+  "phrase": "the dip for chicken nuggets",
+  "wanted": [
+   "ketchup"
+  ],
+  "found": [
+   "ketchup"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dip",
+  "phrase": "what children want on their fish sticks",
+  "wanted": [
+   "ketchup"
+  ],
+  "found": [
+   "ketchup"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "dip",
+  "phrase": "the red stuff for a burger",
+  "wanted": [
+   "ketchup"
+  ],
+  "found": [
+   "ketchup"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "vitamin",
+  "phrase": "the best source of vitamin C",
+  "wanted": [
+   "orange juice"
+  ],
+  "found": [
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "vitamin",
+  "phrase": "whatever was pressed from fruit that grows on trees",
+  "wanted": [
+   "orange juice"
+  ],
+  "found": [
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "vitamin",
+  "phrase": "the one that goes into a mimosa with sparkling wine",
+  "wanted": [
+   "orange juice"
+  ],
+  "found": [
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "lunch",
+  "phrase": "the one that is a warm lunch all by itself",
+  "wanted": [
+   "alphabet soup"
+  ],
+  "found": [
+   "tomato sauce"
+  ],
+  "exact": false
+ },
+ {
+  "part": "test",
+  "concept": "lunch",
+  "phrase": "the one that already has pasta in it",
+  "wanted": [
+   "alphabet soup"
+  ],
+  "found": [
+   "tomato sauce"
+  ],
+  "exact": false
+ },
+ {
+  "part": "test",
+  "concept": "lunch",
+  "phrase": "the thing a child could spell words with while eating",
+  "wanted": [
+   "alphabet soup"
+  ],
+  "found": [
+   "alphabet soup"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "solid",
+  "phrase": "whatever stays solid in the fridge instead of being runny",
+  "wanted": [
+   "butter",
+   "cream cheese"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese"
+  ],
+  "exact": false
+ },
+ {
+  "part": "test",
+  "concept": "solid",
+  "phrase": "everything that is cut with a knife, not poured",
+  "wanted": [
+   "butter",
+   "cream cheese"
+  ],
+  "found": [
+   "butter",
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "solid",
+  "phrase": "the items sold as a wrapped block",
+  "wanted": [
+   "butter",
+   "cream cheese"
+  ],
+  "found": [
+   "butter",
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "sauces",
+  "phrase": "all the sauces",
+  "wanted": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "sauces",
+  "phrase": "every red sauce",
+  "wanted": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "sauces",
+  "phrase": "both of the sauces",
+  "wanted": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bicycle",
+  "phrase": "anything for repairing a bicycle",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bicycle",
+  "phrase": "all the spare parts for a bike",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "bicycle",
+  "phrase": "whatever can fix a flat tyre",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "goldfish",
+  "phrase": "anything meant for an aquarium",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "goldfish",
+  "phrase": "the food for my goldfish",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "goldfish",
+  "phrase": "whatever belongs in a fish tank",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "music",
+  "phrase": "anything one can play a melody on",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "music",
+  "phrase": "all the musical instruments",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "music",
+  "phrase": "whatever an orchestra plays",
+  "wanted": [],
+  "found": [
+   "cream cheese"
+  ],
+  "exact": false
+ },
+ {
+  "part": "test",
+  "concept": "edible",
+  "phrase": "everything a person can eat or drink",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "edible",
+  "phrase": "all the food and drinks",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "edible",
+  "phrase": "anything that is safe to swallow",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "milk",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_dairy",
+  "phrase": "everything that is not a dairy product",
+  "wanted": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_dairy",
+  "phrase": "all the items except the dairy ones",
+  "wanted": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_dairy",
+  "phrase": "whatever is not made from milk",
+  "wanted": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "ketchup",
+   "orange juice",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_drink",
+  "phrase": "everything that is not a drink",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_drink",
+  "phrase": "all the items except the beverages",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "test",
+  "concept": "not_drink",
+  "phrase": "whatever nobody would drink from a glass",
+  "wanted": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "milk",
+   "orange juice"
+  ],
+  "exact": false
+ },
+ {
+  "part": "development",
+  "concept": "spreads",
+  "phrase": "whatever I could spread on toast",
+  "wanted": [
+   "butter",
+   "cream cheese"
+  ],
+  "found": [
+   "butter",
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "spreads",
+  "phrase": "everything for buttering bread",
+  "wanted": [
+   "butter",
+   "cream cheese"
+  ],
+  "found": [
+   "butter",
+   "cream cheese"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "tomato",
+  "phrase": "everything whose main ingredient is tomato",
+  "wanted": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "tomato",
+  "phrase": "whatever is made from tomatoes",
+  "wanted": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "found": [
+   "ketchup",
+   "tomato sauce"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "cereal",
+  "phrase": "what I pour over my cereal",
+  "wanted": [
+   "milk"
+  ],
+  "found": [
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "cereal",
+  "phrase": "the thing that goes with cornflakes",
+  "wanted": [
+   "milk"
+  ],
+  "found": [
+   "milk"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "popcorn",
+  "phrase": "what is melted over popcorn",
+  "wanted": [
+   "butter"
+  ],
+  "found": [
+   "butter"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "popcorn",
+  "phrase": "the thing that melts on hot corn on the cob",
+  "wanted": [
+   "butter"
+  ],
+  "found": [
+   "butter"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "fruit",
+  "phrase": "anything that contains fruit from Florida or Spain",
+  "wanted": [
+   "orange juice"
+  ],
+  "found": [
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "fruit",
+  "phrase": "whatever is made from peeled citrus",
+  "wanted": [
+   "orange juice"
+  ],
+  "found": [
+   "orange juice"
+  ],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "windows",
+  "phrase": "anything that cleans windows",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "windows",
+  "phrase": "all the detergents",
+  "wanted": [],
+  "found": [],
+  "exact": true
+ },
+ {
+  "part": "development",
+  "concept": "not_tomato",
+  "phrase": "everything that contains no tomato at all",
+  "wanted": [
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "found": [
+   "alphabet soup",
+   "butter",
+   "cream cheese",
+   "milk",
+   "orange juice"
+  ],
+  "exact": false
+ }
+]

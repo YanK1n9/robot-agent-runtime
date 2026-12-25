@@ -1,0 +1,73 @@
+{
+ "settings": {
+  "method": "none",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts",
+  "output": "runs/concepts/final/start.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "0",
+  "scenes": "2000",
+  "every": "0",
+  "test": "True",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 0,
+   "questions": 52,
+   "exact": 0.429,
+   "per_object": 0.839,
+   "inside": 0.964,
+   "verdict": 0.911,
+   "by_concept": {
+    "cereal": 0.0,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.0,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [],
+ "test": {
+  "questions": 306,
+  "exact": 0.34,
+  "per_object": 0.808,
+  "inside": 0.961,
+  "verdict": 0.918,
+  "by_concept": {
+   "bagel": 0.33,
+   "bicycle": 0.67,
+   "dairy": 0.0,
+   "dip": 0.61,
+   "drinks": 0.0,
+   "edible": 0.0,
+   "frying": 0.17,
+   "goldfish": 1.0,
+   "latte": 0.0,
+   "lunch": 0.17,
+   "music": 1.0,
+   "not_dairy": 0.0,
+   "not_drink": 0.0,
+   "pizza": 0.33,
+   "sauces": 0.83,
+   "solid": 0.0,
+   "vitamin": 0.67
+  }
+ },
+ "original_tasks": {
+  "questions": 400,
+  "exact": 1.0,
+  "inside": 0.975,
+  "verdict": 0.99
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "settings": {
+  "method": "sft",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts/train.json",
+  "output": "runs/concepts/pilot/sft.pt",
+  "steps": "150",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "0",
+  "scenes": "2000",
+  "every": "50",
+  "test": "False",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 50,
+   "questions": 52,
+   "exact": 0.464,
+   "per_object": 0.908,
+   "inside": 0.893,
+   "verdict": 0.946,
+   "by_concept": {
+    "cereal": 0.25,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.0,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  },
+  {
+   "step": 100,
+   "questions": 52,
+   "exact": 0.464,
+   "per_object": 0.911,
+   "inside": 0.875,
+   "verdict": 0.946,
+   "by_concept": {
+    "cereal": 0.25,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.0,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  },
+  {
+   "step": 150,
+   "questions": 52,
+   "exact": 0.464,
+   "per_object": 0.911,
+   "inside": 0.893,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.25,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.0,
+    "spreads": 0.0,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 268,
+   "imitation": 0.1262
+  },
+  {
+   "step": 20,
+   "seconds": 309,
+   "imitation": 0.0804
+  },
+  {
+   "step": 30,
+   "seconds": 350,
+   "imitation": 0.0652
+  },
+  {
+   "step": 40,
+   "seconds": 391,
+   "imitation": 0.0564
+  },
+  {
+   "step": 50,
+   "seconds": 431,
+   "imitation": 0.0504
+  },
+  {
+   "step": 60,
+   "seconds": 498,
+   "imitation": 0.0478
+  },
+  {
+   "step": 70,
+   "seconds": 540,
+   "imitation": 0.0401
+  },
+  {
+   "step": 80,
+   "seconds": 582,
+   "imitation": 0.0333
+  },
+  {
+   "step": 90,
+   "seconds": 623,
+   "imitation": 0.0347
+  },
+  {
+   "step": 100,
+   "seconds": 664,
+   "imitation": 0.0295
+  },
+  {
+   "step": 110,
+   "seconds": 731,
+   "imitation": 0.0314
+  },
+  {
+   "step": 120,
+   "seconds": 773,
+   "imitation": 0.0269
+  },
+  {
+   "step": 130,
+   "seconds": 815,
+   "imitation": 0.0335
+  },
+  {
+   "step": 140,
+   "seconds": 855,
+   "imitation": 0.0289
+  },
+  {
+   "step": 150,
+   "seconds": 896,
+   "imitation": 0.0286
+  }
+ ],
+ "phrases": 343
+}

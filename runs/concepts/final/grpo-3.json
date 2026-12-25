@@ -1,0 +1,315 @@
+{
+ "settings": {
+  "method": "grpo",
+  "model": "checkpoints/Qwen3-VL-2B-Instruct",
+  "adapter": "runs/checker/adapter-a.pt",
+  "data": "data/checker",
+  "concepts": "runs/concepts",
+  "output": "runs/concepts/final/grpo-3.pt",
+  "steps": "300",
+  "questions": "8",
+  "samples": "6",
+  "rate": "0.0001",
+  "weight": "1.0",
+  "batch": "2",
+  "seed": "3",
+  "scenes": "2000",
+  "every": "0",
+  "test": "True",
+  "memory_gb": "5.0"
+ },
+ "development": [
+  {
+   "step": 300,
+   "questions": 52,
+   "exact": 0.536,
+   "per_object": 0.934,
+   "inside": 0.929,
+   "verdict": 0.964,
+   "by_concept": {
+    "cereal": 0.38,
+    "fruit": 1.0,
+    "not_tomato": 0.0,
+    "popcorn": 0.25,
+    "spreads": 0.12,
+    "tomato": 1.0,
+    "windows": 1.0
+   }
+  }
+ ],
+ "log": [
+  {
+   "step": 10,
+   "seconds": 395,
+   "imitation": 0.001,
+   "reward": 0.5402,
+   "groups that differ": 0.5875,
+   "best is right": 0.125
+  },
+  {
+   "step": 20,
+   "seconds": 531,
+   "imitation": 0.0244,
+   "reward": 0.5382,
+   "groups that differ": 0.475,
+   "best is right": 0.1125
+  },
+  {
+   "step": 30,
+   "seconds": 653,
+   "imitation": 0.0111,
+   "reward": 0.6236,
+   "groups that differ": 0.225,
+   "best is right": 0.2375
+  },
+  {
+   "step": 40,
+   "seconds": 782,
+   "imitation": 0.0107,
+   "reward": 0.5676,
+   "groups that differ": 0.3,
+   "best is right": 0.125
+  },
+  {
+   "step": 50,
+   "seconds": 913,
+   "imitation": 0.0126,
+   "reward": 0.5783,
+   "groups that differ": 0.3875,
+   "best is right": 0.125
+  },
+  {
+   "step": 60,
+   "seconds": 1044,
+   "imitation": 0.0146,
+   "reward": 0.6065,
+   "groups that differ": 0.4125,
+   "best is right": 0.1875
+  },
+  {
+   "step": 70,
+   "seconds": 1168,
+   "imitation": 0.0611,
+   "reward": 0.5802,
+   "groups that differ": 0.4375,
+   "best is right": 0.1625
+  },
+  {
+   "step": 80,
+   "seconds": 1284,
+   "imitation": 0.0203,
+   "reward": 0.5826,
+   "groups that differ": 0.35,
+   "best is right": 0.1625
+  },
+  {
+   "step": 90,
+   "seconds": 1397,
+   "imitation": 0.0099,
+   "reward": 0.5927,
+   "groups that differ": 0.3625,
+   "best is right": 0.1625
+  },
+  {
+   "step": 100,
+   "seconds": 1501,
+   "imitation": 0.0142,
+   "reward": 0.6455,
+   "groups that differ": 0.2375,
+   "best is right": 0.2625
+  },
+  {
+   "step": 110,
+   "seconds": 1625,
+   "imitation": 0.0085,
+   "reward": 0.6211,
+   "groups that differ": 0.325,
+   "best is right": 0.225
+  },
+  {
+   "step": 120,
+   "seconds": 1743,
+   "imitation": 0.0095,
+   "reward": 0.6181,
+   "groups that differ": 0.3,
+   "best is right": 0.1875
+  },
+  {
+   "step": 130,
+   "seconds": 1865,
+   "imitation": 0.0077,
+   "reward": 0.655,
+   "groups that differ": 0.2625,
+   "best is right": 0.2875
+  },
+  {
+   "step": 140,
+   "seconds": 1994,
+   "imitation": 0.0048,
+   "reward": 0.6473,
+   "groups that differ": 0.4125,
+   "best is right": 0.25
+  },
+  {
+   "step": 150,
+   "seconds": 2112,
+   "imitation": 0.0076,
+   "reward": 0.663,
+   "groups that differ": 0.3125,
+   "best is right": 0.3125
+  },
+  {
+   "step": 160,
+   "seconds": 2232,
+   "imitation": 0.0133,
+   "reward": 0.6582,
+   "groups that differ": 0.35,
+   "best is right": 0.3
+  },
+  {
+   "step": 170,
+   "seconds": 2349,
+   "imitation": 0.0043,
+   "reward": 0.6686,
+   "groups that differ": 0.2125,
+   "best is right": 0.275
+  },
+  {
+   "step": 180,
+   "seconds": 2470,
+   "imitation": 0.0052,
+   "reward": 0.6785,
+   "groups that differ": 0.2125,
+   "best is right": 0.2875
+  },
+  {
+   "step": 190,
+   "seconds": 2594,
+   "imitation": 0.0065,
+   "reward": 0.6226,
+   "groups that differ": 0.225,
+   "best is right": 0.1625
+  },
+  {
+   "step": 200,
+   "seconds": 2716,
+   "imitation": 0.0051,
+   "reward": 0.6443,
+   "groups that differ": 0.1875,
+   "best is right": 0.2375
+  },
+  {
+   "step": 210,
+   "seconds": 2839,
+   "imitation": 0.0051,
+   "reward": 0.6403,
+   "groups that differ": 0.3,
+   "best is right": 0.2875
+  },
+  {
+   "step": 220,
+   "seconds": 2962,
+   "imitation": 0.0044,
+   "reward": 0.7066,
+   "groups that differ": 0.225,
+   "best is right": 0.3375
+  },
+  {
+   "step": 230,
+   "seconds": 3081,
+   "imitation": 0.0023,
+   "reward": 0.7013,
+   "groups that differ": 0.175,
+   "best is right": 0.3625
+  },
+  {
+   "step": 240,
+   "seconds": 3203,
+   "imitation": 0.0056,
+   "reward": 0.7,
+   "groups that differ": 0.225,
+   "best is right": 0.3375
+  },
+  {
+   "step": 250,
+   "seconds": 3302,
+   "imitation": 0.0019,
+   "reward": 0.6848,
+   "groups that differ": 0.2125,
+   "best is right": 0.325
+  },
+  {
+   "step": 260,
+   "seconds": 3416,
+   "imitation": 0.0063,
+   "reward": 0.7233,
+   "groups that differ": 0.2,
+   "best is right": 0.4125
+  },
+  {
+   "step": 270,
+   "seconds": 3531,
+   "imitation": 0.003,
+   "reward": 0.7034,
+   "groups that differ": 0.175,
+   "best is right": 0.3375
+  },
+  {
+   "step": 280,
+   "seconds": 3647,
+   "imitation": 0.003,
+   "reward": 0.7603,
+   "groups that differ": 0.2,
+   "best is right": 0.4625
+  },
+  {
+   "step": 290,
+   "seconds": 3764,
+   "imitation": 0.0068,
+   "reward": 0.7388,
+   "groups that differ": 0.1875,
+   "best is right": 0.4375
+  },
+  {
+   "step": 300,
+   "seconds": 3878,
+   "imitation": 0.0052,
+   "reward": 0.6701,
+   "groups that differ": 0.2625,
+   "best is right": 0.3125
+  }
+ ],
+ "phrases": 552,
+ "test": {
+  "questions": 306,
+  "exact": 0.529,
+  "per_object": 0.894,
+  "inside": 0.931,
+  "verdict": 0.961,
+  "by_concept": {
+   "bagel": 0.72,
+   "bicycle": 0.67,
+   "dairy": 0.0,
+   "dip": 0.39,
+   "drinks": 0.5,
+   "edible": 0.39,
+   "frying": 0.67,
+   "goldfish": 0.94,
+   "latte": 0.22,
+   "lunch": 0.0,
+   "music": 1.0,
+   "not_dairy": 0.28,
+   "not_drink": 0.67,
+   "pizza": 0.44,
+   "sauces": 1.0,
+   "solid": 0.33,
+   "vitamin": 0.78
+  }
+ },
+ "original_tasks": {
+  "questions": 400,
+  "exact": 0.993,
+  "inside": 0.968,
+  "verdict": 0.985
+ }
+}

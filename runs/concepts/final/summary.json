@@ -1,0 +1,327 @@
+{
+ "scores": {
+  "untuned": {
+   "blind_exact": 0.078,
+   "all_exact": 0.069,
+   "blind_per_object": 0.388,
+   "blind_inside": 0.159,
+   "blind_verdict": 0.637,
+   "by_concept": {
+    "drinks": 0.0,
+    "dairy": 0.0,
+    "latte": 0.06,
+    "bagel": 0.0,
+    "frying": 0.0,
+    "pizza": 0.0,
+    "dip": 0.0,
+    "vitamin": 0.0,
+    "lunch": 0.0,
+    "solid": 0.0,
+    "sauces": 0.0,
+    "bicycle": 0.17,
+    "goldfish": 0.0,
+    "music": 0.11,
+    "edible": 0.72,
+    "not_dairy": 0.11,
+    "not_drink": 0.0
+   },
+   "blind_exact_by_seed": [
+    0.078
+   ],
+   "original_tasks_exact": [
+    0.08
+   ]
+  },
+  "start": {
+   "blind_exact": 0.385,
+   "all_exact": 0.34,
+   "blind_per_object": 0.819,
+   "blind_inside": 0.967,
+   "blind_verdict": 0.915,
+   "by_concept": {
+    "drinks": 0.0,
+    "dairy": 0.0,
+    "latte": 0.0,
+    "bagel": 0.33,
+    "frying": 0.17,
+    "pizza": 0.33,
+    "dip": 0.61,
+    "vitamin": 0.67,
+    "lunch": 0.17,
+    "solid": 0.0,
+    "sauces": 0.83,
+    "bicycle": 0.67,
+    "goldfish": 1.0,
+    "music": 1.0,
+    "edible": 0.0,
+    "not_dairy": 0.0,
+    "not_drink": 0.0
+   },
+   "blind_exact_by_seed": [
+    0.385
+   ],
+   "original_tasks_exact": [
+    1.0
+   ]
+  },
+  "sft": {
+   "blind_exact": 0.596,
+   "all_exact": 0.581,
+   "blind_per_object": 0.913,
+   "blind_inside": 0.963,
+   "blind_verdict": 0.944,
+   "by_concept": {
+    "drinks": 0.46,
+    "dairy": 0.46,
+    "latte": 0.06,
+    "bagel": 0.2,
+    "frying": 0.69,
+    "pizza": 0.46,
+    "dip": 0.28,
+    "vitamin": 0.78,
+    "lunch": 0.43,
+    "solid": 0.52,
+    "sauces": 0.91,
+    "bicycle": 0.94,
+    "goldfish": 1.0,
+    "music": 1.0,
+    "edible": 0.7,
+    "not_dairy": 0.54,
+    "not_drink": 0.44
+   },
+   "blind_exact_by_seed": [
+    0.6,
+    0.544,
+    0.644
+   ],
+   "original_tasks_exact": [
+    1.0,
+    1.0,
+    0.998
+   ]
+  },
+  "opd": {
+   "blind_exact": 0.533,
+   "all_exact": 0.544,
+   "blind_per_object": 0.896,
+   "blind_inside": 0.949,
+   "blind_verdict": 0.938,
+   "by_concept": {
+    "drinks": 0.48,
+    "dairy": 0.76,
+    "latte": 0.19,
+    "bagel": 0.17,
+    "frying": 0.69,
+    "pizza": 0.39,
+    "dip": 0.06,
+    "vitamin": 0.69,
+    "lunch": 0.19,
+    "solid": 0.37,
+    "sauces": 1.0,
+    "bicycle": 0.89,
+    "goldfish": 1.0,
+    "music": 1.0,
+    "edible": 0.72,
+    "not_dairy": 0.46,
+    "not_drink": 0.2
+   },
+   "blind_exact_by_seed": [
+    0.548,
+    0.507,
+    0.544
+   ],
+   "original_tasks_exact": [
+    0.995,
+    0.998,
+    0.995
+   ]
+  },
+  "grpo": {
+   "blind_exact": 0.523,
+   "all_exact": 0.497,
+   "blind_per_object": 0.899,
+   "blind_inside": 0.938,
+   "blind_verdict": 0.94,
+   "by_concept": {
+    "drinks": 0.31,
+    "dairy": 0.28,
+    "latte": 0.07,
+    "bagel": 0.37,
+    "frying": 0.67,
+    "pizza": 0.35,
+    "dip": 0.24,
+    "vitamin": 0.72,
+    "lunch": 0.04,
+    "solid": 0.17,
+    "sauces": 0.89,
+    "bicycle": 0.76,
+    "goldfish": 0.91,
+    "music": 1.0,
+    "edible": 0.67,
+    "not_dairy": 0.35,
+    "not_drink": 0.65
+   },
+   "blind_exact_by_seed": [
+    0.467,
+    0.537,
+    0.567
+   ],
+   "original_tasks_exact": [
+    0.983,
+    0.988,
+    0.993
+   ]
+  },
+  "teacher": {
+   "blind_exact": 0.889,
+   "all_exact": 0.902,
+   "by_concept": {
+    "drinks": 1.0,
+    "dairy": 1.0,
+    "latte": 1.0,
+    "bagel": 1.0,
+    "frying": 1.0,
+    "pizza": 1.0,
+    "dip": 1.0,
+    "vitamin": 1.0,
+    "lunch": 0.33,
+    "solid": 0.67,
+    "sauces": 1.0,
+    "bicycle": 1.0,
+    "goldfish": 1.0,
+    "music": 0.67,
+    "edible": 1.0,
+    "not_dairy": 1.0,
+    "not_drink": 0.67
+   }
+  }
+ },
+ "comparisons": {
+  "grpo - start": {
+   "blind": {
+    "difference": 0.138,
+    "interval": [
+     0.002,
+     0.283
+    ],
+    "better": 11,
+    "worse": 3
+   },
+   "all": {
+    "difference": 0.157,
+    "interval": [
+     0.034,
+     0.284
+    ],
+    "better": 13,
+    "worse": 3
+   }
+  },
+  "sft - start": {
+   "blind": {
+    "difference": 0.211,
+    "interval": [
+     0.07,
+     0.349
+    ],
+    "better": 11,
+    "worse": 2
+   },
+   "all": {
+    "difference": 0.241,
+    "interval": [
+     0.11,
+     0.368
+    ],
+    "better": 13,
+    "worse": 2
+   }
+  },
+  "opd - start": {
+   "blind": {
+    "difference": 0.148,
+    "interval": [
+     -0.002,
+     0.295
+    ],
+    "better": 11,
+    "worse": 2
+   },
+   "all": {
+    "difference": 0.204,
+    "interval": [
+     0.05,
+     0.352
+    ],
+    "better": 13,
+    "worse": 2
+   }
+  },
+  "grpo - sft": {
+   "blind": {
+    "difference": -0.073,
+    "interval": [
+     -0.153,
+     0.004
+    ],
+    "better": 3,
+    "worse": 11
+   },
+   "all": {
+    "difference": -0.084,
+    "interval": [
+     -0.155,
+     -0.014
+    ],
+    "better": 3,
+    "worse": 13
+   }
+  },
+  "grpo - opd": {
+   "blind": {
+    "difference": -0.01,
+    "interval": [
+     -0.084,
+     0.08
+    ],
+    "better": 4,
+    "worse": 10
+   },
+   "all": {
+    "difference": -0.047,
+    "interval": [
+     -0.136,
+     0.047
+    ],
+    "better": 4,
+    "worse": 12
+   }
+  },
+  "opd - sft": {
+   "blind": {
+    "difference": -0.063,
+    "interval": [
+     -0.117,
+     -0.009
+    ],
+    "better": 3,
+    "worse": 9
+   },
+   "all": {
+    "difference": -0.037,
+    "interval": [
+     -0.099,
+     0.028
+    ],
+    "better": 5,
+    "worse": 9
+   }
+  }
+ },
+ "guardrail": {
+  "sft": -0.0007,
+  "opd": -0.004,
+  "grpo": -0.012
+ },
+ "primary_passed": true
+}
