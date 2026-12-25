@@ -1,0 +1,59 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object_swap",
+  "task": 3,
+  "state": -1,
+  "seed": 110000,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the chocolate pudding and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 185,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "chocolate_pudding_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "chocolate_pudding_1",
+    "finger_gap_cm": 4.6
+   },
+   "sim_step": 110
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 185
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 718,
+  "completion_tokens": 73,
+  "seconds": 45.93
+ },
+ "wall_seconds": 57.26,
+ "protocol_sha256": "421f19b74e2bfbb90d982cc83a2d81186843341998b2b6f1a1adb73c1f022b6b"
+}

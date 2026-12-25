@@ -1,0 +1,59 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object_swap",
+  "task": 9,
+  "state": 49,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the tomato sauce and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 186,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.4
+   },
+   "sim_step": 85
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 186
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 716,
+  "completion_tokens": 87,
+  "seconds": 72.24
+ },
+ "wall_seconds": 78.43,
+ "protocol_sha256": "bdcb5b912d7649e2c15218ced40233570288456249ab20d857be1877f0821718"
+}

@@ -87,3 +87,19 @@ def test_camera_pick_and_place_without_object_truth(monkeypatch):
         world.step([0, 0, 0, 0, 0, 0, -1])
     assert world._success()
     world.close()
+
+
+@pytest.mark.skipif("LIBERO_PRO" not in os.environ, reason="LIBERO_PRO is not set")
+def test_libero_pro_reads_the_changed_instruction_and_does_not_carry_the_carton_away():
+    world = World(Scenario("libero_object_task", 0, 0, sensor="camera"))
+    assert "alphabet soup" not in world.instruction      # the file is still named after the original task
+    world.close()
+    # In this layout the open finger sat in a ledge of the milk carton and lifted it out of the basket again.
+    world = World(Scenario("libero_object_swap", 6, -1, seed=110000, sensor="camera"))
+    skills = Skills(world)
+    skills.look()
+    assert skills.pick("milk_1").ok and skills.place("basket_1").ok
+    for _ in range(10):
+        world.step([0, 0, 0, 0, 0, 0, -1])
+    assert world._success()
+    world.close()

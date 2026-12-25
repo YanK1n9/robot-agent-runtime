@@ -1,0 +1,113 @@
+{
+ "frozen_on": "2026-12-26",
+ "question": "How does the agent with typed skills do on a public benchmark: the object suites of LIBERO-PRO with position and task perturbation?",
+ "benchmark": "LIBERO-PRO (arXiv 2510.03827), task files and initial states from huggingface.co/datasets/zhouxueyang/LIBERO-Pro at c86fc3b8293185a6f373677018ff3e37f8391602, see robot_agent/fetch_libero_pro.py",
+ "primary": "closed_full: success rate per suite over all 10 tasks and all 50 official initial states",
+ "secondary": [
+  "closed_full versus open_loop on the same scenes",
+  "success within the 280 control steps the benchmark allows learned policies"
+ ],
+ "success": "the official goal predicate, checked once, 10 steps after the agent has stopped; stricter than counting success at any step",
+ "not_tested": "The goal, spatial and long suites need drawers, a stove, bowls or plates, which the skills and the segmentation network do not cover. The object, language and environment perturbations are not run either.",
+ "differences_from_published_methods": [
+  "The segmentation network was trained on rendered scenes with the same object models; CaP-X and others use open-vocabulary perception",
+  "Two RGB-D cameras mounted by this project, with exact calibration, not the benchmark's own views",
+  "The skills were written for tabletop pick and place; learned policies and code-writing agents are more general"
+ ],
+ "development": "Only layouts drawn by this project with seeds 110000-110111 and 120000-120009; initial states 0 and 49 of tasks 0 and 6 were loaded once to test the loader, without running an agent. All episodes count, infrastructure failures are rerun.",
+ "model": "Qwen3-8B",
+ "seed": 0,
+ "states": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "tasks": {
+  "libero_object_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_object_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "arms": [
+  "open_loop",
+  "closed_full"
+ ],
+ "compare": [
+  [
+   "closed_full",
+   "open_loop"
+  ]
+ ],
+ "conditions": {
+  "camera": {
+   "sensor": "camera"
+  }
+ }
+}

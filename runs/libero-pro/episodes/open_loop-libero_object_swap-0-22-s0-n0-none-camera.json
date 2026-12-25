@@ -1,0 +1,59 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object_swap",
+  "task": 0,
+  "state": 22,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the alphabet soup and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 164,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.4
+   },
+   "sim_step": 75
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 164
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 712,
+  "completion_tokens": 70,
+  "seconds": 40.53
+ },
+ "wall_seconds": 52.09,
+ "protocol_sha256": "bdcb5b912d7649e2c15218ced40233570288456249ab20d857be1877f0821718"
+}

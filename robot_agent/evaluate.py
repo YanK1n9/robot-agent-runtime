@@ -47,9 +47,10 @@ def expand(protocol):
     for suite, tasks in protocol["tasks"].items():
         for task in tasks:
             for state in protocol["states"]:
-                for condition in protocol["conditions"].values():
-                    spec = dict(suite=suite, task=task, state=state, seed=protocol["seed"], **condition)
-                    jobs += [(arm, spec) for arm in protocol["arms"]]
+                for seed in protocol.get("seeds") or [protocol["seed"]]:
+                    for condition in protocol["conditions"].values():
+                        spec = dict(suite=suite, task=task, state=state, seed=seed, **condition)
+                        jobs += [(arm, spec) for arm in protocol["arms"]]
     return jobs
 
 

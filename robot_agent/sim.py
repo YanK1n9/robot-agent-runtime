@@ -11,6 +11,7 @@ model, the fault injector and the final evaluator.
 import contextlib
 import json
 import os
+import re
 import tempfile
 from dataclasses import asdict, dataclass
 from importlib import metadata
@@ -19,6 +20,9 @@ from pathlib import Path
 import numpy as np
 
 SETTLE_STEPS = 10
+LIBERO_PRO = ("libero_object_swap", "libero_object_task")      # see fetch_libero_pro.py
+PRO_TASKS = ("alphabet_soup", "bbq_sauce", "butter", "chocolate_pudding", "cream_cheese", "ketchup", "milk",
+             "orange_juice", "salad_dressing", "tomato_sauce")
 
 
 def configure_libero():
@@ -98,23 +102,31 @@ class World:
         import torch
 
         self.scenario = scenario
-        with contextlib.redirect_stdout(None):
-            suite = benchmark.get_benchmark_dict()[scenario.suite]()
-        spec = suite.get_task(scenario.task)
-        self.instruction = spec.language
-        folder = Path(get_libero_path("bddl_files")) / spec.problem_folder
+        if scenario.suite in LIBERO_PRO:
+            # The file names keep the original task; the perturbed instruction is only inside the file.
+            root, stem = Path(os.environ["LIBERO_PRO"]), f"pick_up_the_{PRO_TASKS[scenario.task]}_and_place_it_in_the_basket"
+            bddl = root / "bddl_files" / scenario.suite / f"{stem}.bddl"
+            initial = root / "init_files" / scenario.suite / f"{stem}.pruned_init"
+            self.instruction = re.search(r"\(:language ([^)]*)\)", bddl.read_text())[1].strip()
+        else:
+            with contextlib.redirect_stdout(None):
+                suite = benchmark.get_benchmark_dict()[scenario.suite]()
+            spec = suite.get_task(scenario.task)
+            self.instruction = spec.language
+            bddl = Path(get_libero_path("bddl_files")) / spec.problem_folder / spec.bddl_file
+            initial = Path(get_libero_path("init_states")) / spec.problem_folder / spec.init_states_file
         self._wrapper = ControlEnv(
-            bddl_file_name=str(folder / spec.bddl_file), horizon=100_000,
+            bddl_file_name=str(bddl), horizon=100_000,
             has_renderer=False, has_offscreen_renderer=False, use_camera_obs=False)
         self._wrapper.seed(scenario.seed)
+        if scenario.state < 0:      # a layout of our own, drawn from the regions in the task file; for development
+            np.random.seed(scenario.seed)
         self._wrapper.reset()
-        states = torch.load(
-            Path(get_libero_path("init_states")) / spec.problem_folder / spec.init_states_file,
-            weights_only=False)
-        self._wrapper.set_init_state(states[scenario.state])
+        if scenario.state >= 0:
+            self._wrapper.set_init_state(torch.load(initial, weights_only=False)[scenario.state])
         self._env = self._wrapper.env
         self._rng = np.random.default_rng(
-            [scenario.seed, scenario.task, scenario.state, int(scenario.noise_mm * 10)])
+            [scenario.seed, scenario.task, max(scenario.state, 0), int(scenario.noise_mm * 10)])
         self.sensor = scenario.sensor
         self._rig = None
         self._fault_used = False

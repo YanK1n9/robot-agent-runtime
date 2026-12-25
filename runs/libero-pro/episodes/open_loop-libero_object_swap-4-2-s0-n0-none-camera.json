@@ -1,0 +1,59 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_object_swap",
+  "task": 4,
+  "state": 2,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the cream cheese and place it in the basket",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 175,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 14
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.2
+   },
+   "sim_step": 94
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 175
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 712,
+  "completion_tokens": 71,
+  "seconds": 65.95
+ },
+ "wall_seconds": 72.14,
+ "protocol_sha256": "bdcb5b912d7649e2c15218ced40233570288456249ab20d857be1877f0821718"
+}

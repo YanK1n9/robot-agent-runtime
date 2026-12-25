@@ -1,0 +1,49 @@
+{
+ "purpose": "Development on layouts of our own, drawn from the regions in the LIBERO-PRO task files. The 50 official initial states are not touched.",
+ "model": "Qwen3-8B",
+ "seeds": [
+  110000,
+  110001,
+  110002,
+  110003,
+  110004
+ ],
+ "states": [
+  -1
+ ],
+ "tasks": {
+  "libero_object_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_object_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "arms": [
+  "open_loop",
+  "closed_full"
+ ],
+ "conditions": {
+  "camera": {
+   "sensor": "camera"
+  }
+ }
+}

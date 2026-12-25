@@ -200,6 +200,7 @@ class Skills:
             self._retreat(travel, OPEN)
             return fail("lost_object")
         self.arm.grip(OPEN)
+        self._shake_off()
         self._retreat(travel, OPEN)
         if self.extended:
             self._believe(name, spot, box.bottom + 0.01)
@@ -343,6 +344,12 @@ class Skills:
             if self.arm.move(goal, self.yaw, grip, tolerance=0.02, holding=bool(self.held)) == "lost":
                 self.held = None
                 grip = OPEN
+
+    def _shake_off(self):
+        """Shift the open hand a little to both sides. A finger can sit in a ledge of a carton and carry it up again."""
+        here, closing = self.world.proprio().position.copy(), np.array([-np.sin(self.yaw), np.cos(self.yaw), 0])
+        for shift in (0.01, -0.01):
+            self.arm.move(here + shift * closing, self.yaw, OPEN, force_limit=6, timeout=12)
 
     def _retreat(self, height, grip):
         x, y, z = self.world.proprio().position

@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 
 from .evaluate import expand
-from .sim import Scenario
+from .sim import LIBERO_PRO, PRO_TASKS, Scenario
 
 
 def wilson(hits, total, z=1.96):
@@ -117,6 +117,16 @@ def main():
     injected = Counter(e["fault"] for a in rows.values() for r in a.values() for e in r["faults"])
     report = dict(protocol_sha256=digest, table=table, comparisons=comparisons, by_suite=by_length,
                   faults_injected=injected)
+    if set(protocol["tasks"]) <= set(LIBERO_PRO):
+        report["by_task"] = {arm: {suite: {} for suite in protocol["tasks"]} for arm in protocol["arms"]}
+        for (suite, task, *_), arms in sorted(rows.items(), key=lambda item: item[0][:3]):
+            for arm, row in arms.items():
+                cell = report["by_task"][arm][suite].setdefault(PRO_TASKS[task], [0, 0])
+                cell[0] += row["success"]
+                cell[1] += 1
+        # The benchmark stops learned policies after 280 control steps. The skills have no such limit here.
+        report["within_280_steps"] = {arm: {suite: sum(a[arm]["success"] and a[arm]["sim_steps"] <= 280 for s, a in rows.items()
+                                                      if s[0] == suite) for suite in protocol["tasks"]} for arm in protocol["arms"]}
     if args.unbuildable:
         report["unbuildable"] = args.unbuildable
     (args.run / "report.json").write_text(json.dumps(report, indent=2) + "\n")

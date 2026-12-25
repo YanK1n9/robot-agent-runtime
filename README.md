@@ -2,11 +2,45 @@
 
 [![tests](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml/badge.svg)](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml)
 
-让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。
+让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。在公开基准 LIBERO-PRO 的物体套件上，1000 个官方场景全部成功，但这套题较简单，条件也与其他方法不同。
 
 ![物体中途掉落后，Agent 用相机重新定位并完成任务](media/camera-sheet.png)
 
 [演示视频](media/camera-dropped.mp4)：罐头在搬运中掉落，Agent 收到 `lost_object` 后重新观察，先放好另一件物品，再捡回罐头。右侧是两台相机的识别结果。
+
+## 公开基准：LIBERO-PRO 物体套件
+
+后面几轮实验用的都是自建任务或自加扰动。这一轮换成公开基准 [LIBERO-PRO](https://arxiv.org/abs/2510.03827)：它在 LIBERO 上打乱物体位置（Pos）或更换任务指令（Task），检验方法是否只记住了训练场景。
+
+**结果** Qwen3-8B，相机定位，20 个任务 × 50 个官方初始状态，每种方法 1000 回合，按官方判据评分，无基础设施故障。
+
+| 方法 | Pos | Task | 平均模型调用 | 平均控制步 |
+| --- | ---: | ---: | ---: | ---: |
+| 逐步决策（主要结果） | 500/500 | 500/500 | 3.8 | 198 |
+| 一次性计划 | 500/500 | 500/500 | 1.0 | 175 |
+
+- **满分说明这套题对本系统太简单** 它只要求抓一件物品放进篮子，没有扰动。闭环没有带来任何好处，还多花了模型调用。反馈的价值要看后面带扰动的实验。
+- **已核对满分不是评分漏洞** 另跑三组对照，各 80 回合：不动，成功 0；把别的物品放进篮子，成功 0；放对物品，成功 80。50 个初始状态互不相同，但同一任务内物体只移动约 3 厘米，所以有效的不同布局远少于 1000。
+- **都在官方步数内** 基准给策略模型的上限是 280 步。本实验没有强制这个上限，最长的一回合用了 237 步。
+- **试跑中修好一个缺陷** 牛奶盒顶部有台阶，手指张开后仍卡在里面，抬手时把盒子带出了篮子。在自己生成的布局上，修复前逐步决策成功 96/100，4 次失败都是这个原因。现在松手后先左右各移 1 厘米再抬起。
+
+**与已发表结果对照** 数字均来自各论文，条件不同，只能看量级。
+
+| 方法 | Pos | Task | 每任务回合 | 来源 |
+| --- | ---: | ---: | ---: | --- |
+| OpenVLA、π0 | 0% | 0% | 50 | [RHO](https://arxiv.org/abs/2606.16458) 转引 |
+| π0.5 | 17% | 1% | 50 | 同上 |
+| CaP-Agent0 | 21.8% | 18.2% | 50 | 同上，原文 [CaP-X](https://arxiv.org/abs/2603.22435) |
+| RHO | 12.2% | 37.2% | 50 | [RHO](https://arxiv.org/abs/2606.16458) |
+| RPent 27B，带记忆 | 85% | 93% | 10 | [AgenticRoboRL](https://arxiv.org/abs/2610.28589) |
+| RPent 9B，SFT + RL | 95% | 96% | 10 | 同上 |
+| RoboAuto | 两项平均 98.7% | | 50 | [RoboAuto](https://arxiv.org/abs/2610.36533) |
+
+**不能据此说本系统优于这些方法：**
+
+- 识别网络用同样的物体模型和场景渲染图训练过，还用了两台自行架设、标定准确的 RGB-D 相机，不是基准自带的视角。
+- 抓取和放置技能是人写的，专门针对桌面抓放。表中的策略模型和写代码的 Agent 要通用得多。
+- 只跑了物体套件的两种扰动。目标、空间和长任务套件需要开抽屉、开炉子、抓碗，现有技能做不了，没有测。这个套件也已接近饱和，已有多种方法达到 95% 以上。
 
 ## 放前核对：把错误拦在放进篮子之前
 
@@ -293,6 +327,16 @@ python -m robot_agent.evaluate runs/open-heldout --workers 28
 python -m robot_agent.score runs/open-heldout
 ```
 
+LIBERO-PRO：任务文件和初始状态从 [Hugging Face](https://huggingface.co/datasets/zhouxueyang/LIBERO-Pro) 下载（CC BY 4.0，本仓库不附带），下载后会核对摘要。沿用上面的环境变量和 Qwen3-8B 服务。
+
+```bash
+export LIBERO_PRO=data/libero-pro LLM_MODEL=Qwen3-8B
+python -m robot_agent.fetch_libero_pro $LIBERO_PRO
+python -m robot_agent.evaluate runs/libero-pro --workers 48
+python -m robot_agent.score runs/libero-pro
+python -m robot_agent.libero_pro_controls runs/libero-pro/controls.json
+```
+
 每次推送时，GitHub Actions 会运行不依赖仿真的测试，并重算所有报告。`test_sim.py` 和 `test_isaac.py` 需要仿真环境，只能手动运行。
 
 换用其他兼容 OpenAI 格式的服务时，设置 `LLM_BASE_URL`、`LLM_MODEL` 和 `LLM_API_KEY`，并把协议中的 `model` 改成同名。目前只实测过本地 Qwen3-8B 和 Qwen3-30B-A3B。
@@ -352,6 +396,8 @@ python -m robot_agent.concepts_report runs/concepts/final    # 从逐题答案�
 
 ### 证据
 
+LIBERO-PRO 证据：[协议](runs/libero-pro/protocol.json) · [报告](runs/libero-pro/report.json) · [逐回合记录](runs/libero-pro/episodes) · [负对照](runs/libero-pro/controls.json) · [代码摘要](runs/libero-pro/frozen.sha256) · [修复前的开发试跑](runs/libero-pro-dev)
+
 后训练对照证据：[协议](runs/concepts/protocol.json) · [汇总](runs/concepts/final/summary.json) · [逐题答案与训练曲线](runs/concepts/final) · [训练题](runs/concepts/train.json)和[补充训练题](runs/concepts/uses.json) · [老师成绩](runs/concepts/teacher.json) · [开发试跑](runs/concepts/development) · [权重摘要](runs/concepts/adapters.sha256)
 
 放前核对证据：[协议](runs/isaac-guard/protocol.json) · [报告](runs/isaac-guard/report.json) · [逐回合记录](runs/isaac-guard/episodes) · [代码摘要](runs/isaac-guard/frozen.sha256) · [开发试跑](runs/isaac-guard-dev)
@@ -378,7 +424,7 @@ Isaac Lab 证据：扰动恢复 [协议](runs/isaac-camera/protocol.json) · [�
 - **后训练对照** 类别只涉及 7 件物品，测试标签由开发本项目的 AI 助手手写，没有第二人核对。训练标签来自 30B，会带着它的错误。冻结前已看过老师在测试集上的成绩。三种方法共用一组参数，没有分别调优，因此不能推广为“SFT 总是更好”。
 - **未覆盖** 策略训练、双臂和力控装配。
 
-- **已知缺陷** 高盒（牛奶、橙汁）可能没有留在篮中，放置动作仍报告成功。
+- **已知缺陷** 高盒（牛奶、橙汁）可能没有留在篮中，放置动作仍报告成功。其中手指卡住盒顶台阶的情况已修复，并在 LIBERO 中验证；Isaac Lab 上还没有重测，放置后也仍不核对物体是否真的留下。
 
 运行记录：实验二在 400/624 回合时因进程池卡死而中断。之后只改了进程调度并续跑，协议、技能、提示词和评分代码未变，修改已附在代码摘要文件末尾。
 

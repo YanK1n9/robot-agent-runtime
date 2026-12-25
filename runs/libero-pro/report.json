@@ -1,0 +1,294 @@
+{
+  "protocol_sha256": "bdcb5b912d7649e2c15218ced40233570288456249ab20d857be1877f0821718",
+  "table": {
+    "open_loop": {
+      "camera": {
+        "success": 1000,
+        "episodes": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.996,
+          1.0
+        ],
+        "sim_steps": 175.4,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 1000
+        }
+      },
+      "all": {
+        "success": 1000,
+        "episodes": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.996,
+          1.0
+        ],
+        "sim_steps": 175.4,
+        "llm_calls": 1.0,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 1000
+        }
+      }
+    },
+    "closed_full": {
+      "camera": {
+        "success": 1000,
+        "episodes": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.996,
+          1.0
+        ],
+        "sim_steps": 197.9,
+        "llm_calls": 3.78,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 1000
+        }
+      },
+      "all": {
+        "success": 1000,
+        "episodes": 1000,
+        "rate": 1.0,
+        "ci95": [
+          0.996,
+          1.0
+        ],
+        "sim_steps": 197.9,
+        "llm_calls": 3.78,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 1000
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "all",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 1000,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "camera",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 1000,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    }
+  ],
+  "by_suite": {
+    "open_loop": {
+      "libero_object_swap": "500/500",
+      "libero_object_task": "500/500"
+    },
+    "closed_full": {
+      "libero_object_swap": "500/500",
+      "libero_object_task": "500/500"
+    }
+  },
+  "faults_injected": {},
+  "by_task": {
+    "open_loop": {
+      "libero_object_swap": {
+        "alphabet_soup": [
+          50,
+          50
+        ],
+        "bbq_sauce": [
+          50,
+          50
+        ],
+        "butter": [
+          50,
+          50
+        ],
+        "chocolate_pudding": [
+          50,
+          50
+        ],
+        "cream_cheese": [
+          50,
+          50
+        ],
+        "ketchup": [
+          50,
+          50
+        ],
+        "milk": [
+          50,
+          50
+        ],
+        "orange_juice": [
+          50,
+          50
+        ],
+        "salad_dressing": [
+          50,
+          50
+        ],
+        "tomato_sauce": [
+          50,
+          50
+        ]
+      },
+      "libero_object_task": {
+        "alphabet_soup": [
+          50,
+          50
+        ],
+        "bbq_sauce": [
+          50,
+          50
+        ],
+        "butter": [
+          50,
+          50
+        ],
+        "chocolate_pudding": [
+          50,
+          50
+        ],
+        "cream_cheese": [
+          50,
+          50
+        ],
+        "ketchup": [
+          50,
+          50
+        ],
+        "milk": [
+          50,
+          50
+        ],
+        "orange_juice": [
+          50,
+          50
+        ],
+        "salad_dressing": [
+          50,
+          50
+        ],
+        "tomato_sauce": [
+          50,
+          50
+        ]
+      }
+    },
+    "closed_full": {
+      "libero_object_swap": {
+        "alphabet_soup": [
+          50,
+          50
+        ],
+        "bbq_sauce": [
+          50,
+          50
+        ],
+        "butter": [
+          50,
+          50
+        ],
+        "chocolate_pudding": [
+          50,
+          50
+        ],
+        "cream_cheese": [
+          50,
+          50
+        ],
+        "ketchup": [
+          50,
+          50
+        ],
+        "milk": [
+          50,
+          50
+        ],
+        "orange_juice": [
+          50,
+          50
+        ],
+        "salad_dressing": [
+          50,
+          50
+        ],
+        "tomato_sauce": [
+          50,
+          50
+        ]
+      },
+      "libero_object_task": {
+        "alphabet_soup": [
+          50,
+          50
+        ],
+        "bbq_sauce": [
+          50,
+          50
+        ],
+        "butter": [
+          50,
+          50
+        ],
+        "chocolate_pudding": [
+          50,
+          50
+        ],
+        "cream_cheese": [
+          50,
+          50
+        ],
+        "ketchup": [
+          50,
+          50
+        ],
+        "milk": [
+          50,
+          50
+        ],
+        "orange_juice": [
+          50,
+          50
+        ],
+        "salad_dressing": [
+          50,
+          50
+        ],
+        "tomato_sauce": [
+          50,
+          50
+        ]
+      }
+    }
+  },
+  "within_280_steps": {
+    "open_loop": {
+      "libero_object_swap": 500,
+      "libero_object_task": 500
+    },
+    "closed_full": {
+      "libero_object_swap": 500,
+      "libero_object_task": 500
+    }
+  }
+}
