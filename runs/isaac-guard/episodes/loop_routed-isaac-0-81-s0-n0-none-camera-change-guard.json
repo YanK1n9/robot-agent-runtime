@@ -1,0 +1,129 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 81,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "guard"
+ },
+ "instruction": "Let's have the alphabet soup in the basket, together with the butter.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1",
+  "milk_1"
+ ],
+ "sim_steps": 345,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 172
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 252
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 321
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted yes | inside yes\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Let's have the alphabet soup in the basket, together with the butter.",
+     "Oh wait, rather than the butter, I'd take the milk."
+    ],
+    "readable": true
+   },
+   "sim_step": 345
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup and milk are in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 345
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 345,
+   "inside": [
+    "alphabet_soup_1",
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 4637,
+  "completion_tokens": 109,
+  "seconds": 623.37
+ },
+ "wall_seconds": 708.0,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

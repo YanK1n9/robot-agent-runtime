@@ -1,0 +1,77 @@
+{
+ "model": "Qwen3-30B-A3B",
+ "seed": 0,
+ "question": "Does checking an object before it is released into the basket, and not only when the agent says it is done, raise the success rate?",
+ "primary": "success of loop_guard versus loop over all five kinds",
+ "secondary": [
+  "loop_guard versus loop_routed: checking before each release versus only at the end",
+  "loop_routed versus loop",
+  "false completion claims for the same pairs; loop_guard may end as 'unresolved' after three failed checks, which is not a completion claim but counts as a failure"
+ ],
+ "notes": "Isaac Lab, camera perception. Follows runs/isaac-checker, where the end check found all wrong scenes but few could be repaired. All arms share one grasp fix made after that run: square boxes are held by their faces. So 'loop' and 'loop_routed' are not comparable with that run arm by arm. The tuned model (adapter-a) and the routing are unchanged. Layouts 80-89 and the 'guard' wording were never used before; the two semantic categories, the objects and the two object sets are the same as before. Developed on layouts 20-25 of task 1 with the 'test' wording. All failures count; scenes the generator cannot arrange are excluded for all arms. Infrastructure failures are rerun. Analysis is fixed in robot_agent/score.py.",
+ "states": [
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89
+ ],
+ "tasks": {
+  "isaac": [
+   0,
+   1
+  ]
+ },
+ "arms": [
+  "loop",
+  "loop_routed",
+  "loop_guard"
+ ],
+ "compare": [
+  [
+   "loop_guard",
+   "loop"
+  ],
+  [
+   "loop_guard",
+   "loop_routed"
+  ],
+  [
+   "loop_routed",
+   "loop"
+  ]
+ ],
+ "conditions": {
+  "semantic": {
+   "sensor": "camera",
+   "challenge": "semantic",
+   "wording": "guard"
+  },
+  "weigh": {
+   "sensor": "camera",
+   "challenge": "weigh",
+   "wording": "guard"
+  },
+  "change": {
+   "sensor": "camera",
+   "challenge": "change",
+   "wording": "guard"
+  },
+  "fallback": {
+   "sensor": "camera",
+   "challenge": "fallback",
+   "wording": "guard"
+  },
+  "blocked": {
+   "sensor": "camera",
+   "challenge": "blocked",
+   "wording": "guard"
+  }
+ },
+ "compare_false_claims": true
+}

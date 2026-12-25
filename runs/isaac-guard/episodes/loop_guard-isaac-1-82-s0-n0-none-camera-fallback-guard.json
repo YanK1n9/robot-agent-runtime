@@ -1,0 +1,141 @@
+{
+ "arm": "loop_guard",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 82,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "guard"
+ },
+ "instruction": "See if you can get the ketchup into the basket. Should it turn out to be impossible, settle for the tomato sauce.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 225,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 21
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 126
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside no",
+    "said": [
+     "See if you can get the ketchup into the basket. Should it turn out to be impossible, settle for the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 126
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 199
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside yes",
+    "problem": null,
+    "said": [
+     "See if you can get the ketchup into the basket. Should it turn out to be impossible, settle for the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 225
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The tomato sauce is in the basket; the ketchup was unreachable."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 225
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 225,
+   "inside": [
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6987,
+  "completion_tokens": 361,
+  "seconds": 971.77
+ },
+ "wall_seconds": 1122.02,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

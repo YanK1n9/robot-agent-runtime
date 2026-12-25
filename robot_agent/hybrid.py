@@ -217,9 +217,33 @@ def review(skills, chat, trace, check, said):
         f" Next steps: {'; '.join(steps)}. Call done after that."))
 
 
-def run_loop(skills, chat, check=None):
-    """The model decides after every single skill. `check` may send it back when it calls done."""
-    trace, invalid, rejections = Trace(), 0, 0
+def guard(skills, chat, trace, check, said):
+    """Before a release into the container: does the user want this object there?
+
+    An object lying low in the container cannot be taken out again, because the hand is wider
+    than the opening. So a wrong object has to be stopped before it goes in.
+    """
+    held = skills.held
+    text, verdict = check(skills, chat, said, checker.facts_of(trace.calls))
+    wrong = bool(verdict) and SPOKEN[held] not in verdict[0]
+    trace.calls.append(dict(tool="guard", arguments=dict(object=held), ok=not wrong, code="rejected" if wrong else "ok",
+                            data=dict(answer=text, said=list(said), readable=verdict is not None),
+                            sim_step=skills.world.steps))
+    if not wrong:
+        return None
+    wanted = ", ".join(sorted(verdict[0])) or "nothing"
+    return dict(ok=False, error="not_wanted", holding=held, detail=(
+        f"Not placed. An independent check found that the user does not want the {SPOKEN[held]} in the container."
+        f" Wanted there: {wanted}. Next step: put_down, then continue with what is wanted."))
+
+
+def run_loop(skills, chat, check=None, before=False):
+    """The model decides after every single skill. `check` may send it back when it calls done.
+
+    With `before` the check also runs before each release into the container, once per object, and
+    an episode that still fails the check in the end is reported as unresolved instead of done.
+    """
+    trace, invalid, rejections, stopped = Trace(), 0, 0, set()
     messages = begin(skills, chat, trace, LOOP)
     said = [skills.world.instruction]
     while len(trace.calls) < MAX_CALLS and invalid < 3:
@@ -239,11 +263,17 @@ def run_loop(skills, chat, check=None):
         else:
             problem = None
             if name == "done":
-                if check and rejections < MAX_REJECTIONS:
+                if check and (before or rejections < MAX_REJECTIONS):
                     problem = review(skills, chat, trace, check, said)
                     rejections += 1
-                if not problem:
-                    return finish(trace, skills, arguments)
+                if not problem or rejections > MAX_REJECTIONS:
+                    finish(trace, skills, arguments)
+                    trace.finished = "unresolved" if problem else "done"
+                    return trace
+            elif name == "place" and before and skills.held in SPOKEN and skills.held not in stopped:
+                problem = guard(skills, chat, trace, check, said)
+                if problem:
+                    stopped.add(skills.held)
             content = problem or execute(skills, trace, name, arguments).full()
             if name == "look":
                 content = dict(map=compact(content["objects"]))
@@ -303,5 +333,6 @@ ARMS = {
     "loop_self": lambda skills, chat: run_loop(skills, chat, self_check),
     "loop_tuned": lambda skills, chat: run_loop(skills, chat, photo_check),
     "loop_routed": lambda skills, chat: run_loop(skills, chat, routed_check),
+    "loop_guard": lambda skills, chat: run_loop(skills, chat, routed_check, before=True),
     "hybrid": run_hybrid,
 }

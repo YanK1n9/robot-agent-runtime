@@ -1,0 +1,123 @@
+{
+ "arm": "loop_guard",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 25,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the orange juice or the milk. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "orange_juice_1"
+ ],
+ "sim_steps": 198,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside no\ntomato sauce | wanted no | inside no",
+    "said": [
+     "Someone finished one of these two: the orange juice or the milk. Bring me the one that still has something in it, using the basket. The finished one stays on the table."
+    ],
+    "readable": true
+   },
+   "sim_step": 108
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 178
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted yes | inside yes\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "Someone finished one of these two: the orange juice or the milk. Bring me the one that still has something in it, using the basket. The finished one stays on the table."
+    ],
+    "readable": true
+   },
+   "sim_step": 198
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The orange juice, which still has something in it, was placed in the basket. The milk, which was finished, remains on the table."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 198
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 198,
+   "inside": [
+    "orange_juice_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3906,
+  "completion_tokens": 103,
+  "seconds": 302.68
+ },
+ "wall_seconds": 805.59,
+ "protocol_sha256": "cc8f94162af92ca9dc5d05f76201faf9927a897de94cf53487734b2c39ddd71f"
+}

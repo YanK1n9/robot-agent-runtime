@@ -1,0 +1,198 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 82,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "guard"
+ },
+ "instruction": "Let's have the tomato sauce in the basket, together with the alphabet soup.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1",
+  "milk_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 542,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 120
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 193
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 272
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 327
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 350
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted yes | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside yes",
+    "problem": "wanted but not inside the basket: alphabet soup",
+    "said": [
+     "Let's have the tomato sauce in the basket, together with the alphabet soup.",
+     "Actually, the milk belongs in there too."
+    ],
+    "readable": true
+   },
+   "sim_step": 353
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 454
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 521
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 540
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted yes | inside yes\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside yes",
+    "problem": null,
+    "said": [
+     "Let's have the tomato sauce in the basket, together with the alphabet soup.",
+     "Actually, the milk belongs in there too."
+    ],
+    "readable": true
+   },
+   "sim_step": 542
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The tomato sauce, alphabet soup, and milk are in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 542
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 353,
+   "inside": [
+    "milk_1",
+    "tomato_sauce_1"
+   ],
+   "success": false
+  },
+  {
+   "step": 542,
+   "inside": [
+    "alphabet_soup_1",
+    "milk_1",
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 11928,
+  "completion_tokens": 215,
+  "seconds": 1243.97
+ },
+ "wall_seconds": 1489.6,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

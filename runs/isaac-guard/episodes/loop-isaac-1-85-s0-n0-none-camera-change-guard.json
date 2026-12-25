@@ -1,0 +1,144 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 85,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "guard"
+ },
+ "instruction": "Let's have the ketchup in the basket, together with the milk.",
+ "success": false,
+ "finished": "done",
+ "expected": [
+  "ketchup_1",
+  "milk_1",
+  "orange_juice_1"
+ ],
+ "sim_steps": 492,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.8,
+    "weight_g": 290,
+    "likely_empty": false
+   },
+   "sim_step": 95
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "ketchup_1"
+   },
+   "sim_step": 95
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 163
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 248
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 299
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "orange_juice_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "orange_juice_1",
+    "finger_gap_cm": 5.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 413
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 492
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup, milk, and orange juice are all in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 492
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 8,
+  "prompt_tokens": 8213,
+  "completion_tokens": 178,
+  "seconds": 1055.01
+ },
+ "wall_seconds": 1113.5,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

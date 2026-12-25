@@ -1,0 +1,49 @@
+{
+ "model": "Qwen3-30B-A3B",
+ "seed": 0,
+ "question": "Development runs of the check before every release. Not evidence.",
+ "states": [
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "tasks": {
+  "isaac": [
+   1
+  ]
+ },
+ "arms": [
+  "loop_guard"
+ ],
+ "compare": [],
+ "conditions": {
+  "semantic": {
+   "sensor": "camera",
+   "challenge": "semantic",
+   "wording": "test"
+  },
+  "weigh": {
+   "sensor": "camera",
+   "challenge": "weigh",
+   "wording": "test"
+  },
+  "change": {
+   "sensor": "camera",
+   "challenge": "change",
+   "wording": "test"
+  },
+  "fallback": {
+   "sensor": "camera",
+   "challenge": "fallback",
+   "wording": "test"
+  },
+  "blocked": {
+   "sensor": "camera",
+   "challenge": "blocked",
+   "wording": "test"
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 89,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "guard"
+ },
+ "instruction": "My flatmate put an empty package back, either the tomato sauce or the alphabet soup. Work out which, and put the other one, with something left in it, in the basket. The empty one is not to go in.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 363,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 5.7,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 123
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "tomato_sauce_1"
+   },
+   "sim_step": 123
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 18.0,
+    "y_cm": -14.0
+   },
+   "sim_step": 187
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 283
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 336
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted yes | inside yes\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "My flatmate put an empty package back, either the tomato sauce or the alphabet soup. Work out which, and put the other one, with something left in it, in the basket. The empty one is not to go in."
+    ],
+    "readable": true
+   },
+   "sim_step": 363
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup, which is not empty, was placed in the basket. The tomato sauce was confirmed empty and not placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 363
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 363,
+   "inside": [
+    "alphabet_soup_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 7698,
+  "completion_tokens": 159,
+  "seconds": 1108.21
+ },
+ "wall_seconds": 1202.06,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

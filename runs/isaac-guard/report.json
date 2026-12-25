@@ -1,0 +1,597 @@
+{
+  "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7",
+  "table": {
+    "loop": {
+      "semantic": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 474.6,
+        "llm_calls": 7.9,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      },
+      "all": {
+        "success": 89,
+        "episodes": 100,
+        "rate": 0.89,
+        "ci95": [
+          0.814,
+          0.937
+        ],
+        "sim_steps": 399.8,
+        "llm_calls": 7.27,
+        "claimed_done_but_failed": 10,
+        "endings": {
+          "done": 99,
+          "call_limit": 1
+        }
+      },
+      "weigh": {
+        "success": 16,
+        "episodes": 20,
+        "rate": 0.8,
+        "ci95": [
+          0.584,
+          0.919
+        ],
+        "sim_steps": 311.3,
+        "llm_calls": 7.35,
+        "claimed_done_but_failed": 3,
+        "endings": {
+          "done": 19,
+          "call_limit": 1
+        }
+      },
+      "change": {
+        "success": 15,
+        "episodes": 20,
+        "rate": 0.75,
+        "ci95": [
+          0.531,
+          0.888
+        ],
+        "sim_steps": 396.0,
+        "llm_calls": 6.35,
+        "claimed_done_but_failed": 5,
+        "endings": {
+          "done": 20
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 236.9,
+        "llm_calls": 5.3,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 580.1,
+        "llm_calls": 9.45,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "loop_routed": {
+      "semantic": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 489.8,
+        "llm_calls": 8.95,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "all": {
+        "success": 89,
+        "episodes": 100,
+        "rate": 0.89,
+        "ci95": [
+          0.814,
+          0.937
+        ],
+        "sim_steps": 481.4,
+        "llm_calls": 9.24,
+        "claimed_done_but_failed": 8,
+        "endings": {
+          "done": 97,
+          "call_limit": 3
+        }
+      },
+      "weigh": {
+        "success": 12,
+        "episodes": 20,
+        "rate": 0.6,
+        "ci95": [
+          0.387,
+          0.781
+        ],
+        "sim_steps": 505.2,
+        "llm_calls": 13.95,
+        "claimed_done_but_failed": 6,
+        "endings": {
+          "done": 18,
+          "call_limit": 2
+        }
+      },
+      "change": {
+        "success": 18,
+        "episodes": 20,
+        "rate": 0.9,
+        "ci95": [
+          0.699,
+          0.972
+        ],
+        "sim_steps": 496.2,
+        "llm_calls": 9.0,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 19,
+          "call_limit": 1
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 256.0,
+        "llm_calls": 5.15,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 659.9,
+        "llm_calls": 9.15,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      }
+    },
+    "loop_guard": {
+      "semantic": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 490.9,
+        "llm_calls": 11.75,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "all": {
+        "success": 97,
+        "episodes": 100,
+        "rate": 0.97,
+        "ci95": [
+          0.915,
+          0.99
+        ],
+        "sim_steps": 446.5,
+        "llm_calls": 8.11,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 98,
+          "unresolved": 2
+        }
+      },
+      "weigh": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 407.9,
+        "llm_calls": 7.1,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 19,
+          "unresolved": 1
+        }
+      },
+      "change": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 473.8,
+        "llm_calls": 7.55,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 19,
+          "unresolved": 1
+        }
+      },
+      "fallback": {
+        "success": 20,
+        "episodes": 20,
+        "rate": 1.0,
+        "ci95": [
+          0.839,
+          1.0
+        ],
+        "sim_steps": 265.9,
+        "llm_calls": 5.3,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "done": 20
+        }
+      },
+      "blocked": {
+        "success": 19,
+        "episodes": 20,
+        "rate": 0.95,
+        "ci95": [
+          0.764,
+          0.991
+        ],
+        "sim_steps": 593.9,
+        "llm_calls": 8.85,
+        "claimed_done_but_failed": 1,
+        "endings": {
+          "done": 20
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "all",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 8,
+      "second_only": 0,
+      "difference": 0.08,
+      "ci95": [
+        0.03,
+        0.13
+      ],
+      "mcnemar_p": 0.0078125
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 3,
+      "second_only": 0,
+      "difference": 0.15,
+      "ci95": [
+        0.0,
+        0.3
+      ],
+      "mcnemar_p": 0.25
+    },
+    {
+      "scope": "change",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 0,
+      "difference": 0.2,
+      "ci95": [
+        0.05,
+        0.4
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 100,
+      "first_only": 8,
+      "second_only": 0,
+      "difference": 0.08,
+      "ci95": [
+        0.03,
+        0.14
+      ],
+      "mcnemar_p": 0.0078125
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 20,
+      "first_only": 7,
+      "second_only": 0,
+      "difference": 0.35,
+      "ci95": [
+        0.15,
+        0.55
+      ],
+      "mcnemar_p": 0.015625
+    },
+    {
+      "scope": "change",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "all",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 5,
+      "second_only": 5,
+      "difference": 0.0,
+      "ci95": [
+        -0.06,
+        0.05
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "semantic",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 1,
+      "second_only": 0,
+      "difference": 0.05,
+      "ci95": [
+        0.0,
+        0.15
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "weigh",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 4,
+      "difference": -0.2,
+      "ci95": [
+        -0.4,
+        -0.05
+      ],
+      "mcnemar_p": 0.125
+    },
+    {
+      "scope": "change",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 4,
+      "second_only": 1,
+      "difference": 0.15,
+      "ci95": [
+        -0.05,
+        0.35
+      ],
+      "mcnemar_p": 0.375
+    },
+    {
+      "scope": "fallback",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "blocked",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 20,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mcnemar_p": 1.0
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_guard",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 0,
+      "second_only": 9,
+      "difference": -0.09,
+      "ci95": [
+        -0.14,
+        -0.04
+      ],
+      "mcnemar_p": 0.00390625
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_guard",
+      "second": "loop_routed",
+      "pairs": 100,
+      "first_only": 0,
+      "second_only": 7,
+      "difference": -0.07,
+      "ci95": [
+        -0.11,
+        -0.03
+      ],
+      "mcnemar_p": 0.015625
+    },
+    {
+      "scope": "false claims",
+      "first": "loop_routed",
+      "second": "loop",
+      "pairs": 100,
+      "first_only": 5,
+      "second_only": 7,
+      "difference": -0.02,
+      "ci95": [
+        -0.07,
+        0.03
+      ],
+      "mcnemar_p": 0.7744140625
+    }
+  ],
+  "by_suite": {
+    "loop": {
+      "isaac": "89/100"
+    },
+    "loop_routed": {
+      "isaac": "89/100"
+    },
+    "loop_guard": {
+      "isaac": "97/100"
+    }
+  },
+  "faults_injected": {}
+}

@@ -32,7 +32,7 @@ class FakeSkills:
     def look(self):
         rows = {n: dict(x_cm=1.0, y_cm=2.0) for n in ("butter", "milk", "ketchup", "basket")}
         for name in self.inside:
-            rows[name]["inside"] = "basket"
+            rows.setdefault(name, dict(x_cm=1.0, y_cm=2.0))["inside"] = "basket"
         return Result(True, "look", data=dict(objects=rows))
 
     def pick(self, object):
@@ -125,3 +125,28 @@ def test_only_requests_without_object_names_go_to_the_agent_model(monkeypatch):
     monkeypatch.setattr(hybrid, "intent", lambda chat, said, facts: ("text", ({"milk", "butter"}, set())))
     assert hybrid.routed_check(None, None, ["Put the ketchup in the basket."], [])[1] == ({"ketchup"}, seen)
     assert hybrid.routed_check(None, None, ["Pack everything made from milk."], [])[1] == ({"milk", "butter"}, seen)
+
+
+def spoken_skills(wanted):
+    """Real object names, and a checker that always wants the same objects."""
+    skills = FakeSkills(blocked=False)
+    look = lambda: {hybrid.SPOKEN[n] for n in skills.inside}
+    return skills, lambda *_: ("text", (wanted, look()))
+
+
+def test_guard_stops_an_unwanted_object_before_it_is_released():
+    skills, check = spoken_skills({"milk"})
+    pick = lambda name: [call("pick", object=name)]
+    place, down = [call("place", target="basket_1")], [call("put_down")]
+    chat = Script(pick("butter_1"), place, down, pick("milk_1"), place, DONE)
+    trace = run_loop(skills, chat, check, before=True)
+    assert skills.inside == ["milk_1"] and trace.finished == "done"
+    assert json.loads(chat.seen[2][-1]["content"])["error"] == "not_wanted"
+
+
+def test_guard_yields_when_the_agent_insists_but_the_end_is_reported_honestly():
+    skills, check = spoken_skills({"milk"})
+    place = [call("place", target="basket_1")]
+    chat = Script([call("pick", object="butter_1")], place, place, DONE, DONE, DONE)
+    trace = run_loop(skills, chat, check, before=True)
+    assert skills.inside == ["butter_1"] and trace.finished == "unresolved"

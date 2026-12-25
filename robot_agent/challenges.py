@@ -48,6 +48,17 @@ WORDING = {
         swap="Hmm, on second thought, make it the {c} and not the {b}.",
         add="While you're at it, throw in the {c}.",
         cancel="Scratch the {a}. I'll only take the other."),
+    "guard": dict(      # new for the experiment that checks before every release
+        drinks="We're heading out for a picnic. Fill the basket with all the beverages you can see.",
+        dairy="I'm doing the shopping list by food group. First the dairy: every such item goes into the basket.",
+        blocked="It's just the {a} I'm after. Basket, please, and leave the rest where it is.",
+        weigh="My flatmate put an empty package back, either the {a} or the {b}. Work out which, and put the other "
+              "one, with something left in it, in the basket. The empty one is not to go in.",
+        fallback="See if you can get the {a} into the basket. Should it turn out to be impossible, settle for the {b}.",
+        change="Let's have the {a} in the basket, together with the {b}.",
+        swap="Oh wait, rather than the {b}, I'd take the {c}.",
+        add="Actually, the {c} belongs in there too.",
+        cancel="No need for the {a} any more. The other one stays on the list."),
 }
 
 

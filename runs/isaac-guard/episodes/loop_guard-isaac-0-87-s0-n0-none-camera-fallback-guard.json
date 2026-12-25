@@ -1,0 +1,123 @@
+{
+ "arm": "loop_guard",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 87,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "guard"
+ },
+ "instruction": "See if you can get the milk into the basket. Should it turn out to be impossible, settle for the orange juice.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "milk_1"
+ ],
+ "sim_steps": 223,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "milk_1",
+    "finger_gap_cm": 5.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 115
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "milk_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "said": [
+     "See if you can get the milk into the basket. Should it turn out to be impossible, settle for the orange juice."
+    ],
+    "readable": true
+   },
+   "sim_step": 115
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 199
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted yes | inside yes\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "See if you can get the milk into the basket. Should it turn out to be impossible, settle for the orange juice."
+    ],
+    "readable": true
+   },
+   "sim_step": 223
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The milk has been successfully placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 223
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 223,
+   "inside": [
+    "milk_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 3850,
+  "completion_tokens": 82,
+  "seconds": 465.66
+ },
+ "wall_seconds": 866.86,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

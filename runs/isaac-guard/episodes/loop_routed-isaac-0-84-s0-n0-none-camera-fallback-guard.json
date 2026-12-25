@@ -1,0 +1,117 @@
+{
+ "arm": "loop_routed",
+ "scenario": {
+  "suite": "isaac",
+  "task": 0,
+  "state": 84,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "fallback",
+  "wording": "guard"
+ },
+ "instruction": "See if you can get the cream cheese into the basket. Should it turn out to be impossible, settle for the ketchup.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "ketchup_1"
+ ],
+ "sim_steps": 177,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "ketchup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "ketchup_1",
+    "finger_gap_cm": 3.9,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 98
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 157
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted yes | inside yes\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted no | inside no",
+    "problem": null,
+    "said": [
+     "See if you can get the cream cheese into the basket. Should it turn out to be impossible, settle for the ketchup."
+    ],
+    "readable": true
+   },
+   "sim_step": 177
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The ketchup was placed in the basket as the cream cheese was unreachable."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 177
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 177,
+   "inside": [
+    "ketchup_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 4994,
+  "completion_tokens": 109,
+  "seconds": 514.13
+ },
+ "wall_seconds": 732.05,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

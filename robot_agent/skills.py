@@ -300,6 +300,7 @@ class Skills:
             closing = np.pi / 2 + turn          # the fingers close along world y at yaw 0
             relative = closing - item.axis
             width = abs(np.cos(relative)) * item.narrow + abs(np.sin(relative)) * item.long
+            edges = max(0.0, width - item.long)     # above zero when a square box would be held by two edges
             if item.long - item.narrow < 0.01:  # nearly round or square footprint
                 width = item.long
             if width > MAX_OPENING:
@@ -314,7 +315,7 @@ class Skills:
                            for offset, box, floor in boxes for other in others if other.top > floor),
                           default=1.0)
                 if gap > 0:
-                    cost = width + 0.01 * abs(turn) + 0.5 * abs(shift) - min(gap, 0.02)
+                    cost = width + 2 * edges + 0.01 * abs(turn) + 0.5 * abs(shift) - min(gap, 0.02)
                     options.append((cost, turn, tuple(point)))
         if not options:
             return None

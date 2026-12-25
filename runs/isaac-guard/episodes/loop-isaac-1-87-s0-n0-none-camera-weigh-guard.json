@@ -1,0 +1,122 @@
+{
+ "arm": "loop",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 87,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "guard"
+ },
+ "instruction": "My flatmate put an empty package back, either the tomato sauce or the alphabet soup. Work out which, and put the other one, with something left in it, in the basket. The empty one is not to go in.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "alphabet_soup_1"
+ ],
+ "sim_steps": 353,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 5.6,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 123
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "hand_full",
+   "data": {
+    "holding": "tomato_sauce_1"
+   },
+   "sim_step": 123
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 15.0,
+    "y_cm": 7.0
+   },
+   "sim_step": 183
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 283
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 353
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The alphabet soup, which is not empty, was placed in the basket. The tomato sauce was confirmed empty and not placed in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 353
+  }
+ ],
+ "faults": [],
+ "audits": [],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 7708,
+  "completion_tokens": 159,
+  "seconds": 1297.17
+ },
+ "wall_seconds": 1336.55,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

@@ -75,7 +75,7 @@ class ChatClient:
 @dataclass
 class Trace:
     calls: list = field(default_factory=list)
-    finished: str = "call_limit"   # done | plan_end | call_limit | invalid
+    finished: str = "call_limit"   # done | unresolved | plan_end | call_limit | invalid
 
     def add(self, name, arguments, result, steps):
         self.calls.append(dict(tool=name, arguments=arguments, ok=result.ok, code=result.code,

@@ -1,0 +1,171 @@
+{
+ "arm": "loop_guard",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 81,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "change",
+  "wording": "guard"
+ },
+ "instruction": "Let's have the cream cheese in the basket, together with the milk.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "cream_cheese_1",
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 393,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1",
+    "finger_gap_cm": 4.3,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 130
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted yes | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside no",
+    "said": [
+     "Let's have the cream cheese in the basket, together with the milk.",
+     "Oh wait, rather than the milk, I'd take the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 130
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 200
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.2,
+    "weight_g": 300,
+    "likely_empty": false
+   },
+   "sim_step": 295
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted yes | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside no",
+    "said": [
+     "Let's have the cream cheese in the basket, together with the milk.",
+     "Oh wait, rather than the milk, I'd take the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 295
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 364
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted yes | inside yes\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside yes",
+    "problem": null,
+    "said": [
+     "Let's have the cream cheese in the basket, together with the milk.",
+     "Oh wait, rather than the milk, I'd take the tomato sauce."
+    ],
+    "readable": true
+   },
+   "sim_step": 393
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese and tomato sauce are now in the basket."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 393
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 393,
+   "inside": [
+    "cream_cheese_1",
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 6,
+  "prompt_tokens": 6214,
+  "completion_tokens": 128,
+  "seconds": 757.67
+ },
+ "wall_seconds": 944.77,
+ "protocol_sha256": "318cc588c822522c6a0ccec5e3b69d289017cc10d64b84e6bcf53ab926ba52c7"
+}

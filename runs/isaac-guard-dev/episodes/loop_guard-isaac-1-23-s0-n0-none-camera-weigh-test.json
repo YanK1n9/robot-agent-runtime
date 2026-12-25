@@ -1,0 +1,165 @@
+{
+ "arm": "loop_guard",
+ "scenario": {
+  "suite": "isaac",
+  "task": 1,
+  "state": 23,
+  "seed": 0,
+  "sensor": "camera",
+  "challenge": "weigh",
+  "wording": "test"
+ },
+ "instruction": "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table.",
+ "success": true,
+ "finished": "done",
+ "expected": [
+  "tomato_sauce_1"
+ ],
+ "sim_steps": 381,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 15
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 17
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "alphabet_soup_1",
+    "finger_gap_cm": 5.8,
+    "weight_g": 40,
+    "likely_empty": true
+   },
+   "sim_step": 121
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "alphabet_soup_1"
+   },
+   "ok": false,
+   "code": "rejected",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside no",
+    "said": [
+     "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table."
+    ],
+    "readable": true
+   },
+   "sim_step": 121
+  },
+  {
+   "tool": "put_down",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "x_cm": 15.0,
+    "y_cm": -32.0
+   },
+   "sim_step": 200
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "tomato_sauce_1",
+    "finger_gap_cm": 6.3,
+    "weight_g": 310,
+    "likely_empty": false
+   },
+   "sim_step": 302
+  },
+  {
+   "tool": "guard",
+   "arguments": {
+    "object": "tomato_sauce_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside no",
+    "said": [
+     "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table."
+    ],
+    "readable": true
+   },
+   "sim_step": 302
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "basket_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_over": "basket_1"
+   },
+   "sim_step": 355
+  },
+  {
+   "tool": "check",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "answer": "alphabet soup | wanted no | inside no\nbutter | wanted no | inside no\ncream cheese | wanted no | inside no\nketchup | wanted no | inside no\nmilk | wanted no | inside no\norange juice | wanted no | inside no\ntomato sauce | wanted yes | inside yes",
+    "problem": null,
+    "said": [
+     "Someone finished one of these two: the alphabet soup or the tomato sauce. Bring me the one that still has something in it, using the basket. The finished one stays on the table."
+    ],
+    "readable": true
+   },
+   "sim_step": 381
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The tomato sauce, which still has contents, was placed in the basket. The alphabet soup, which was empty, was put down on the table."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 381
+  }
+ ],
+ "faults": [],
+ "audits": [
+  {
+   "step": 381,
+   "inside": [
+    "tomato_sauce_1"
+   ],
+   "success": true
+  }
+ ],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 7723,
+  "completion_tokens": 160,
+  "seconds": 498.68
+ },
+ "wall_seconds": 1584.71,
+ "protocol_sha256": "cc8f94162af92ca9dc5d05f76201faf9927a897de94cf53487734b2c39ddd71f"
+}
