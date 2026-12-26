@@ -23,6 +23,18 @@ SETTLE_STEPS = 10
 LIBERO_PRO = ("libero_object_swap", "libero_object_task")      # see fetch_libero_pro.py
 PRO_TASKS = ("alphabet_soup", "bbq_sauce", "butter", "chocolate_pudding", "cream_cheese", "ketchup", "milk",
              "orange_juice", "salad_dressing", "tomato_sauce")
+# The two suites with a table, a cabinet and a stove; tasks in alphabetical order of their files.
+TABLETOP = ("libero_goal_swap", "libero_goal_task", "libero_spatial_swap", "libero_spatial_task")
+PRO_FILES = dict(
+    object=[f"pick_up_the_{name}_and_place_it_in_the_basket" for name in PRO_TASKS],
+    goal=["open_the_middle_drawer_of_the_cabinet", "open_the_top_drawer_and_put_the_bowl_inside",
+          "push_the_plate_to_the_front_of_the_stove", "put_the_bowl_on_the_plate", "put_the_bowl_on_the_stove",
+          "put_the_bowl_on_top_of_the_cabinet", "put_the_cream_cheese_in_the_bowl", "put_the_wine_bottle_on_the_rack",
+          "put_the_wine_bottle_on_top_of_the_cabinet", "turn_on_the_stove"],
+    spatial=[f"pick_up_the_black_bowl_{where}_and_place_it_on_the_plate" for where in (
+        "between_the_plate_and_the_ramekin", "from_table_center", "in_the_top_drawer_of_the_wooden_cabinet",
+        "next_to_the_cookie_box", "next_to_the_plate", "next_to_the_ramekin", "on_the_cookie_box", "on_the_ramekin",
+        "on_the_stove", "on_the_wooden_cabinet")])
 
 
 def configure_libero():
@@ -102,9 +114,9 @@ class World:
         import torch
 
         self.scenario = scenario
-        if scenario.suite in LIBERO_PRO:
+        if scenario.suite in LIBERO_PRO + TABLETOP:
             # The file names keep the original task; the perturbed instruction is only inside the file.
-            root, stem = Path(os.environ["LIBERO_PRO"]), f"pick_up_the_{PRO_TASKS[scenario.task]}_and_place_it_in_the_basket"
+            root, stem = Path(os.environ["LIBERO_PRO"]), PRO_FILES[scenario.suite.split("_")[1]][scenario.task]
             bddl = root / "bddl_files" / scenario.suite / f"{stem}.bddl"
             initial = root / "init_files" / scenario.suite / f"{stem}.pruned_init"
             self.instruction = re.search(r"\(:language ([^)]*)\)", bddl.read_text())[1].strip()
@@ -175,8 +187,54 @@ class World:
             opening=float(np.abs(self._obs["robot0_gripper_qpos"]).sum()),
             force=np.array(self._env.robots[0].ee_force))
 
+    def arm_base(self):
+        """Where the arm is bolted down."""
+        return np.array(self._env.robots[0].base_pos)
+
+    def reach(self, position, rotation, start=None):
+        """Inverse kinematics on the arm's own model: remaining error, smallest joint margin, points on the forearm.
+
+        Only the arm's geometry and joint limits are used, nothing about the scene.
+        """
+        import mujoco
+        from scipy.spatial.transform import Rotation
+        robot, model = self._env.robots[0], self._env.sim.model._model
+        joints, dofs, site = robot._ref_joint_pos_indexes, robot._ref_joint_vel_indexes, robot.eef_site_id
+        if getattr(self, "_ghost", None) is None:
+            self._ghost = mujoco.MjData(model)
+        ghost = self._ghost
+        ghost.qpos[:] = model.qpos0
+        q = np.array(self._env.sim.data.qpos[joints] if start is None else start)
+        rest = np.array(robot.init_qpos)
+        limits = np.array([model.jnt_range[np.flatnonzero(model.jnt_qposadr == j)[0]] for j in joints])
+        spatial, turning = np.zeros((3, model.nv)), np.zeros((3, model.nv))
+        for _ in range(80):
+            ghost.qpos[joints] = q
+            mujoco.mj_kinematics(model, ghost)
+            mujoco.mj_comPos(model, ghost)
+            now = ghost.site_xmat[site].reshape(3, 3)
+            error = np.r_[np.asarray(position) - ghost.site_xpos[site], Rotation.from_matrix(rotation @ now.T).as_rotvec()]
+            mujoco.mj_jacSite(model, ghost, spatial, turning, site)
+            jacobian = np.vstack([spatial[:, dofs], turning[:, dofs]])
+            inverse = jacobian.T @ np.linalg.inv(jacobian @ jacobian.T + 1e-4 * np.eye(6))
+            step = inverse @ np.clip(error, -.15, .15) + (np.eye(7) - inverse @ jacobian) @ (.05 * (rest - q))
+            q = np.clip(q + np.clip(step, -.2, .2), limits[:, 0], limits[:, 1])
+        if getattr(self, "_shell", None) is None:      # vertices of the links that can touch furniture
+            self._shell = []
+            for geom in range(model.ngeom):
+                name = self._env.sim.model.geom_id2name(geom) or ""
+                if name in ("robot0_link5_collision", "robot0_link6_collision", "robot0_link7_collision"):
+                    mesh = model.geom_dataid[geom]
+                    first = model.mesh_vertadr[mesh]
+                    self._shell.append((geom, model.mesh_vert[first:first + model.mesh_vertnum[mesh]][::8].copy()))
+        mujoco.mj_kinematics(model, ghost)
+        body = np.concatenate([v @ ghost.geom_xmat[g].reshape(3, 3).T + ghost.geom_xpos[g] for g, v in self._shell])
+        return float(np.abs(error).max()), float(np.minimum(q - limits[:, 0], limits[:, 1] - q).min()), body
+
     def perceive(self):
         """One detection per movable object or container that the sensor can see."""
+        if self.scenario.suite in TABLETOP:
+            return self._perceive_tabletop()
         if self.sensor == "camera":
             return self._perceive_with_cameras()
         sigma = self.scenario.noise_mm / 1000
@@ -199,6 +257,25 @@ class World:
         masks = self._segmenter([frame.color for frame in frames])
         self.last_view = frames, masks       # kept for the demo video
         return perception.locate(frames, masks)
+
+    def _perceive_tabletop(self):
+        from . import perception, tabletop_perception as tabletop
+        if self._rig is None:
+            self._rig = perception.CameraRig(self._env.sim, self._rng, tabletop.TABLE)
+            if self.sensor == "camera":
+                self._segmenter = perception.Segmenter(
+                    os.environ.get("TABLETOP_SEGMENTER", "models/tabletop.pt"), tabletop.CLASSES)
+            else:      # perfect masks, only for developing the skills
+                self._classes = tabletop.lookup(self._env.sim)
+        if self.sensor == "camera":
+            frames = self._rig.capture(tabletop.VIEWS)
+            masks = self._segmenter([frame.color for frame in frames])
+        else:
+            pairs = self._rig.capture(tabletop.VIEWS, labels=True)
+            frames = [frame for frame, _ in pairs]
+            masks = [self._classes[np.where(ids[..., 1] == 5, ids[..., 0], -1)] for _, ids in pairs]
+        self.last_view = frames, masks
+        return tabletop.locate(frames, masks)
 
     def notify(self, phase, name):
         """Tell the fault injector which phase started. Returns nothing to the caller."""

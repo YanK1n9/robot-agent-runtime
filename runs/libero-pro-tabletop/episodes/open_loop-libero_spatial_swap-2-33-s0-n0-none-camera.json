@@ -1,0 +1,68 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 2,
+  "state": 33,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 200,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 93
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "plate_1"
+   },
+   "sim_step": 200
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1278,
+  "completion_tokens": 140,
+  "seconds": 87.42
+ },
+ "wall_seconds": 99.43,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

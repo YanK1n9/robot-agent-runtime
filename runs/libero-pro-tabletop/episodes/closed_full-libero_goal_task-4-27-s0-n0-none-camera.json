@@ -1,0 +1,134 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 4,
+  "state": 27,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the plate on the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 655,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 97
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 148
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 169
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 340
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 362
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 537
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 557
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 622
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "stove"
+   },
+   "sim_step": 655
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The plate is successfully placed on the stove."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 655
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 7,
+  "prompt_tokens": 10654,
+  "completion_tokens": 144,
+  "seconds": 350.79
+ },
+ "wall_seconds": 385.13,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

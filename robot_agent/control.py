@@ -32,7 +32,8 @@ class Arm:
              timeout=160):
         """Follow a straight line. Returns 'reached', 'contact', 'lost' or 'timeout'."""
         goal = np.asarray(goal, dtype=float)
-        rotation = Rotation.from_euler("z", yaw).as_matrix() @ DOWN
+        # `yaw` turns a hand that points straight down; a full rotation matrix is used as it is.
+        rotation = yaw if np.ndim(yaw) == 2 else Rotation.from_euler("z", yaw).as_matrix() @ DOWN
         state = self.world.proprio()
         reference, tare = state.position.copy(), None
         for tick in range(timeout):

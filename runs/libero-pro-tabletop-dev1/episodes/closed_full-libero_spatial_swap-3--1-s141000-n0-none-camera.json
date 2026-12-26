@@ -1,0 +1,76 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 3,
+  "state": -1,
+  "seed": 141000,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 219,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 102
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "plate_1"
+   },
+   "sim_step": 219
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The akita_black_bowl_2 has been placed on the plate_1."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 219
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 5959,
+  "completion_tokens": 168,
+  "seconds": 226.71
+ },
+ "wall_seconds": 241.71,
+ "protocol_sha256": "18f3173626f56487d1a642f0889fdee0fbe269582924176cbdb9682e03a80cba"
+}

@@ -1,0 +1,556 @@
+{
+  "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383",
+  "table": {
+    "closed_full": {
+      "camera": {
+        "success": 1945,
+        "episodes": 2000,
+        "rate": 0.973,
+        "ci95": [
+          0.964,
+          0.979
+        ],
+        "sim_steps": 236.1,
+        "llm_calls": 4.65,
+        "claimed_done_but_failed": 31,
+        "endings": {
+          "done": 1971,
+          "invalid": 10,
+          "call_limit": 18,
+          "crashed": 1
+        }
+      },
+      "all": {
+        "success": 1945,
+        "episodes": 2000,
+        "rate": 0.973,
+        "ci95": [
+          0.964,
+          0.979
+        ],
+        "sim_steps": 236.1,
+        "llm_calls": 4.65,
+        "claimed_done_but_failed": 31,
+        "endings": {
+          "done": 1971,
+          "invalid": 10,
+          "call_limit": 18,
+          "crashed": 1
+        }
+      }
+    },
+    "open_loop": {
+      "camera": {
+        "success": 1805,
+        "episodes": 2000,
+        "rate": 0.902,
+        "ci95": [
+          0.889,
+          0.915
+        ],
+        "sim_steps": 172.3,
+        "llm_calls": 1.51,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 2000
+        }
+      },
+      "all": {
+        "success": 1805,
+        "episodes": 2000,
+        "rate": 0.902,
+        "ci95": [
+          0.889,
+          0.915
+        ],
+        "sim_steps": 172.3,
+        "llm_calls": 1.51,
+        "claimed_done_but_failed": 0,
+        "endings": {
+          "plan_end": 2000
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "scope": "all",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 2000,
+      "first_only": 154,
+      "second_only": 14,
+      "difference": 0.07,
+      "ci95": [
+        0.057,
+        0.083
+      ],
+      "mcnemar_p": 5.506680125892977e-31
+    },
+    {
+      "scope": "camera",
+      "first": "closed_full",
+      "second": "open_loop",
+      "pairs": 2000,
+      "first_only": 154,
+      "second_only": 14,
+      "difference": 0.07,
+      "ci95": [
+        0.057,
+        0.083
+      ],
+      "mcnemar_p": 5.506680125892977e-31
+    }
+  ],
+  "by_suite": {
+    "closed_full": {
+      "libero_goal_swap": "490/500",
+      "libero_goal_task": "476/500",
+      "libero_spatial_swap": "487/500",
+      "libero_spatial_task": "492/500"
+    },
+    "open_loop": {
+      "libero_goal_swap": "439/500",
+      "libero_goal_task": "393/500",
+      "libero_spatial_swap": "479/500",
+      "libero_spatial_task": "494/500"
+    }
+  },
+  "faults_injected": {},
+  "by_task": {
+    "closed_full": {
+      "libero_goal_swap": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "instruction": "Open the middle layer of the drawer",
+          "success": 50,
+          "episodes": 50
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "instruction": "Open the top layer of the drawer and put the bowl inside",
+          "success": 50,
+          "episodes": 50
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "instruction": "Push the plate to the front of the stove",
+          "success": 43,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "instruction": "Put the bowl on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_stove": {
+          "instruction": "Put the bowl on the stove",
+          "success": 49,
+          "episodes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "instruction": "Put the bowl on the top of the drawer",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "instruction": "Put the cream cheese on the bowl",
+          "success": 48,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "instruction": "Put the wine bottle on the rack",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "instruction": "Put the wine bottle on the top of the drawer",
+          "success": 50,
+          "episodes": 50
+        },
+        "turn_on_the_stove": {
+          "instruction": "Turn on the stove",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_goal_task": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "instruction": "open the bottom drawer of the cabinet",
+          "success": 50,
+          "episodes": 50
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+          "success": 39,
+          "episodes": 50
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "instruction": "Push the cream cheese to the front of the stove",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "instruction": "Put the wine bottle on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_stove": {
+          "instruction": "Put the plate on the stove",
+          "success": 47,
+          "episodes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "instruction": "Put the plate on the top of the drawer",
+          "success": 41,
+          "episodes": 50
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "instruction": "put the wine bottle in the bowl",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "instruction": "Put the cream cheese on the rack",
+          "success": 49,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "instruction": "put the wine bottle in the bowl",
+          "success": 50,
+          "episodes": 50
+        },
+        "turn_on_the_stove": {
+          "instruction": "Turn off the stove",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_spatial_swap": {
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl from table center and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+          "success": 43,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+          "success": 46,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+          "success": 49,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+          "success": 49,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_spatial_task": {
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+          "success": 48,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+          "success": 47,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+          "success": 47,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        }
+      }
+    },
+    "open_loop": {
+      "libero_goal_swap": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "instruction": "Open the middle layer of the drawer",
+          "success": 0,
+          "episodes": 50
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "instruction": "Open the top layer of the drawer and put the bowl inside",
+          "success": 50,
+          "episodes": 50
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "instruction": "Push the plate to the front of the stove",
+          "success": 44,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "instruction": "Put the bowl on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_stove": {
+          "instruction": "Put the bowl on the stove",
+          "success": 48,
+          "episodes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "instruction": "Put the bowl on the top of the drawer",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "instruction": "Put the cream cheese on the bowl",
+          "success": 47,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "instruction": "Put the wine bottle on the rack",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "instruction": "Put the wine bottle on the top of the drawer",
+          "success": 50,
+          "episodes": 50
+        },
+        "turn_on_the_stove": {
+          "instruction": "Turn on the stove",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_goal_task": {
+        "open_the_middle_drawer_of_the_cabinet": {
+          "instruction": "open the bottom drawer of the cabinet",
+          "success": 0,
+          "episodes": 50
+        },
+        "open_the_top_drawer_and_put_the_bowl_inside": {
+          "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+          "success": 35,
+          "episodes": 50
+        },
+        "push_the_plate_to_the_front_of_the_stove": {
+          "instruction": "Push the cream cheese to the front of the stove",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_plate": {
+          "instruction": "Put the wine bottle on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_bowl_on_the_stove": {
+          "instruction": "Put the plate on the stove",
+          "success": 44,
+          "episodes": 50
+        },
+        "put_the_bowl_on_top_of_the_cabinet": {
+          "instruction": "Put the plate on the top of the drawer",
+          "success": 15,
+          "episodes": 50
+        },
+        "put_the_cream_cheese_in_the_bowl": {
+          "instruction": "put the wine bottle in the bowl",
+          "success": 50,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_the_rack": {
+          "instruction": "Put the cream cheese on the rack",
+          "success": 49,
+          "episodes": 50
+        },
+        "put_the_wine_bottle_on_top_of_the_cabinet": {
+          "instruction": "put the wine bottle in the bowl",
+          "success": 50,
+          "episodes": 50
+        },
+        "turn_on_the_stove": {
+          "instruction": "Turn off the stove",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_spatial_swap": {
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl from table center and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+          "success": 36,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+          "success": 46,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+          "success": 48,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+          "success": 49,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        }
+      },
+      "libero_spatial_task": {
+        "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+          "success": 48,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+          "success": 47,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+          "success": 49,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        },
+        "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate": {
+          "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+          "success": 50,
+          "episodes": 50
+        }
+      }
+    }
+  },
+  "within_step_limit": {
+    "closed_full": {
+      "libero_goal_swap": 241,
+      "libero_goal_task": 342,
+      "libero_spatial_swap": 425,
+      "libero_spatial_task": 489
+    },
+    "open_loop": {
+      "libero_goal_swap": 292,
+      "libero_goal_task": 358,
+      "libero_spatial_swap": 427,
+      "libero_spatial_task": 494
+    }
+  }
+}

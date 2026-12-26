@@ -1,0 +1,214 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 2,
+  "state": -1,
+  "seed": 141001,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+ "success": false,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 908,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 128
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 270
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 296
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 373
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 398
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 430
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 430
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 432
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 434
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 434
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 642
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 795
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 819
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 876
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 908
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The task could not be completed due to repeated motion timeouts while placing the akita_black_bowl_2 on the plate."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 908
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 18,
+  "prompt_tokens": 36852,
+  "completion_tokens": 425,
+  "seconds": 460.9
+ },
+ "wall_seconds": 501.9,
+ "protocol_sha256": "18f3173626f56487d1a642f0889fdee0fbe269582924176cbdb9682e03a80cba"
+}

@@ -1,0 +1,298 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 5,
+  "state": 29,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the plate on the top of the drawer",
+ "success": false,
+ "finished": "invalid",
+ "expected": null,
+ "sim_steps": 1646,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.8
+   },
+   "sim_step": 207
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 207
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 404
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 404
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 525
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.8
+   },
+   "sim_step": 714
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 714
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 835
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 1024
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 1024
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 1145
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 1334
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 1334
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 1455
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 1644
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 1644
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1646
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 1646
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 1646
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 1646
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 24,
+  "prompt_tokens": 46870,
+  "completion_tokens": 731,
+  "seconds": 986.53
+ },
+ "wall_seconds": 1034.65,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

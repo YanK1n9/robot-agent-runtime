@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 8,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the wine bottle on the top of the drawer",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 124,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "wine_bottle_1"
+   },
+   "sim_step": 67
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "on_top_of_cabinet"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "on_top_of_cabinet"
+   },
+   "sim_step": 124
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 914,
+  "completion_tokens": 45,
+  "seconds": 50.08
+ },
+ "wall_seconds": 58.63,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

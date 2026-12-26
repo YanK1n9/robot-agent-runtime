@@ -82,17 +82,17 @@ class Trace:
                                data=result.data if name != "look" else {}, sim_step=steps))
 
 
-def validate(call):
+def validate(call, known=ARGUMENTS):
     """Return (name, arguments), or raise ValueError with a message the model can act on."""
     name = call["function"]["name"]
-    if name not in ARGUMENTS:
-        raise ValueError(f"Unknown tool {name}. Use one of {sorted(ARGUMENTS)}.")
+    if name not in known:
+        raise ValueError(f"Unknown tool {name}. Use one of {sorted(known)}.")
     try:
         arguments = json.loads(call["function"]["arguments"] or "{}")
     except json.JSONDecodeError:
         raise ValueError("Arguments are not valid JSON.") from None
-    if not isinstance(arguments, dict) or set(arguments) != ARGUMENTS[name]:
-        raise ValueError(f"{name} takes exactly {sorted(ARGUMENTS[name])}.")
+    if not isinstance(arguments, dict) or set(arguments) != known[name]:
+        raise ValueError(f"{name} takes exactly {sorted(known[name])}.")
     return name, {key: str(value) for key, value in arguments.items()}
 
 

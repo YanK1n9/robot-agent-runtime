@@ -1,0 +1,95 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 0,
+  "state": -1,
+  "seed": 141001,
+  "sensor": "camera"
+ },
+ "instruction": "open the bottom drawer of the cabinet",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 424,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "bottom"
+   },
+   "ok": false,
+   "code": "path_blocked",
+   "data": {
+    "blocked_by": [
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 79
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 171
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "bottom"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "bottom",
+    "open_cm": 15.9
+   },
+   "sim_step": 424
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The bottom drawer of the cabinet is now open."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 424
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 5,
+  "prompt_tokens": 6424,
+  "completion_tokens": 107,
+  "seconds": 262.21
+ },
+ "wall_seconds": 282.71,
+ "protocol_sha256": "61e9081203cf0c9e3b48c903474575ae593ff7736335a6a184b4ed48c1ab9e03"
+}

@@ -1,0 +1,386 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 9,
+  "state": 38,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Turn on the stove",
+ "success": true,
+ "finished": "call_limit",
+ "expected": null,
+ "sim_steps": 1552,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "knob_slipped",
+   "data": {
+    "knob_turned_deg": -88
+   },
+   "sim_step": 490
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 492
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 494
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 686
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 739
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 739
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 791
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 791
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 845
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 845
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 894
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 894
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 948
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 948
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 995
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 995
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1041
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1041
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1087
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1087
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1133
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1133
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1179
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1179
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1225
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1225
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1271
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1271
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1317
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1317
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1363
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1363
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1409
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1409
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1455
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1455
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1501
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 1501
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1552
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 38,
+  "prompt_tokens": 116351,
+  "completion_tokens": 646,
+  "seconds": 1594.08
+ },
+ "wall_seconds": 1670.91,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

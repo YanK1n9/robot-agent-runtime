@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 2,
+  "state": 9,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Push the plate to the front of the stove",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 184,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 128
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove_front"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "stove_front"
+   },
+   "sim_step": 184
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 913,
+  "completion_tokens": 41,
+  "seconds": 41.85
+ },
+ "wall_seconds": 53.27,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

@@ -2,11 +2,54 @@
 
 [![tests](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml/badge.svg)](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml)
 
-让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。在公开基准 LIBERO-PRO 的物体套件上，1000 个官方场景全部成功，但这套题较简单，条件也与其他方法不同。
+让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。在公开基准 LIBERO-PRO 上，较难的目标和空间套件成功 1945/2000（97.3%），较简单的物体套件 1000/1000；识别网络和技能针对这些物体开发，条件与其他方法不同。
 
 ![物体中途掉落后，Agent 用相机重新定位并完成任务](media/camera-sheet.png)
 
 [演示视频](media/camera-dropped.mp4)：罐头在搬运中掉落，Agent 收到 `lost_object` 后重新观察，先放好另一件物品，再捡回罐头。右侧是两台相机的识别结果。
+
+## 公开基准：LIBERO-PRO 目标与空间套件
+
+物体套件（见下一节）对本系统太简单，这一轮换成更难的两个套件：开抽屉、转炉灶旋钮、抓碗和盘子、把酒瓶放上斜架，以及从两个相同的碗里找出指令所指的那一个。同样测打乱位置（Pos）和更换指令（Task）两种扰动。
+
+**结果** Qwen3-8B，三台相机定位，40 个任务 × 50 个官方初始状态，每种方法 2000 回合，按官方判据评分。
+
+| 方法 | 目标 Pos | 目标 Task | 空间 Pos | 空间 Task | 合计 | 平均控制步 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 逐步决策（主要结果） | 98.0% | 95.2% | 97.4% | 98.4% | 1945/2000 | 236 |
+| 一次性计划 | 87.8% | 78.6% | 95.8% | 98.8% | 1805/2000 | 172 |
+
+- **反馈有用，但收益集中** 配对比较 154 胜 14 负，差 7.0 个百分点（95% 区间 5.7–8.3）。其中 100 胜来自两个开抽屉任务：抽屉前总有东西挡路，一次性计划看不到这个报错，必然失败。去掉这两个任务后是 54 胜 14 负，成功 1845 对 1805（各 1900 回合）。空间套件的新指令上，闭环没有优势（492 对 494）。
+- **55 次失败** 最多的一类是大模型不照提示做：20 次始于抓取被挡，报错已写明要先移开哪件物体或关上抽屉，8B 模型却反复重试原动作。其余主要是盘子或碗滑落后抓不起来、碗或盘子放偏，以及认错该拿哪个碗。
+- **误报** 逐步决策有 31 回合失败却宣布完成，其中 8 回合的结束语承认了没做成。
+- **一次程序崩溃** 手里的碗在新地图中没被认出，放置技能报错退出。这是技能代码的缺陷，按失败计，没有重跑翻案。
+- **评测后发现的旋钮缺陷** 旋钮转过 90° 时角度读数会绕回，炉灶已打开，技能却报“没转到位”，自建布局上 30 次出现 9 次；关炉灶偶尔停在零点，官方要求略小于零，30 次失败 2 次。官方场景中这两个任务都是 50/50。为与冻结代码一致，没有修改。
+- **已核对评分** 三组对照各 160 回合：不动，成功 0；做同套件的另一个任务或拿另一个碗，成功 0；不经大模型、用脚本做对的任务，成功 157。
+- **步数超过策略模型的上限** 基准给策略模型的上限是目标 300 步、空间 220 步，本实验没有强制。只算上限内完成的，逐步决策四项为 48.2%、68.4%、85.0%、97.8%。
+
+**与已发表结果对照** 数字均来自各论文，条件不同，只能看量级。
+
+| 方法 | 目标 Pos | 目标 Task | 空间 Pos | 空间 Task |
+| --- | ---: | ---: | ---: | ---: |
+| π0.5 | 37.8% | 2.0% | 20.4% | 0.8% |
+| CaP-Agent0 | 25.6% | 16.8% | 11.8% | 14.0% |
+| RHO | 50.6% | 55.6% | 53.0% | 61.6% |
+| ASPIRE | 80.8% | 45.4% | 51.0% | 59.6% |
+| RoboAuto | 78.6% | 68.8% | 93.6% | 96.0% |
+
+均取自 [RoboAuto](https://arxiv.org/abs/2610.36533) 论文的表 7 和表 8，每任务 50 个测试场景。
+
+**不能据此说本系统优于这些方法：**
+
+- 识别网络用 7200 张同样物体和家具的渲染图训练过；三台深度相机自行架设，标定准确；物体高度和柜子尺寸是已知的。表中方法用通用的开放词汇识别，或直接看基准自带的画面。
+- 技能是针对这些物体和家具人写的，提示词也按这 40 条指令调过。开发只用自己生成的布局，但任务文件与测试相同。官方初始状态 0 曾渲染过一次查看场景，没有运行技能或 Agent。
+- 同一任务的 50 个初始状态差别不大，2000 回合不等于 2000 个不同布局。
+
+**开发中解决的主要问题**
+
+- 识别网络把深色柜面认成酒瓶，交并比只有 0.21–0.36。原因是训练图片总加噪声，推理图片没有；改为随机强度的噪声后升到 0.96。
+- 在两个相同的碗里，8B 模型常直接选 1 号。先单独问一次“指的是哪一个”，再做计划，80 道文字题答对从 57 提高到 78。
+- 拉开的抽屉会盖住下面的物体，所以加了关抽屉技能；动作失败后自动重新观察，把新地图和报错一起交给模型。
 
 ## 公开基准：LIBERO-PRO 物体套件
 
@@ -40,7 +83,7 @@
 
 - 识别网络用同样的物体模型和场景渲染图训练过，还用了两台自行架设、标定准确的 RGB-D 相机，不是基准自带的视角。
 - 抓取和放置技能是人写的，专门针对桌面抓放。表中的策略模型和写代码的 Agent 要通用得多。
-- 只跑了物体套件的两种扰动。目标、空间和长任务套件需要开抽屉、开炉子、抓碗，现有技能做不了，没有测。这个套件也已接近饱和，已有多种方法达到 95% 以上。
+- 这个套件已接近饱和，已有多种方法达到 95% 以上。更难的目标和空间套件见上一节；长任务套件没有测。
 
 ## 放前核对：把错误拦在放进篮子之前
 
@@ -260,6 +303,10 @@
                         │
                      challenges.py  开放任务的场景、指令和判据
 
+tabletop_agent.py       目标与空间套件的工具、提示词和指代确认
+tabletop.py             对应技能：抓边沿、开关抽屉、转旋钮、定点放置、斜架
+tabletop_perception.py  三台相机定位物体、柜子、抽屉、炉灶和酒架
+
 checker.py           完成检查的提问、答案解析和比对
 checker_data.py      在 Isaac Lab 中生成带标签的图片
 checker_train.py     LoRA 微调与离线评测；checker_server.py 提供推理服务
@@ -335,7 +382,16 @@ python -m robot_agent.fetch_libero_pro $LIBERO_PRO
 python -m robot_agent.evaluate runs/libero-pro --workers 48
 python -m robot_agent.score runs/libero-pro
 python -m robot_agent.libero_pro_controls runs/libero-pro/controls.json
+
+# 目标与空间套件（仓库已带识别网络权重；重新训练用前两行）
+python -m robot_agent.render_tabletop data/tabletop.npz
+python -m robot_agent.segmenter data/tabletop.npz models/tabletop.pt --tabletop --epochs 30 --crop 288 --background 1 --device cuda
+python -m robot_agent.evaluate runs/libero-pro-tabletop --workers 48
+python -m robot_agent.score runs/libero-pro-tabletop
+python -m robot_agent.tabletop_controls runs/libero-pro-tabletop/controls.json
 ```
+
+物体套件冻结时的代码是提交 `e236fcc`。
 
 每次推送时，GitHub Actions 会运行不依赖仿真的测试，并重算所有报告。`test_sim.py` 和 `test_isaac.py` 需要仿真环境，只能手动运行。
 
@@ -396,7 +452,9 @@ python -m robot_agent.concepts_report runs/concepts/final    # 从逐题答案�
 
 ### 证据
 
-LIBERO-PRO 证据：[协议](runs/libero-pro/protocol.json) · [报告](runs/libero-pro/report.json) · [逐回合记录](runs/libero-pro/episodes) · [负对照](runs/libero-pro/controls.json) · [代码摘要](runs/libero-pro/frozen.sha256) · [修复前的开发试跑](runs/libero-pro-dev)
+LIBERO-PRO 目标与空间套件证据：[协议](runs/libero-pro-tabletop/protocol.json) · [报告](runs/libero-pro-tabletop/report.json) · [逐回合记录](runs/libero-pro-tabletop/episodes) · [对照](runs/libero-pro-tabletop/controls.json) · [代码与权重摘要](runs/libero-pro-tabletop/frozen.sha256) · [网络测试](models/tabletop.json) · 开发试跑[第一轮](runs/libero-pro-tabletop-dev1)和[第二轮](runs/libero-pro-tabletop-dev2)
+
+LIBERO-PRO 物体套件证据：[协议](runs/libero-pro/protocol.json) · [报告](runs/libero-pro/report.json) · [逐回合记录](runs/libero-pro/episodes) · [负对照](runs/libero-pro/controls.json) · [代码摘要](runs/libero-pro/frozen.sha256) · [修复前的开发试跑](runs/libero-pro-dev)
 
 后训练对照证据：[协议](runs/concepts/protocol.json) · [汇总](runs/concepts/final/summary.json) · [逐题答案与训练曲线](runs/concepts/final) · [训练题](runs/concepts/train.json)和[补充训练题](runs/concepts/uses.json) · [老师成绩](runs/concepts/teacher.json) · [开发试跑](runs/concepts/development) · [权重摘要](runs/concepts/adapters.sha256)
 
@@ -416,7 +474,7 @@ Isaac Lab 证据：扰动恢复 [协议](runs/isaac-camera/protocol.json) · [�
 
 - **识别范围窄** 网络只认识训练过的 11 种物体，且每种只有一件；测试的物体和背景与训练相同，只是摆放不同。不能说明它能识别新物体或适应真实相机。相机标定视为准确。
 - **只在仿真中验证** 没有真机，接触和摩擦误差未评估。
-- **任务范围窄** 只有抓取、放入篮子和放回桌面。扰动只有三种，每回合最多一次；开放任务只有五类，语义类只有两种指令，场景只有两个。
+- **任务范围窄** 自建实验只有抓取、放入篮子和放回桌面；目标与空间套件另有抽屉、旋钮和定点放置，但技能依赖已知的物体高度和柜子尺寸。扰动只有三种，每回合最多一次；开放任务只有五类，语义类只有两种指令，场景只有两个。
 - **模型少** 前两组只测了 Qwen3-8B，第三组只测了 Qwen3-30B-A3B，均为每个场景一次、贪心解码、关闭思考模式。两者任务不同，不能比较模型大小的影响。
 - **反馈未细分** “失败原因”同时包含错误码、说明和测量值，没有分别测试哪一部分起作用。
 - **Isaac Lab 部分** 物理用 Newton 后端，没有用 PhysX，也没有安装 Isaac Sim。任务是按 LIBERO 重建的，成功判据由本项目实现，不是官方判据。只用了与 LIBERO-10 相同的三个物体组合；开发中另外三个含高盒或高瓶的组合经常因第二件叠在第一件上而失败。GPU 物理不能逐位复现。开放任务的指令说法已在实验三用过，只有布局是新的。

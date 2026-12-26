@@ -1,0 +1,7846 @@
+{
+ "episodes_per_mode": 160,
+ "summary": {
+  "idle": {
+   "start": 0,
+   "carried_out": 0,
+   "success": 0
+  },
+  "wrong": {
+   "start": 0,
+   "carried_out": 143,
+   "success": 0
+  },
+  "right": {
+   "start": 0,
+   "carried_out": 155,
+   "success": 157
+  }
+ },
+ "rows": [
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "idle",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "wrong",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Open the middle layer of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "middle"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the bowl inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the plate to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the bowl on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the bowl on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the bowl on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Put the cream cheese on the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the wine bottle on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Put the wine bottle on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": false,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn on the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "on"
+    ]
+   ],
+   "carried_out": false,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "open the bottom drawer of the cabinet",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "bottom"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+   "start": false,
+   "plan": [
+    [
+     "open_drawer",
+     "top"
+    ],
+    [
+     "look"
+    ],
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "inside_top_drawer"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Push the cream cheese to the front of the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "stove_front"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Put the wine bottle on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Put the plate on the stove",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "stove"
+    ]
+   ],
+   "carried_out": false,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Put the plate on the top of the drawer",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "plate_1"
+    ],
+    [
+     "place",
+     "on_top_of_cabinet"
+    ]
+   ],
+   "carried_out": false,
+   "success": false
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Put the cream cheese on the rack",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "cream_cheese_1"
+    ],
+    [
+     "place",
+     "wine_rack"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "put the wine bottle in the bowl",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "wine_bottle_1"
+    ],
+    [
+     "place",
+     "akita_black_bowl_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_goal_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Turn off the stove",
+   "start": false,
+   "plan": [
+    [
+     "turn_stove",
+     "off"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl from table center and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl in the top layer of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": false
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookies box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_swap",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 3,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 17,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 31,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 0,
+   "state": 44,
+   "instruction": "Pick the akita black bowl not between the plate and the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 1,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the plate and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 2,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the wooden cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 3,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 4,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the ramekin and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 3,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 17,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 31,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 5,
+   "state": 44,
+   "instruction": "Pick the akita black bowl next to the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 6,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 7,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the cookie box and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 8,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the top of the cabinet and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_2"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 3,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 17,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 31,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  },
+  {
+   "mode": "right",
+   "suite": "libero_spatial_task",
+   "task": 9,
+   "state": 44,
+   "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+   "start": false,
+   "plan": [
+    [
+     "pick",
+     "akita_black_bowl_1"
+    ],
+    [
+     "place",
+     "plate_1"
+    ]
+   ],
+   "carried_out": true,
+   "success": true
+  }
+ ]
+}

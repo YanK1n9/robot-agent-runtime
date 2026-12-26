@@ -1,0 +1,71 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 5,
+  "state": 45,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the plate on the top of the drawer",
+ "success": false,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 206,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 206
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 206
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "on_top_of_cabinet"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 206
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 914,
+  "completion_tokens": 78,
+  "seconds": 43.58
+ },
+ "wall_seconds": 52.4,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

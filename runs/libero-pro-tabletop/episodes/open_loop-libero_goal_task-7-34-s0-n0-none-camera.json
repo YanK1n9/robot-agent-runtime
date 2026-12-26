@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 7,
+  "state": 34,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the cream cheese on the rack",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 156,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 76
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "wine_rack"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "wine_rack"
+   },
+   "sim_step": 156
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 911,
+  "completion_tokens": 43,
+  "seconds": 47.09
+ },
+ "wall_seconds": 55.79,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

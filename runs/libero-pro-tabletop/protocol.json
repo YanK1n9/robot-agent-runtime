@@ -1,0 +1,137 @@
+{
+ "frozen_on": "2026-12-26",
+ "question": "Do typed skills with structured errors also carry the agent through the harder LIBERO-PRO suites (goal and spatial, position and task perturbation), and does feedback help there?",
+ "benchmark": "LIBERO-PRO (arXiv 2510.03827), task files and initial states from huggingface.co/datasets/zhouxueyang/LIBERO-Pro at c86fc3b8293185a6f373677018ff3e37f8391602, see robot_agent/fetch_libero_pro.py",
+ "primary": "closed_full: success rate per suite over all 10 tasks and all 50 official initial states",
+ "secondary": [
+  "closed_full versus open_loop on the same scenes",
+  "success within the control steps the benchmark allows learned policies: 300 for goal, 220 for spatial; the limit is not enforced here"
+ ],
+ "success": "the official goal predicate, checked once, 10 steps after the agent has stopped; stricter than counting success at any step",
+ "differences_from_published_methods": [
+  "The segmentation network was trained on 7200 rendered pictures of the same object models and furniture in layouts of our own",
+  "Three RGB-D cameras mounted by this project, with exact calibration, not the benchmark's own views",
+  "Known object heights and cabinet dimensions; the robot's own kinematic model",
+  "The skills were written by hand for these objects and this furniture, and the prompt was adjusted on the instructions of these 40 tasks; learned policies and code-writing agents are more general"
+ ],
+ "development": "Task files of all 40 tasks were used with layouts drawn by this project (state -1, seeds 130000-143003). Official initial state 0 of all 40 tasks was rendered once to look at the scenes, without running skills or an agent. All episodes count, infrastructure failures are rerun.",
+ "model": "Qwen3-8B",
+ "seed": 0,
+ "states": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "tasks": {
+  "libero_goal_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_goal_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_spatial_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_spatial_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "arms": [
+  "closed_full",
+  "open_loop"
+ ],
+ "compare": [
+  [
+   "closed_full",
+   "open_loop"
+  ]
+ ],
+ "conditions": {
+  "camera": {
+   "sensor": "camera"
+  }
+ }
+}

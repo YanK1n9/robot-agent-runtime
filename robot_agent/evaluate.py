@@ -9,10 +9,11 @@ import traceback
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
-from . import agent, hybrid
+from . import agent, hybrid, tabletop_agent
 from .agent import ChatClient
-from .sim import Scenario, World, configure_libero
+from .sim import TABLETOP, Scenario, World, configure_libero
 from .skills import Skills
+from .tabletop import TabletopSkills
 
 ARMS = {**agent.ARMS, **hybrid.ARMS}
 
@@ -24,8 +25,12 @@ def episode(job):
     try:
         configure_libero()
         world = World(Scenario(**spec))
-        skills, chat = Skills(world), ChatClient()
-        trace = ARMS[arm](skills, chat)
+        chat = ChatClient()
+        if spec["suite"] in TABLETOP:
+            skills, arms = TabletopSkills(world), tabletop_agent.ARMS
+        else:
+            skills, arms = Skills(world), ARMS
+        trace = arms[arm](skills, chat)
         policy_steps = world.steps
         for _ in range(10):  # let released objects settle before scoring
             world.step([0, 0, 0, 0, 0, 0, -1.0])

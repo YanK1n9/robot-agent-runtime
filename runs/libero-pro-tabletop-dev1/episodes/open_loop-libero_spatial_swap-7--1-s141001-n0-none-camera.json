@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 7,
+  "state": -1,
+  "seed": 141001,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the akita black bowl on the ramekin and place it on the plate",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 130,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 73
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "plate_1"
+   },
+   "sim_step": 130
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 1201,
+  "completion_tokens": 110,
+  "seconds": 119.42
+ },
+ "wall_seconds": 129.83,
+ "protocol_sha256": "18f3173626f56487d1a642f0889fdee0fbe269582924176cbdb9682e03a80cba"
+}

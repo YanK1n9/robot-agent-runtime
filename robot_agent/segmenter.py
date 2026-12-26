@@ -42,13 +42,14 @@ def augment(x):
     gain = torch.empty(n, 3, 1, 1, device=device).uniform_(.85, 1.15)
     exposure = torch.empty(n, 1, 1, 1, device=device).uniform_(.7, 1.35)
     gamma = torch.empty(n, 1, 1, 1, device=device).uniform_(.8, 1.25)
-    return ((x * gain * exposure).clamp(1e-4, 1) ** gamma + .02 * torch.randn_like(x)).clamp(0, 1)
+    noise = torch.empty(n, 1, 1, 1, device=device).uniform_(0, .02)      # down to none: a clean dark surface is an input too
+    return ((x * gain * exposure).clamp(1e-4, 1) ** gamma + noise * torch.randn_like(x)).clamp(0, 1)
 
 
-def scores(confusion):
+def scores(confusion, classes=CLASSES):
     hit = np.diag(confusion)
     iou = hit / np.maximum(1, confusion.sum(0) + confusion.sum(1) - hit)
-    return {name: round(float(v), 3) for name, v in zip(("background", *CLASSES), iou)}
+    return {name: round(float(v), 3) for name, v in zip(("background", *classes), iou)}
 
 
 def main():
@@ -59,17 +60,21 @@ def main():
     parser.add_argument("--batch", type=int, default=16)
     parser.add_argument("--crop", type=int, default=224)
     parser.add_argument("--device", default="cpu")
+    parser.add_argument("--background", type=float, default=.3, help="weight of background pixels in the loss")
+    parser.add_argument("--tabletop", action="store_true", help="use the classes of tabletop_perception.py")
     args = parser.parse_args()
-    device = args.device
+    device, classes = args.device, CLASSES
+    if args.tabletop:
+        from .tabletop_perception import CLASSES as classes
     torch.manual_seed(0)
     torch.backends.cudnn.benchmark = True
     data = np.load(args.data)
     images, masks = torch.from_numpy(data["images"]), torch.from_numpy(data["masks"])
     held = torch.from_numpy(data["job"] % 10 == 9)      # whole rendering jobs, not single images
     train, test = (~held).nonzero()[:, 0], held.nonzero()[:, 0]
-    model = UNet(len(CLASSES) + 1).to(device, memory_format=torch.channels_last)
-    weight = torch.ones(len(CLASSES) + 1).to(device)
-    weight[0] = .3
+    model = UNet(len(classes) + 1).to(device, memory_format=torch.channels_last)
+    weight = torch.ones(len(classes) + 1).to(device)
+    weight[0] = args.background
     steps = args.epochs * (len(train) // args.batch)
     optimizer = torch.optim.AdamW(model.parameters(), 2e-3, weight_decay=1e-4)
     schedule = torch.optim.lr_scheduler.OneCycleLR(optimizer, 3e-3, total_steps=steps)
@@ -98,7 +103,7 @@ def main():
         print(f"epoch {epoch + 1} loss {total / (len(order) // args.batch):.4f} {time.time() - start:.0f}s",
               flush=True)
     model.eval().float()
-    n = len(CLASSES) + 1
+    n = len(classes) + 1
     confusion = np.zeros((n, n), int)
     with torch.inference_mode():
         for i in range(0, len(test), args.batch):
@@ -107,7 +112,7 @@ def main():
             confusion += torch.bincount((y * n + pred).ravel(), minlength=n * n).view(n, n).cpu().numpy()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     torch.save({k: v.cpu() for k, v in model.state_dict().items()}, args.output)
-    report = dict(train_images=len(train), test_images=len(test), epochs=args.epochs, iou=scores(confusion))
+    report = dict(train_images=len(train), test_images=len(test), epochs=args.epochs, iou=scores(confusion, classes))
     args.output.with_suffix(".json").write_text(json.dumps(report, indent=2))
     print(report)
 

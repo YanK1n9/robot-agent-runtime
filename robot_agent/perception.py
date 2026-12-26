@@ -145,11 +145,11 @@ def locate(frames, masks):
 class Segmenter:
     """Per-pixel object classes for a list of colour images."""
 
-    def __init__(self, path):
+    def __init__(self, path, classes=CLASSES):
         import torch
         from .segmenter import UNet
         self.torch = torch
-        self.model = UNet(len(CLASSES) + 1)
+        self.model = UNet(len(classes) + 1)
         self.model.load_state_dict(torch.load(path, map_location="cpu", weights_only=True))
         self.model.eval()
 

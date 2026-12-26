@@ -1,0 +1,68 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 2,
+  "state": -1,
+  "seed": 141000,
+  "sensor": "camera"
+ },
+ "instruction": "Push the cream cheese to the front of the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 103,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 74
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove_front"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "stove_front"
+   },
+   "sim_step": 103
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese has been pushed to the front of the stove."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 103
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 3,
+  "prompt_tokens": 3492,
+  "completion_tokens": 72,
+  "seconds": 90.07
+ },
+ "wall_seconds": 97.2,
+ "protocol_sha256": "18f3173626f56487d1a642f0889fdee0fbe269582924176cbdb9682e03a80cba"
+}

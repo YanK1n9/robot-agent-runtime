@@ -1,0 +1,81 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 1,
+  "state": 33,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 328,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 206
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 263
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "inside_top_drawer"
+   },
+   "sim_step": 328
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese is placed inside the top drawer of the cabinet."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 328
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 4986,
+  "completion_tokens": 91,
+  "seconds": 202.26
+ },
+ "wall_seconds": 214.03,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

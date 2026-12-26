@@ -1,0 +1,76 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 9,
+  "state": 1,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Turn on the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 660,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": false,
+   "code": "knob_slipped",
+   "data": {
+    "knob_turned_deg": -79
+   },
+   "sim_step": 492
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 494
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "on"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "turned": "on"
+   },
+   "sim_step": 660
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The stove is now turned on."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 660
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 3,
+  "prompt_tokens": 3888,
+  "completion_tokens": 64,
+  "seconds": 132.94
+ },
+ "wall_seconds": 155.62,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

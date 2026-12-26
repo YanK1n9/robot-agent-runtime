@@ -1,0 +1,58 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 6,
+  "state": -1,
+  "seed": 141001,
+  "sensor": "camera"
+ },
+ "instruction": "put the wine bottle in the bowl",
+ "success": true,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 99,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "wine_bottle_1"
+   },
+   "sim_step": 57
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "akita_black_bowl_1"
+   },
+   "sim_step": 99
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 911,
+  "completion_tokens": 47,
+  "seconds": 44.4
+ },
+ "wall_seconds": 51.88,
+ "protocol_sha256": "18f3173626f56487d1a642f0889fdee0fbe269582924176cbdb9682e03a80cba"
+}

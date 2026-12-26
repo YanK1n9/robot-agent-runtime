@@ -1,0 +1,68 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 8,
+  "state": 14,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Pick the akita black bowl on the stove and place it on the plate",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 142,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 69
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "plate_1"
+   },
+   "sim_step": 142
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The akita black bowl has been successfully placed on the plate."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 142
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 4237,
+  "completion_tokens": 170,
+  "seconds": 145.62
+ },
+ "wall_seconds": 156.69,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

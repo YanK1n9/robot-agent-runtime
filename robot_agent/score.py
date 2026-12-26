@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 
 from .evaluate import expand
-from .sim import LIBERO_PRO, PRO_TASKS, Scenario
+from .sim import LIBERO_PRO, PRO_FILES, PRO_TASKS, TABLETOP, Scenario
 
 
 def wilson(hits, total, z=1.96):
@@ -127,6 +127,19 @@ def main():
         # The benchmark stops learned policies after 280 control steps. The skills have no such limit here.
         report["within_280_steps"] = {arm: {suite: sum(a[arm]["success"] and a[arm]["sim_steps"] <= 280 for s, a in rows.items()
                                                       if s[0] == suite) for suite in protocol["tasks"]} for arm in protocol["arms"]}
+    if set(protocol["tasks"]) <= set(TABLETOP):
+        limits = dict(goal=300, spatial=220)      # control steps the benchmark allows learned policies
+        report["by_task"], report["within_step_limit"] = {}, {}
+        for arm in protocol["arms"]:
+            for suite, tasks in protocol["tasks"].items():
+                kind = suite.split("_")[1]
+                mine = [(s, a[arm]) for s, a in rows.items() if s[0] == suite]
+                report["by_task"].setdefault(arm, {})[suite] = {PRO_FILES[kind][task]: dict(
+                    instruction=next(r["instruction"] for s, r in mine if s[1] == task),
+                    success=sum(r["success"] for s, r in mine if s[1] == task),
+                    episodes=sum(s[1] == task for s, _ in mine)) for task in tasks}
+                report["within_step_limit"].setdefault(arm, {})[suite] = sum(
+                    r["success"] and r["sim_steps"] <= limits[kind] for _, r in mine)
     if args.unbuildable:
         report["unbuildable"] = args.unbuildable
     (args.run / "report.json").write_text(json.dumps(report, indent=2) + "\n")

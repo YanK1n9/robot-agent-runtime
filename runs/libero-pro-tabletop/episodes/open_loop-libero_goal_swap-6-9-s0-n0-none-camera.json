@@ -1,0 +1,54 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 6,
+  "state": 9,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the cream cheese on the bowl",
+ "success": false,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 127,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 127
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 127
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 912,
+  "completion_tokens": 47,
+  "seconds": 44.9
+ },
+ "wall_seconds": 51.19,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}

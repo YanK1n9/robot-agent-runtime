@@ -1,0 +1,19 @@
+{
+  "train_images": 6480,
+  "test_images": 720,
+  "epochs": 30,
+  "iou": {
+    "background": 0.998,
+    "akita_black_bowl": 0.971,
+    "plate": 0.981,
+    "cream_cheese": 0.956,
+    "wine_bottle": 0.961,
+    "cookies": 0.952,
+    "ramekin": 0.944,
+    "wine_rack": 0.992,
+    "cabinet": 0.994,
+    "drawer_handle": 0.928,
+    "stove": 0.988,
+    "stove_knob": 0.983
+  }
+}

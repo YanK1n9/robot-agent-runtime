@@ -1,0 +1,56 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 9,
+  "state": -1,
+  "seed": 144001,
+  "sensor": "camera"
+ },
+ "instruction": "Turn off the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 123,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "turn_stove",
+   "arguments": {
+    "state": "off"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "turned": "off"
+   },
+   "sim_step": 123
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The stove is now turned off."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 123
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 2,
+  "prompt_tokens": 2366,
+  "completion_tokens": 44,
+  "seconds": 127.82
+ },
+ "wall_seconds": 135.32,
+ "protocol_sha256": "61e9081203cf0c9e3b48c903474575ae593ff7736335a6a184b4ed48c1ab9e03"
+}

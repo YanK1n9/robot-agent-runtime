@@ -1,0 +1,48 @@
+{
+ "arm": "open_loop",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 0,
+  "state": 10,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Open the middle layer of the drawer",
+ "success": false,
+ "finished": "plan_end",
+ "expected": null,
+ "sim_steps": 16,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "middle"
+   },
+   "ok": false,
+   "code": "path_blocked",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 16
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 1,
+  "prompt_tokens": 912,
+  "completion_tokens": 19,
+  "seconds": 23.56
+ },
+ "wall_seconds": 32.76,
+ "protocol_sha256": "9f73381f1d301ad097060d92b1fc8f97e1fafb32096a425f59e6409dbcd2a383"
+}
