@@ -1,0 +1,75 @@
+{
+ "frozen_on": "2026-12-28",
+ "question": "Does the recovery LoRA fine-tuned Qwen3-8B regress on the 40 official LIBERO-PRO goal and spatial tasks (state 0)?",
+ "primary": "closed_tuned versus closed_full on 40 official tasks (state 0)",
+ "model": "Qwen3-8B",
+ "seed": 0,
+ "states": [
+  0
+ ],
+ "tasks": {
+  "libero_goal_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_goal_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_spatial_swap": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "libero_spatial_task": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "arms": [
+  "closed_full",
+  "closed_tuned"
+ ],
+ "compare": [
+  [
+   "closed_tuned",
+   "closed_full"
+  ]
+ ],
+ "conditions": {
+  "camera": {
+   "sensor": "camera"
+  }
+ }
+}

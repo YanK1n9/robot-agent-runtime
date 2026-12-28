@@ -1,0 +1,76 @@
+{
+ "arm": "closed_tuned",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 4,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the plate on the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 214,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 96
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "stove"
+   },
+   "sim_step": 180
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "plate_1 is at stove."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 214
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 5012,
+  "completion_tokens": 77,
+  "seconds": 180.61
+ },
+ "wall_seconds": 198.25,
+ "protocol_sha256": "a5baa699ee194be108c2d9e8b7fd07c96659f7e049286de85c8890aa2c691e75"
+}

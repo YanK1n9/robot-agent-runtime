@@ -1,0 +1,220 @@
+{
+ "arm": "closed_suggest",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 1,
+  "state": -1,
+  "seed": 200010,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "crowded",
+  "wording": "dev"
+ },
+ "instruction": "Open the top layer of the drawer and put the cream cheese inside",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 899,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "akita_black_bowl_1",
+     "plate_1"
+    ]
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 205
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 268
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 309
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 376
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 492
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "wine_bottle_1"
+   },
+   "sim_step": 566
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 660
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 730
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "inside_top_drawer"
+   },
+   "sim_step": 801
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 899
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese is inside the top drawer, and the drawer is closed."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 899
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "crowded",
+   "object": "cream_cheese_1",
+   "moved": [
+    "akita_black_bowl_1",
+    "plate_1",
+    "wine_bottle_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 14,
+  "prompt_tokens": 22330,
+  "completion_tokens": 314,
+  "seconds": 2289.07
+ },
+ "wall_seconds": 2319.35,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

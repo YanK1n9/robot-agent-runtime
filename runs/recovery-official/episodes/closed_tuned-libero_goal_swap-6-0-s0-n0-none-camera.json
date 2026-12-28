@@ -1,0 +1,76 @@
+{
+ "arm": "closed_tuned",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 6,
+  "state": 0,
+  "seed": 0,
+  "sensor": "camera"
+ },
+ "instruction": "Put the cream cheese on the bowl",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 222,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 77
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "akita_black_bowl_1"
+   },
+   "sim_step": 196
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 222
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "cream_cheese_1 is at akita_black_bowl_1."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 222
+  }
+ ],
+ "faults": [],
+ "llm": {
+  "calls": 4,
+  "prompt_tokens": 5050,
+  "completion_tokens": 89,
+  "seconds": 126.59
+ },
+ "wall_seconds": 143.2,
+ "protocol_sha256": "a5baa699ee194be108c2d9e8b7fd07c96659f7e049286de85c8890aa2c691e75"
+}

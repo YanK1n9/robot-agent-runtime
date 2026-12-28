@@ -1,0 +1,25 @@
+{
+ "arm": "closed_suggest",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 3,
+  "state": -1,
+  "seed": 205031,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+ "success": false,
+ "finished": "crashed",
+ "expected": null,
+ "sim_steps": null,
+ "calls": [],
+ "faults": [],
+ "llm": {},
+ "wall_seconds": null,
+ "note": "The skill code crashed (KeyError in TabletopSkills.place: the bowl in the hand was missing from the refreshed map). Counted as a failure. The trace was lost with the crash; the episode was not run again.",
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

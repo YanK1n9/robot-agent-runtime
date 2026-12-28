@@ -1,0 +1,486 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 2,
+  "state": -1,
+  "seed": 211020,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "crowded",
+  "wording": "dev"
+ },
+ "instruction": "Push the cream cheese to the front of the stove",
+ "success": false,
+ "finished": "call_limit",
+ "expected": null,
+ "sim_steps": 781,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 205
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 205
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 207
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 207
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 326
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 326
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 326
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 328
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 328
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "middle"
+   },
+   "ok": false,
+   "code": "path_blocked",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 328
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 328
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 330
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "wine_bottle_1"
+   },
+   "sim_step": 389
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 459
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "akita_black_bowl_1",
+     "plate_1"
+    ]
+   },
+   "sim_step": 459
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 459
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 496
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 496
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "bottom"
+   },
+   "ok": false,
+   "code": "path_blocked",
+   "data": {
+    "blocked_by": [
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 496
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 496
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 498
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 556
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 613
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 613
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 613
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 674
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 674
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 674
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 728
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 728
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 728
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 781
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "plate_1"
+    ]
+   },
+   "sim_step": 781
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 781
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "crowded",
+   "object": "cream_cheese_1",
+   "moved": [
+    "akita_black_bowl_1",
+    "plate_1",
+    "wine_bottle_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 39,
+  "prompt_tokens": 106319,
+  "completion_tokens": 730,
+  "seconds": 4798.54
+ },
+ "wall_seconds": 4836.09,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

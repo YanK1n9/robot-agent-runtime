@@ -1,0 +1,191 @@
+{
+ "arm": "closed_suggest",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 4,
+  "state": -1,
+  "seed": 210041,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Put the plate on the stove",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 821,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 135
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 348
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 379
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 478
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 512
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 512
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 514
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 595
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 655
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 669
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 751
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "stove"
+   },
+   "sim_step": 821
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The plate is successfully placed on the stove."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 821
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "plate_1",
+   "moved": [
+    "plate_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 11,
+  "prompt_tokens": 18579,
+  "completion_tokens": 217,
+  "seconds": 1657.0
+ },
+ "wall_seconds": 1688.19,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

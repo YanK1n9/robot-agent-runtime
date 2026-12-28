@@ -1,0 +1,151 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 1,
+  "state": -1,
+  "seed": 205011,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Open the top layer of the drawer and put the bowl inside",
+ "success": false,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 402,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 204
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 206
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 206
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 400
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 402
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 402
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 402
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 402
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The task could not be completed due to the bowl being blocked by objects inside the top drawer."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 402
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "akita_black_bowl_1",
+   "moved": [
+    "akita_black_bowl_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 9,
+  "prompt_tokens": 13530,
+  "completion_tokens": 194,
+  "seconds": 276.71
+ },
+ "wall_seconds": 319.45,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

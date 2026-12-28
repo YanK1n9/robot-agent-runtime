@@ -1,0 +1,415 @@
+{
+ "arm": "closed_tuned",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 3,
+  "state": -1,
+  "seed": 213031,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Put the wine bottle on the plate",
+ "success": true,
+ "finished": "call_limit",
+ "expected": null,
+ "sim_steps": 2531,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 135
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 205
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 249
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 320
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 361
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 472
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 506
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 578
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 619
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 733
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 769
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 841
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 882
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 993
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1027
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 1099
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1140
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 1253
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1289
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 1362
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1403
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 1514
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1548
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 1621
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1662
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 1773
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1807
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 1880
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1921
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 2014
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2050
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 2121
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2162
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 2273
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2306
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 2378
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2419
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": false,
+   "code": "nothing_grasped",
+   "data": {},
+   "sim_step": 2490
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2531
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "wine_bottle_1",
+   "moved": [
+    "wine_bottle_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 21,
+  "prompt_tokens": 56152,
+  "completion_tokens": 459,
+  "seconds": 172.26
+ },
+ "wall_seconds": 246.93,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

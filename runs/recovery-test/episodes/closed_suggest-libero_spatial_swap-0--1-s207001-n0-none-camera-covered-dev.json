@@ -1,0 +1,161 @@
+{
+ "arm": "closed_suggest",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 0,
+  "state": -1,
+  "seed": 207001,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Pick the akita black bowl between the plate and the ramekin and place it on the plate",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 754,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_middle_drawer"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "middle"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "middle"
+   },
+   "sim_step": 183
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 297
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 353
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "blocked",
+   "data": {},
+   "sim_step": 433
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 483
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 483
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 589
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "plate_1"
+   },
+   "sim_step": 754
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The akita_black_bowl_2 has been successfully placed on the plate_1."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 754
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "akita_black_bowl_1",
+   "moved": [
+    "akita_black_bowl_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 10,
+  "prompt_tokens": 17158,
+  "completion_tokens": 267,
+  "seconds": 1675.89
+ },
+ "wall_seconds": 1704.34,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

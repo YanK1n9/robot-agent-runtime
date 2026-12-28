@@ -1,0 +1,431 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_spatial_swap",
+  "task": 3,
+  "state": -1,
+  "seed": 204031,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Pick the akita black bowl next to the cookies box and place it on the plate",
+ "success": true,
+ "finished": "call_limit",
+ "expected": null,
+ "sim_steps": 1958,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "out_of_reach",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 20
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 20
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 231
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 343
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 442
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 491
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 540
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 598
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 646
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 694
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 774
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 817
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 846
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {
+    "holding": "akita_black_bowl_2"
+   },
+   "sim_step": 940
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 987
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1021
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 1172
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1203
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 1402
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1451
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": []
+   },
+   "sim_step": 1451
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1506
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1506
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1553
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1553
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1599
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1599
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1645
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1645
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1691
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1691
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1737
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {},
+   "sim_step": 1737
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1783
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": []
+   },
+   "sim_step": 1783
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1833
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_2"
+   },
+   "ok": false,
+   "code": "motion_timeout",
+   "data": {},
+   "sim_step": 1910
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1958
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "akita_black_bowl_1",
+   "moved": [
+    "akita_black_bowl_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 34,
+  "prompt_tokens": 117019,
+  "completion_tokens": 708,
+  "seconds": 2946.32
+ },
+ "wall_seconds": 3031.79,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

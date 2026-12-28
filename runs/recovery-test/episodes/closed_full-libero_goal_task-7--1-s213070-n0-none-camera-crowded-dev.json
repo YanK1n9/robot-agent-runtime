@@ -1,0 +1,255 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 7,
+  "state": -1,
+  "seed": 213070,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "crowded",
+  "wording": "dev"
+ },
+ "instruction": "Put the cream cheese on the rack",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 346,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "akita_black_bowl_1",
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1",
+     "plate_1"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 20
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 20
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 20
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 22
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1",
+     "akita_black_bowl_1"
+    ]
+   },
+   "sim_step": 22
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 22
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "wine_bottle_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "wine_bottle_1"
+   },
+   "sim_step": 81
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 121
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 187
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 228
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "cream_cheese_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "cream_cheese_1"
+   },
+   "sim_step": 266
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "wine_rack"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "wine_rack"
+   },
+   "sim_step": 346
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The cream cheese has been successfully placed on the wine rack."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 346
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "crowded",
+   "object": "cream_cheese_1",
+   "moved": [
+    "akita_black_bowl_1",
+    "plate_1",
+    "wine_bottle_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 19,
+  "prompt_tokens": 36373,
+  "completion_tokens": 405,
+  "seconds": 2550.35
+ },
+ "wall_seconds": 2571.13,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

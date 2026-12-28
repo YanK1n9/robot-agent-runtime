@@ -1,0 +1,477 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 4,
+  "state": -1,
+  "seed": 212040,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "crowded",
+  "wording": "dev"
+ },
+ "instruction": "Put the bowl on the stove",
+ "success": false,
+ "finished": "call_limit",
+ "expected": null,
+ "sim_steps": 10856,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 74
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 194
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 214
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 214
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove_front"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 214
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 216
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 216
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 216
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "wine_bottle_1"
+    ]
+   },
+   "sim_step": 216
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "stove_front"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 216
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 4.3
+   },
+   "sim_step": 984
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 986
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.0
+   },
+   "sim_step": 1689
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 1691
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.7
+   },
+   "sim_step": 2443
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 2445
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 4.1
+   },
+   "sim_step": 3303
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 3305
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 6.5
+   },
+   "sim_step": 4011
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 4013
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 4.1
+   },
+   "sim_step": 4757
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 4759
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.7
+   },
+   "sim_step": 5592
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 5594
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.3
+   },
+   "sim_step": 6330
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 6332
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 8.5
+   },
+   "sim_step": 7092
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 7094
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 6.1
+   },
+   "sim_step": 7863
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 7865
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.6
+   },
+   "sim_step": 8583
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 8585
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 4.4
+   },
+   "sim_step": 9383
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 9385
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 7.3
+   },
+   "sim_step": 10130
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 10132
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "drawer_stuck",
+   "data": {
+    "drawer": "top",
+    "open_cm": 4.7
+   },
+   "sim_step": 10854
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 10856
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "crowded",
+   "object": "akita_black_bowl_1",
+   "moved": [
+    "cream_cheese_1",
+    "plate_1",
+    "wine_bottle_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 25,
+  "prompt_tokens": 64069,
+  "completion_tokens": 495,
+  "seconds": 3210.07
+ },
+ "wall_seconds": 3496.56,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

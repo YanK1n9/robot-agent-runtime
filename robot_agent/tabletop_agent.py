@@ -1,6 +1,8 @@
 """The tool-calling agent for the goal and spatial suites: more tools, places instead of one container."""
 
 import json
+import os
+import urllib.request
 
 from .agent import TOOLS, Trace, _tool, execute, validate
 
@@ -151,7 +153,18 @@ def run_open_loop(skills, chat):
     return trace
 
 
-def run_closed_loop(skills, chat):
+def suggestion(name, arguments, result):
+    """A hand-written rule instead of training: the error spells out the next calls."""
+    again = f"{name}({', '.join(arguments.values())})"
+    if result.code == "hand_empty":
+        return "The gripper is empty. Call pick first."
+    blocker = (result.data.get("blocked_by") or [""])[0]
+    if blocker.startswith("inside_"):
+        return f"Next call close_drawer({blocker[7:-7]}), then {again} again."
+    return f"Next call pick({blocker}), then place(table), then {again} again." if blocker else None
+
+
+def run_closed_loop(skills, chat, suggest=False):
     """The model decides after every single skill, with the full error report."""
     trace, invalid = Trace(), 0
     messages = begin(skills, chat, trace, LOOP, TABLETOP_TOOLS)
@@ -177,6 +190,8 @@ def run_closed_loop(skills, chat):
                 return trace
             result = execute(skills, trace, name, arguments)
             content = dict(map=compact(result.data)) if name == "look" else result.full()
+            if suggest and not result.ok and suggestion(name, arguments, result):
+                content["next"] = suggestion(name, arguments, result)
             if result.code in MOVED:
                 content["new_map"] = compact(execute(skills, trace, "look", {}).data)
         messages.append(dict(role="tool", tool_call_id=calls[0]["id"], content=json.dumps(content)))
@@ -185,4 +200,18 @@ def run_closed_loop(skills, chat):
     return trace
 
 
-ARMS = {"open_loop": run_open_loop, "closed_full": run_closed_loop}
+def run_suggested(skills, chat):
+    return run_closed_loop(skills, chat, suggest=True)
+
+
+def run_tuned(skills, chat):
+    """The same loop with the fine-tuned model, which runs on servers of its own (see recovery_train.py)."""
+    servers = os.environ["TUNED_BASE_URL"].split(",")
+    chat.base_url, chat.model = servers[os.getpid() % len(servers)].rstrip("/"), os.environ.get("TUNED_MODEL", "Qwen3-8B-recovery")
+    with urllib.request.urlopen(chat.base_url + "/models", timeout=60) as answer:
+        if json.load(answer)["data"][0]["id"] != chat.model:
+            raise ValueError("The server does not run the fine-tuned model.")
+    return run_closed_loop(skills, chat)
+
+
+ARMS = {"open_loop": run_open_loop, "closed_full": run_closed_loop, "closed_suggest": run_suggested, "closed_tuned": run_tuned}

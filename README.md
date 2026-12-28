@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml/badge.svg)](https://github.com/YanK1n9/robot-agent-runtime/actions/workflows/tests.yml)
 
-让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。在公开基准 LIBERO-PRO 上，较难的目标和空间套件成功 1945/2000（97.3%），较简单的物体套件 1000/1000；识别网络和技能针对这些物体开发，条件与其他方法不同。
+让大模型通过少量带类型的技能控制机械臂，并在动作失败时告诉它**为什么失败**。物体由两台仿真 RGB-D 相机识别定位。项目在 LIBERO（MuJoCo）和 Isaac Lab（GPU 并行）两个仿真后端上检验两件事：这种反馈能否让模型从物体移位、掉落和定位误差中恢复；遇到规则难以穷举的任务时，大模型是否强于人写规则。在此基础上，用仿真自动标注的数据微调了一个小型视觉语言模型，在放进篮子前和宣布完成时核对 Agent 做得对不对，留出实验中成功率从 89/100 提高到 97/100；随后比较了监督微调、在线蒸馏和强化学习三种后训练方法。在公开基准 LIBERO-PRO 上，较难的目标和空间套件成功 1945/2000（97.3%），较简单的物体套件 1000/1000；识别网络和技能针对这些物体开发，条件与其他方法不同。最近一轮微调 8B 模型，让它按报错改计划：障碍场景中成功率明显提高，但没有胜过一条在报错里写明下一步的简单规则。
 
 ![物体中途掉落后，Agent 用相机重新定位并完成任务](media/camera-sheet.png)
 
@@ -84,6 +84,29 @@
 - 识别网络用同样的物体模型和场景渲染图训练过，还用了两台自行架设、标定准确的 RGB-D 相机，不是基准自带的视角。
 - 抓取和放置技能是人写的，专门针对桌面抓放。表中的策略模型和写代码的 Agent 要通用得多。
 - 这个套件已接近饱和，已有多种方法达到 95% 以上。更难的目标和空间套件见上一节；长任务套件没有测。
+
+## 让 8B 模型听懂报错：微调与一条规则的对照
+
+目标套件最多的一类失败是：报错已写明要先移开什么，Qwen3-8B 却反复重试。这一轮比较两种补救办法：用 LoRA 微调模型，或者不训练，只在报错里直接写出下一步该调用什么。
+
+**训练题** 全部来自一个纯文字的练习桌面，没有仿真和图片。程序写的专家在 1200 张桌面上示范怎样处理报错，得到 2345 条题；练习用的物品和指令说法都不与基准重复。
+
+**机器人测试** 自建 160 个障碍场景：目标旁边挤满物体，或被拉开的抽屉盖住。只收录脚本能完成的场景。事后发现其中 30 个有缺陷：生成器把目标碗挪走后，“盘子旁边的碗”指的已是另一只碗。判据只看物体位置和指令，不看任何方法的成绩。下表以其余 130 个为准，全部 160 个的结果一并列出。
+
+| 方法 | 指令成立的 130 个 | 其中目标套件 87 个 | 其中空间套件 43 个 | 全部 160 个 |
+| --- | ---: | ---: | ---: | ---: |
+| 原版 8B | 71 | 37 | 34 | 72 |
+| 原版 8B ＋ 报错写明下一步 | 114 | 74 | 40 | 115 |
+| 微调 8B | 109 | 76 | 33 | 109 |
+
+- **两种办法都有效** 对原版，写明下一步是 46 胜 3 负，微调是 50 胜 12 负。
+- **微调没有胜过规则** 11 胜 16 负，差 −3.8 个百分点（95% 区间 −11.5–3.8，p = 0.44）。规则只有几行代码，不需要训练和单独的模型服务，所以实际应选规则。
+- **要纠正的行为确实学会了** 收到“被什么挡住”之后，微调版 157 次都去处理障碍；原版 929 次里只有 79 次，加规则后 257 次里有 235 次。
+- **微调也有副作用** “饼干盒旁边的碗”这个任务上，原版 10/10，微调版只有 2/10，8 次都拿了另一只碗。训练题里“指的是哪一个”只有 56 条，可能太少，没有单独验证。
+- **官方任务** 40 个任务各跑 1 个官方初始状态，原版和微调版都是 39/40。样本小，看不出上面那种退步。
+- **文字测试** 200 张新桌面（物品和说法都没训练过）上，原版 137、加规则 167、微调 178。文字上的领先没有带到机器人上。
+
+**局限** 收录场景用的脚本与“写明下一步”的规则思路相同，可能偏向规则。微调只训练了一个种子。没有测“微调＋规则”。协议在运行前写定，但剔除 30 个场景是看到结果后才做的。1 回合因技能代码崩溃，按失败计，过程记录没有保存。
 
 ## 放前核对：把错误拦在放进篮子之前
 
@@ -307,6 +330,10 @@ tabletop_agent.py       目标与空间套件的工具、提示词和指代确�
 tabletop.py             对应技能：抓边沿、开关抽屉、转旋钮、定点放置、斜架
 tabletop_perception.py  三台相机定位物体、柜子、抽屉、炉灶和酒架
 
+recovery.py             纯文字练习桌面和示范专家
+recovery_train.py       把 8B 分到多张显卡上做 LoRA 微调，并合并权重
+recovery_scenes.py      生成障碍场景，核对指令是否仍然成立
+
 checker.py           完成检查的提问、答案解析和比对
 checker_data.py      在 Isaac Lab 中生成带标签的图片
 checker_train.py     LoRA 微调与离线评测；checker_server.py 提供推理服务
@@ -393,6 +420,21 @@ python -m robot_agent.tabletop_controls runs/libero-pro-tabletop/controls.json
 
 物体套件冻结时的代码是提交 `e236fcc`。
 
+按报错改计划：两个模型各用一个服务。训练时每张卡最多占 5 GB，用了 4 张卡、约 45 分钟。
+
+```bash
+python -m robot_agent.recovery_train /path/to/Qwen3-8B runs/recovery/adapter-1.pt
+python -m robot_agent.recovery_train /path/to/Qwen3-8B checkpoints/Qwen3-8B-recovery --merge runs/recovery/adapter-1.pt
+python -m robot_agent.llm_server checkpoints/Qwen3-8B-recovery --port 8124 &
+export LLM_BASE_URL=http://127.0.0.1:8123/v1 TUNED_BASE_URL=http://127.0.0.1:8124/v1
+python -m robot_agent.recovery text.json --arms closed_full closed_suggest closed_tuned    # 文字测试
+python -m robot_agent.evaluate runs/recovery-test --workers 48
+python -m robot_agent.recovery_scenes runs/recovery-test/instructions.json --audit runs/recovery-test/protocol.json
+python -m robot_agent.score runs/recovery-test
+```
+
+`recovery_scenes` 生成新场景时现在会跳过指令失效的布局，所以不会再得到原来那 160 个；原场景保存在协议里。
+
 每次推送时，GitHub Actions 会运行不依赖仿真的测试，并重算所有报告。`test_sim.py` 和 `test_isaac.py` 需要仿真环境，只能手动运行。
 
 换用其他兼容 OpenAI 格式的服务时，设置 `LLM_BASE_URL`、`LLM_MODEL` 和 `LLM_API_KEY`，并把协议中的 `model` 改成同名。目前只实测过本地 Qwen3-8B 和 Qwen3-30B-A3B。
@@ -451,6 +493,8 @@ python -m robot_agent.concepts_report runs/concepts/final    # 从逐题答案�
 微调权重约 70 MB，没有放进仓库；两轮实验用的是同一版本，摘要记录在 `runs/isaac-checker/frozen.sha256`。
 
 ### 证据
+
+按报错改计划证据：障碍场景 [协议](runs/recovery-test/protocol.json) · [报告](runs/recovery-test/report.json) · [逐回合记录](runs/recovery-test/episodes) · [指令核对](runs/recovery-test/instructions.json)；官方任务 [报告](runs/recovery-official/report.json) · [逐回合记录](runs/recovery-official/episodes)；[训练记录、文字测试和权重摘要](runs/recovery)
 
 LIBERO-PRO 目标与空间套件证据：[协议](runs/libero-pro-tabletop/protocol.json) · [报告](runs/libero-pro-tabletop/report.json) · [逐回合记录](runs/libero-pro-tabletop/episodes) · [对照](runs/libero-pro-tabletop/controls.json) · [代码与权重摘要](runs/libero-pro-tabletop/frozen.sha256) · [网络测试](models/tabletop.json) · 开发试跑[第一轮](runs/libero-pro-tabletop-dev1)和[第二轮](runs/libero-pro-tabletop-dev2)
 

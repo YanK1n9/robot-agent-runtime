@@ -61,7 +61,12 @@ def main():
     rows, cells = defaultdict(dict), defaultdict(list)
     for arm, spec in expand(protocol):
         extra = {k: v for k, v in spec.items() if k not in ("suite", "task", "state", "seed")}
-        condition = names[json.dumps(extra, sort_keys=True)]
+        place = spec["state"]
+        if "scenes" in protocol:      # single scenes, told apart by their seed instead of a state number
+            condition = next(k for k, v in protocol["conditions"].items() if v.items() <= spec.items())
+            place = f"{spec['seed']}-{spec['challenge']}"
+        else:
+            condition = names[json.dumps(extra, sort_keys=True)]
         path = args.run / "episodes" / f"{arm}-{Scenario(**spec).key()}.json"
         if f"{spec['suite']}-{spec['task']}-{spec['state']}-{condition}" in args.unbuildable:
             if path.exists():
@@ -70,7 +75,7 @@ def main():
         row = json.loads(path.read_text())
         if row["protocol_sha256"] != digest or row["scenario"] != spec:
             raise ValueError(f"Evidence does not match the protocol: {arm} {spec}")
-        rows[spec["suite"], spec["task"], spec["state"], condition][arm] = row
+        rows[spec["suite"], spec["task"], place, condition][arm] = row
         cells[arm, condition].append(row)
         cells[arm, "all"].append(row)
 
@@ -79,8 +84,8 @@ def main():
         hits = sum(r["success"] for r in group)
         table.setdefault(arm, {})[condition] = dict(
             success=hits, episodes=len(group), rate=round(hits / len(group), 3), ci95=wilson(hits, len(group)),
-            sim_steps=round(float(np.mean([r["sim_steps"] for r in group])), 1),
-            llm_calls=round(float(np.mean([r["llm"]["calls"] for r in group])), 2),
+            sim_steps=round(float(np.mean([r["sim_steps"] for r in group if r["sim_steps"] is not None])), 1),
+            llm_calls=round(float(np.mean([r["llm"]["calls"] for r in group if r["llm"]])), 2),
             claimed_done_but_failed=sum(map(false_claim, group)),
             endings=dict(Counter(r["finished"] for r in group)))
     rng = np.random.default_rng(0)
@@ -113,11 +118,23 @@ def main():
             sensors, "camera", "state", lambda s, arm=arm: s[3][1] == arm, rng)) for arm in protocol["arms"]]
     by_length = {arm: {suite: "{}/{}".format(
         sum(a[arm]["success"] for s, a in rows.items() if s[0] == suite),
-        sum(s[0] == suite for s in rows)) for suite in protocol["tasks"]} for arm in protocol["arms"]}
+        sum(s[0] == suite for s in rows)) for suite in dict.fromkeys(s[0] for s in rows)} for arm in protocol["arms"]}
     injected = Counter(e["fault"] for a in rows.values() for r in a.values() for e in r["faults"])
     report = dict(protocol_sha256=digest, table=table, comparisons=comparisons, by_suite=by_length,
                   faults_injected=injected)
-    if set(protocol["tasks"]) <= set(LIBERO_PRO):
+    audited = args.run / "instructions.json"      # see recovery_scenes.py --audit
+    if audited.exists():
+        good = {(r["scene"]["suite"], r["scene"]["task"], f"{r['scene']['seed']}-{r['scene']['challenge']}")
+                for r in json.loads(audited.read_text()) if r["holds"]}
+        parts = {"instruction holds": lambda s: s[:3] in good, "instruction no longer holds": lambda s: s[:3] not in good,
+                 "instruction holds, goal suites": lambda s: s[:3] in good and "goal" in s[0],
+                 "instruction holds, spatial suites": lambda s: s[:3] in good and "spatial" in s[0]}
+        report["parts"] = {name: {arm: f"{sum(a[arm]['success'] for s, a in rows.items() if keep(s))}/{sum(map(keep, rows))}"
+                                  for arm in protocol["arms"]} for name, keep in parts.items()}
+        report["comparisons"] += [dict(scope=name, **paired(rows, first, second, keep, rng))
+                                  for name, keep in parts.items() for first, second in protocol["compare"]]
+    tasks = set(protocol.get("tasks", ()))
+    if tasks and tasks <= set(LIBERO_PRO):
         report["by_task"] = {arm: {suite: {} for suite in protocol["tasks"]} for arm in protocol["arms"]}
         for (suite, task, *_), arms in sorted(rows.items(), key=lambda item: item[0][:3]):
             for arm, row in arms.items():
@@ -127,7 +144,7 @@ def main():
         # The benchmark stops learned policies after 280 control steps. The skills have no such limit here.
         report["within_280_steps"] = {arm: {suite: sum(a[arm]["success"] and a[arm]["sim_steps"] <= 280 for s, a in rows.items()
                                                       if s[0] == suite) for suite in protocol["tasks"]} for arm in protocol["arms"]}
-    if set(protocol["tasks"]) <= set(TABLETOP):
+    if tasks and tasks <= set(TABLETOP):
         limits = dict(goal=300, spatial=220)      # control steps the benchmark allows learned policies
         report["by_task"], report["within_step_limit"] = {}, {}
         for arm in protocol["arms"]:

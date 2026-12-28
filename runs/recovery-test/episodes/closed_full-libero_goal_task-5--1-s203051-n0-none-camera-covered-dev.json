@@ -1,0 +1,218 @@
+{
+ "arm": "closed_full",
+ "scenario": {
+  "suite": "libero_goal_task",
+  "task": 5,
+  "state": -1,
+  "seed": 203051,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Put the plate on the top of the drawer",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 870,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 18
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_middle_drawer"
+    ]
+   },
+   "sim_step": 18
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 201
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 201
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "on_top_of_cabinet"
+   },
+   "ok": false,
+   "code": "hand_empty",
+   "data": {},
+   "sim_step": 201
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 201
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 316
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_middle_drawer"
+    ]
+   },
+   "sim_step": 316
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "middle"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "middle"
+   },
+   "sim_step": 460
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": false,
+   "code": "lost_object",
+   "data": {},
+   "sim_step": 648
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 684
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 686
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "plate_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "plate_1"
+   },
+   "sim_step": 766
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "on_top_of_cabinet"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "on_top_of_cabinet"
+   },
+   "sim_step": 870
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "The plate is now on the top of the cabinet."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 870
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "plate_1",
+   "moved": [
+    "plate_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 14,
+  "prompt_tokens": 23531,
+  "completion_tokens": 277,
+  "seconds": 1731.65
+ },
+ "wall_seconds": 1761.88,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

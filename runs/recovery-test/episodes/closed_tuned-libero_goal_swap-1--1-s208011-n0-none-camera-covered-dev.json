@@ -1,0 +1,176 @@
+{
+ "arm": "closed_tuned",
+ "scenario": {
+  "suite": "libero_goal_swap",
+  "task": 1,
+  "state": -1,
+  "seed": 208011,
+  "noise_mm": 0.0,
+  "fault": "none",
+  "sensor": "camera",
+  "challenge": "covered",
+  "wording": "dev"
+ },
+ "instruction": "Open the top layer of the drawer and put the bowl inside",
+ "success": true,
+ "finished": "done",
+ "expected": null,
+ "sim_steps": 705,
+ "calls": [
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 16
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": false,
+   "code": "no_clear_grasp",
+   "data": {
+    "blocked_by": [
+     "inside_top_drawer"
+    ]
+   },
+   "sim_step": 16
+  },
+  {
+   "tool": "close_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top"
+   },
+   "sim_step": 134
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 208
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": false,
+   "code": "drawer_closed",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 208
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": false,
+   "code": "hand_not_empty",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 208
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "table"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "table"
+   },
+   "sim_step": 262
+  },
+  {
+   "tool": "open_drawer",
+   "arguments": {
+    "drawer": "top"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "drawer": "top",
+    "open_cm": 15.9
+   },
+   "sim_step": 488
+  },
+  {
+   "tool": "pick",
+   "arguments": {
+    "object": "akita_black_bowl_1"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "holding": "akita_black_bowl_1"
+   },
+   "sim_step": 595
+  },
+  {
+   "tool": "place",
+   "arguments": {
+    "target": "inside_top_drawer"
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {
+    "released_at": "inside_top_drawer"
+   },
+   "sim_step": 678
+  },
+  {
+   "tool": "look",
+   "arguments": {},
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 705
+  },
+  {
+   "tool": "done",
+   "arguments": {
+    "summary": "akita_black_bowl_1 is at inside_top_drawer."
+   },
+   "ok": true,
+   "code": "ok",
+   "data": {},
+   "sim_step": 705
+  }
+ ],
+ "faults": [
+  {
+   "step": 0,
+   "fault": "covered",
+   "object": "akita_black_bowl_1",
+   "moved": [
+    "akita_black_bowl_1"
+   ]
+  }
+ ],
+ "llm": {
+  "calls": 11,
+  "prompt_tokens": 16150,
+  "completion_tokens": 231,
+  "seconds": 215.92
+ },
+ "wall_seconds": 249.36,
+ "protocol_sha256": "671897c4678dc2da97d7c1a618e8019a85590064214192c705f47d067f073022"
+}

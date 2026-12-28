@@ -5,3 +5,4 @@ __pycache__/
 /checkpoints/
 /logs/
 /assets/
+/runs/recovery/*.pt

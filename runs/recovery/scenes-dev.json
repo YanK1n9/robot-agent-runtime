@@ -1,0 +1,702 @@
+{
+ "tried": 216,
+ "blocked": 63,
+ "kept": [
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 1,
+    "state": -1,
+    "seed": 150010,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "plate_1",
+    "wine_bottle_1",
+    "cream_cheese_1",
+    "inside_top_drawer",
+    "akita_black_bowl_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 1,
+    "state": -1,
+    "seed": 152010,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "plate_1",
+    "cream_cheese_1",
+    "inside_bottom_drawer",
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 3,
+    "state": -1,
+    "seed": 150031,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 3,
+    "state": -1,
+    "seed": 151031,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 5,
+    "state": -1,
+    "seed": 150051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 5,
+    "state": -1,
+    "seed": 151051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_middle_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_swap",
+    "task": 5,
+    "state": -1,
+    "seed": 152051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 1,
+    "state": -1,
+    "seed": 151010,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "plate_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 1,
+    "state": -1,
+    "seed": 152010,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "akita_black_bowl_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 2,
+    "state": -1,
+    "seed": 150020,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "wine_bottle_1",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 2,
+    "state": -1,
+    "seed": 151020,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "akita_black_bowl_1",
+    "wine_bottle_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 2,
+    "state": -1,
+    "seed": 152020,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "akita_black_bowl_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 4,
+    "state": -1,
+    "seed": 150041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 4,
+    "state": -1,
+    "seed": 151041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 4,
+    "state": -1,
+    "seed": 152041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 5,
+    "state": -1,
+    "seed": 150051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 5,
+    "state": -1,
+    "seed": 151051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 5,
+    "state": -1,
+    "seed": 152051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 7,
+    "state": -1,
+    "seed": 150070,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "wine_bottle_1",
+    "akita_black_bowl_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_goal_task",
+    "task": 7,
+    "state": -1,
+    "seed": 152070,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "crowded",
+    "wording": "dev"
+   },
+   "blocked": [
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 0,
+    "state": -1,
+    "seed": 150001,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 0,
+    "state": -1,
+    "seed": 152001,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 1,
+    "state": -1,
+    "seed": 151011,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 1,
+    "state": -1,
+    "seed": 152011,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 3,
+    "state": -1,
+    "seed": 151031,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_middle_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_swap",
+    "task": 4,
+    "state": -1,
+    "seed": 150041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 0,
+    "state": -1,
+    "seed": 150001,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 0,
+    "state": -1,
+    "seed": 152001,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 1,
+    "state": -1,
+    "seed": 150011,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 1,
+    "state": -1,
+    "seed": 151011,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 1,
+    "state": -1,
+    "seed": 152011,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 4,
+    "state": -1,
+    "seed": 150041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 4,
+    "state": -1,
+    "seed": 152041,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_middle_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 5,
+    "state": -1,
+    "seed": 150051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 5,
+    "state": -1,
+    "seed": 151051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  },
+  {
+   "scene": {
+    "suite": "libero_spatial_task",
+    "task": 5,
+    "state": -1,
+    "seed": 152051,
+    "noise_mm": 0.0,
+    "fault": "none",
+    "sensor": "state",
+    "challenge": "covered",
+    "wording": "dev"
+   },
+   "blocked": [
+    "inside_top_drawer"
+   ],
+   "finished": true,
+   "start": false,
+   "success": true
+  }
+ ]
+}

@@ -48,8 +48,9 @@ def episode(job):
 
 
 def expand(protocol):
-    jobs = []
-    for suite, tasks in protocol["tasks"].items():
+    jobs = [(arm, dict(scene, **condition)) for scene in protocol.get("scenes", []) for condition in protocol["conditions"].values()
+            for arm in protocol["arms"]]
+    for suite, tasks in protocol.get("tasks", {}).items():
         for task in tasks:
             for state in protocol["states"]:
                 for seed in protocol.get("seeds") or [protocol["seed"]]:

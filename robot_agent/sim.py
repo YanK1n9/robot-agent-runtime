@@ -148,12 +148,14 @@ class World:
         self.events, self.audits = [], []
         self._message = None
         self._challenge = None
-        if scenario.challenge:
+        if scenario.challenge and scenario.challenge not in ("crowded", "covered"):
             from .challenges import Challenge
             self._challenge = Challenge(self, scenario.challenge, scenario.wording)
             self.instruction = self._challenge.instruction
         for _ in range(SETTLE_STEPS):
             self.step(np.array([0, 0, 0, 0, 0, 0, -1.0]))
+        if scenario.challenge in ("crowded", "covered"):
+            self._obstruct(scenario.challenge)
         self.steps = 0
 
     def close(self):
@@ -333,6 +335,52 @@ class World:
         qpos[:2] += offset
         self._env.sim.data.set_joint_qpos(joint, qpos)
         self._env.sim.forward()
+
+    def _obstruct(self, how):
+        """Make the object of the task hard to grasp: other objects close around it, or an open drawer above it.
+
+        Needs a goal about an object that stands on the table; otherwise the layout stays as it is.
+        """
+        env, sim = self._env, self._env.sim
+        name = env.parsed_problem["goal_state"][0][1]
+        start = sim.get_state()
+        shapes = {n: self._shape(n) for n in self._names()}
+        floor = min(s[0] for s in shapes.values())
+        loose = [n for n, s in shapes.items() if s[0] < floor + .01 and n != name]
+        if name not in shapes or shapes[name][0] > floor + .01:
+            return
+        for _ in range(60):
+            sim.set_state(start)
+            goal = {}
+            if how == "covered":
+                drawer = str(self._rng.choice(["top", "middle"], p=[.8, .2]))
+                region = sim.model.site_name2id(f"wooden_cabinet_1_{drawer}_region")
+                before = sim.data.site_xpos[region].copy()
+                joint = next(j for j in sim.model.joint_names if j.startswith("wooden_cabinet_1") and drawer in j)
+                limits = sim.model.jnt_range[sim.model.joint_name2id(joint)]
+                sim.data.set_joint_qpos(joint, limits[np.argmax(np.abs(limits))] * .97)
+                sim.forward()
+                out = (sim.data.site_xpos[region] - before)[:2]
+                side = np.array([-out[1], out[0]]) / np.linalg.norm(out)
+                goal[name] = sim.data.site_xpos[region][:2] + out * self._rng.uniform(-.1, .4) + side * self._rng.uniform(-.04, .04)
+            else:
+                turn = self._rng.uniform(0, 2 * np.pi)
+                for i, other in enumerate(self._rng.permutation(loose)[:3]):
+                    angle = turn + (0, np.pi, np.pi / 2)[i] + self._rng.uniform(-.4, .4)
+                    apart = (shapes[name][4] + shapes[other][4]) / 2 + self._rng.uniform(.002, .012)
+                    goal[str(other)] = shapes[name][2] + apart * np.array([np.cos(angle), np.sin(angle)])
+            for n, spot in goal.items():
+                self._shift(n, spot - shapes[n][2])
+            placed = {n: self._shape(n) for n in shapes}
+            for _ in range(15):
+                self.step(np.array([0, 0, 0, 0, 0, 0, -1.0]))
+            settled = {n: self._shape(n) for n in shapes}
+            if all(abs(settled[n][1] - shapes[n][1]) < .006 and np.linalg.norm(settled[n][2] - placed[n][2]) < .01 for n in shapes) \
+                    and all(-.30 < c[0] < .22 and abs(c[1]) < .36 for c in (settled[n][2] for n in [name, *goal])):
+                self.events.append(dict(step=0, fault=how, object=name, moved=sorted(goal)))
+                return
+        sim.set_state(start)
+        sim.forward()
 
     def _set_mass(self, name, mass):
         sim = self._env.sim
